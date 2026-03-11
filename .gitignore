@@ -1,0 +1,21 @@
+# Python temporary files
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.cache/
+
+# Git configuration
+.git/
+
+# Simulation outputs and large files
+*.msh
+*.xdmf
+*.h5
+*.csv
+*.png
+*.log
+
+# Project specific
+.config/
+.fltk/
