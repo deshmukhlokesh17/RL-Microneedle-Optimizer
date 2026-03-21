@@ -12,7 +12,7 @@ __pycache__/
 *.msh
 *.xdmf
 *.h5
-*.csv
+# *.csv
 *.png
 *.log
 

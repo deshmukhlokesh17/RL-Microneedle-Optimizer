@@ -1,0 +1,39 @@
+  [Init] Globally caching FEniCSx tissue mesh & forms for ultra-fast RL sweep...
+  [Init] Material Assignment: 1600 SC cells, 22400 Dermis cells.
+  [Init] JIT Compiling Linear Elastic Forms...
+  [Init] FEniCSx Caching Complete. Ready for ultra-fast loops.
+
+  [DEBUG] Found 9 DOFs for displacement.
+  [DEBUG] Step 1: target_disp=0.0500 mm, actual_avg_uz=-0.0500 mm
+  [DEBUG] Step 1: max_stress=0.9550 MPa, force=1.7523 N, max_u=5.7035e-06, min_u=-5.0000e-05
+  [DEBUG] Step 2: target_disp=0.1000 mm, actual_avg_uz=-0.1000 mm
+  [DEBUG] Step 2: max_stress=1.9100 MPa, force=3.5047 N, max_u=1.1407e-05, min_u=-1.0000e-04
+  [DEBUG] Step 3: target_disp=0.1500 mm, actual_avg_uz=-0.1500 mm
+  [DEBUG] Step 3: max_stress=2.8650 MPa, force=5.2570 N, max_u=1.7110e-05, min_u=-1.5000e-04
+  [DEBUG] Step 4: target_disp=0.2000 mm, actual_avg_uz=-0.2000 mm
+  [DEBUG] Step 4: max_stress=3.8200 MPa, force=7.0094 N, max_u=2.2814e-05, min_u=-2.0000e-04
+  [DEBUG] Step 5: target_disp=0.2500 mm, actual_avg_uz=-0.2500 mm
+  [DEBUG] Step 5: max_stress=4.7750 MPa, force=8.7617 N, max_u=2.8517e-05, min_u=-2.5000e-04
+  [DEBUG] Step 6: target_disp=0.3000 mm, actual_avg_uz=-0.3000 mm
+  [DEBUG] Step 6: max_stress=5.7300 MPa, force=10.5141 N, max_u=3.4221e-05, min_u=-3.0000e-04
+  [DEBUG] Step 7: target_disp=0.3500 mm, actual_avg_uz=-0.3500 mm
+  [DEBUG] Step 7: max_stress=6.6850 MPa, force=12.2664 N, max_u=3.9924e-05, min_u=-3.5000e-04
+  [DEBUG] Step 8: target_disp=0.4000 mm, actual_avg_uz=-0.4000 mm
+  [DEBUG] Step 8: max_stress=7.6400 MPa, force=14.0188 N, max_u=4.5628e-05, min_u=-4.0000e-04
+  [DEBUG] Step 9: target_disp=0.4500 mm, actual_avg_uz=-0.4500 mm
+  [DEBUG] Step 9: max_stress=8.5950 MPa, force=15.7711 N, max_u=5.1331e-05, min_u=-4.5000e-04
+  [DEBUG] Step 10: target_disp=0.5000 mm, actual_avg_uz=-0.5000 mm
+  [DEBUG] Step 10: max_stress=9.5500 MPa, force=17.5235 N, max_u=5.7035e-05, min_u=-5.0000e-04
+  [DEBUG] Step 11: target_disp=0.5500 mm, actual_avg_uz=-0.5500 mm
+  [DEBUG] Step 11: max_stress=10.5050 MPa, force=19.2758 N, max_u=6.2738e-05, min_u=-5.5000e-04
+  [DEBUG] Step 12: target_disp=0.6000 mm, actual_avg_uz=-0.6000 mm
+  [DEBUG] Step 12: max_stress=11.4600 MPa, force=21.0281 N, max_u=6.8442e-05, min_u=-6.0000e-04
+  [DEBUG] Step 13: target_disp=0.6500 mm, actual_avg_uz=-0.6500 mm
+  [DEBUG] Step 13: max_stress=12.4150 MPa, force=22.7805 N, max_u=7.4145e-05, min_u=-6.5000e-04
+  [DEBUG] Step 14: target_disp=0.7000 mm, actual_avg_uz=-0.7000 mm
+  [DEBUG] Step 14: max_stress=13.3700 MPa, force=24.5328 N, max_u=7.9849e-05, min_u=-7.0000e-04
+  [DEBUG] Step 15: target_disp=0.7500 mm, actual_avg_uz=-0.7500 mm
+  [DEBUG] Step 15: max_stress=14.3250 MPa, force=26.2852 N, max_u=8.5552e-05, min_u=-7.5000e-04
+  [DEBUG] Step 16: target_disp=0.8000 mm, actual_avg_uz=-0.8000 mm
+  [DEBUG] Step 16: max_stress=15.2800 MPa, force=28.0375 N, max_u=9.1256e-05, min_u=-8.0000e-04
+  [Warning] MATERIAL FAILURE (Yield): Needle stress 99.2 MPa exceeds PLA yield limit (60 MPa).

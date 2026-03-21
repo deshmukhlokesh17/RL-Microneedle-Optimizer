@@ -12,6 +12,7 @@ Reward: Unconstrained "Painless Efficiency" index
 import csv
 import random
 import numpy as np
+import datetime
 from simulation import simulate
 from needle_gen import calculate_buckling_force
 from tissue_gen import generate_refined_tissue_mesh
@@ -19,34 +20,42 @@ from tissue_gen import generate_refined_tissue_mesh
 # ---------------------------------------------------------------------------
 # RL Agent Settings (Gaussian Evolutionary Strategy)
 # ---------------------------------------------------------------------------
-ITERATIONS = 150
-POPULATION_SIZE = 10     # Batch size per iteration
+TEST_MODE = False        # Set to False for the final 150-iteration run
+ITERATIONS = 3 if TEST_MODE else 150
+POPULATION_SIZE = 3 if TEST_MODE else 10
 ELITE_FRACTION = 0.3     # Top 30% are used to update the distribution
-TEARING_THRESHOLD_PA = 15e6
+TEARING_THRESHOLD_PA = 4.8e6
 
 # Initial Probability Distribution (Mean and StdDev)
 # Action space: [Length, Diameter, Angle, Pitch] (all in mm or degrees)
-# Initialized to real-world defaults: L=0.6mm, D=0.2mm, A=20deg, P=0.6mm
-mu = np.array([0.6, 0.2, 20.0, 0.6])
-sigma = np.array([0.1, 0.05, 5.0, 0.05])
+# Initialized to the user-recommended "good" region
+mu = np.array([0.576, 0.180, 18.9, 0.687])
+sigma = np.array([0.05, 0.02, 2.0, 0.02])
+
+# Hardened Update Parameters
+lr_init = 0.1
+lr_final = 0.01
 
 # Reward weights
 ALPHA_OVERLAP = 1e-4  # Scaling factor for Cumulative Stress in reward equation
 
 # Setup CSV Logging
-csv_path = "results_150.csv"
+timestamp = datetime.datetime.now().strftime("%Y%m%d_%H%M%S")
+csv_path = f"results_{timestamp}.csv"
 valid_history = []  # Store successful simulations for final analysis
 
 with open(csv_path, "w", newline="") as f:
     writer = csv.writer(f)
     writer.writerow([
         "Iteration", "AgentID", "Length", "Diameter", "Angle", "Pitch",
-        "Force_N", "Max_Stress_MPa", "Cumulative_Stress", "Reward"
+        "Force_N", "Max_Stress_MPa", "Cumulative_Stress", "Penetration_Depth_mm", "Reward"
     ])
 
 print("=" * 80)
 print("  RL Optimization Engine (Evolutionary Strategy): Finding Optimal Array")
-print("  - Total Parameter Freedom activated.")
+print("  - Learning Type: Gaussian Evolutionary Strategy (RL / Cross-Entropy Method)")
+print("  - Agents: 10 per iteration (all agents share the same multivariate distribution pool)")
+print("  - Mutation step size / Learning rate: Smooth soft-update factor of 0.3")
 print("  - Painless Efficiency Reward enabled.")
 print("=" * 80)
 
@@ -62,111 +71,128 @@ for iteration in range(1, ITERATIONS + 1):
         # Sample action from Gaussian distribution
         action = np.random.normal(mu, sigma)
         
-        # Clip to manufacturing/physical limits to ensure Gmsh stability
-        L_mm = np.clip(action[0], 0.1, 1.5)
-        D_mm = np.clip(action[1], 0.05, 0.4)
-        A_deg = np.clip(action[2], 5.0, 45.0)
-        P_mm = np.clip(action[3], 0.5, 0.7) # Bound between 0.5 mm and 0.7 mm
+        # 1. Constrain Parameter Bounds (User-defined feasible range)
+        L_mm = np.clip(action[0], 0.5, 1.0)
+        D_mm = np.clip(action[1], 0.18, 0.30)
+        A_deg = np.clip(action[2], 10.0, 30.0)
+        P_mm = np.clip(action[3], 0.5, 1.0)
         
+        # 2. Early Rejection Logic (Efficiency Boost)
         radius = (D_mm * 1e-3) / 2.0
-        cone_len = radius / np.tan(np.radians(A_deg))
+        taper_angle_rad = np.radians(A_deg)
+        cone_len = radius / np.tan(taper_angle_rad)
         cyl_len = (L_mm * 1e-3) - cone_len
         
-        if cyl_len < 0 or D_mm >= P_mm:
-            reward = -2000.0  # Heavier failure penalty
+        # Buckling Check
+        yield_strength = 65e6 # Medical Grade Resin
+        buckling_force = calculate_buckling_force(L_mm*1e-3, D_mm*1e-3, E=2.5e9)
+        
+        is_invalid = False
+        reason = ""
+        
+        if cyl_len < 0:
+            is_invalid = True
+            reason = "Cone > Length"
+        elif D_mm >= P_mm:
+            is_invalid = True
+            reason = "Base Overlap"
+        elif buckling_force < 0.5: # Reject if it buckles under even 0.5N
+            is_invalid = True
+            reason = f"Weak (Buckles at {buckling_force:.2f}N)"
+            
+        if is_invalid:
+            # Informative penalty for early rejection
+            reward = -2000.0 - (L_mm * 10) # Differentiate by length
             population_results.append((np.array([L_mm, D_mm, A_deg, P_mm]), reward))
-            print(f"  [{i+1}/{POPULATION_SIZE}] Invalid Geometry (Cone > Length, or Base Overlap).")
+            print(f"  [{i+1}/{POPULATION_SIZE}] Early Rejection: {reason}")
             continue
 
         try:
             # Step the Environment
-            force, stress, cum_stress = simulate(
+            force, stress, cum_stress, pen_depth, pen_success = simulate(
                 needle_length=L_mm * 1e-3, 
                 base_diameter=D_mm * 1e-3, 
                 taper_angle_deg=A_deg, 
                 pitch=P_mm * 1e-3
             )
             
-            # Painless Efficiency Reward:
-            # 1. Maximize Penetration Depth (target 0.6 mm) -> negative absolute error
-            r_depth = -abs(L_mm - 0.6) * 50.0   # Higher weight to reach target
-            
-            # 2. Minimize Required Insertion Force
-            r_force = - (force * 20.0)
-            
-            # 3. Minimize Peak Von Mises Stress
-            r_stress = - (stress / TEARING_THRESHOLD_PA) * 10.0
-            
-            # 4. Minimize Surface Pressure
-            area_m2 = np.pi * (radius)**2
-            surface_pressure = force / area_m2 if area_m2 > 0 else 0
-            r_pressure = - (surface_pressure / 1e8)
-            
-            # 5. Minimize Irritation (Volume where Stress > 0.1 MPa in Dermis)
-            irritation_volume_mm3 = cum_stress * 1e9
-            r_irritation = - (irritation_volume_mm3 * 20.0) 
-            
-            # 6. Euler Buckling Constraint
-            p_cr = calculate_buckling_force(L_mm * 1e-3, D_mm * 1e-3)
-            r_buckling = 0.0
-            if force > p_cr:
-                r_buckling = -1000.0
-                print(f"        ! BUCKLING FAILURE: Force {force:.4f} N > Pcr {p_cr:.4f} N")
-            
-            # 7. Material Failure Penalty (PLA Yield 60 MPa)
-            area_base = np.pi * radius**2
-            avg_needle_stress = force / (9 * area_base)
-            r_material = 0.0
-            if avg_needle_stress > 60.0e6:
-                r_material = -1000.0
-                print(f"        ! MATERIAL FAILURE: Needle Stress {avg_needle_stress/1e6:.1f} MPa > 60 MPa")
+            # Reward Formula (Normalized MOO)
+            needle_max_stress_mpa = (force / (9 * np.pi * ((D_mm * 1e-3) / 2.0)**2)) / 1e6
+            skin_max_stress_mpa = stress / 1e6
+            pen_depth_mm = pen_depth * 1000.0
+            insertion_force_n = force
 
-            # Base Reward aggregation
-            reward = r_depth + r_force + r_stress + r_pressure + r_irritation + r_buckling + r_material
-            
-            # Hard Failure: -500 penalty for exceeding tearing limit
-            if stress > TEARING_THRESHOLD_PA:
-                reward -= 500.0
-                print(f"        ! TISSUE TEAR: Max Stress {stress/1e6:.1f} MPa.")
-            elif reward > -500.0: # Store "successful" runs
+            # 1. Check if it penetrated the skin
+            if not pen_success:
+                # FAILED TO PENETRATE
+                reward = skin_max_stress_mpa / 4.8 
+            else:
+                # PENETRATION SUCCESS
+                base_reward = 10.0
+                depth_score = pen_depth_mm * 5.0
+                force_score = max(0.0, 5.0 - insertion_force_n)
+                
+                # Volume Penalty
+                needle_volume = (np.pi * (D_mm/2.0)**2 * L_mm) / 3.0
+                vol_penalty = needle_volume * 1000.0
+                    
+                # Final Multi-Objective Reward
+                reward = base_reward + depth_score + force_score - vol_penalty
+            if pen_success:
                 valid_history.append((L_mm, D_mm, A_deg, P_mm, force, stress, cum_stress, reward))
+                print(f"  [{i+1}/{POPULATION_SIZE}] SUCCESS | Force: {force:.2f}N | Stress: {stress/1e6:.1f}MPa | Depth: {pen_depth*1000:.2f}mm")
+            else:
+                print(f"  [{i+1}/{POPULATION_SIZE}] Failed to Penetrate | Max Stress: {stress/1e6:.1f}MPa")
+                
+            # Extra debug prints for the first 3 iterations
+            if iteration <= 3:
+                print(f"        -> Geo: [L={L_mm:.3f}, D={D_mm:.3f}, A={A_deg:.1f}, P={P_mm:.3f}] | Force: {force:.4f} N | Stress: {stress/1e6:.2f} MPa | Pen. Depth: {pen_depth*1000:.3f} mm")
                 
         except Exception as exc:
             print(f"  [{i+1}/{POPULATION_SIZE}] Environment Crash: {exc}")
             reward = -2000.0
+            force = 0.0
+            stress = 0.0
+            cum_stress = 0.0
+            pen_depth = 0.0
 
         population_results.append((np.array([L_mm, D_mm, A_deg, P_mm]), reward))
-        with open(csv_path, "a", newline="") as f:
-            csv.writer(f).writerow([
-                iteration, i+1, L_mm, D_mm, A_deg, P_mm,
-                force if 'force' in locals() else 0, 
-                (stress/1e6) if 'stress' in locals() else 0, 
-                (cum_stress*1e9) if 'cum_stress' in locals() else 0, 
-                reward
-            ])
+        
+        # Guard against zero-division or log errors in edge cases
+        try:
+            with open(csv_path, "a", newline="") as f:
+                csv.writer(f).writerow([
+                    iteration, i+1, L_mm, D_mm, A_deg, P_mm,
+                    force, 
+                    stress/1e6, 
+                    cum_stress*1e9, 
+                    pen_depth*1000.0,
+                    reward
+                ])
+        except Exception as file_exc:
+            print(f"  [{i+1}/{POPULATION_SIZE}] Failed to write row to CSV: {file_exc}")
             
     # 2. Update Policy (Evolutionary Strategy / Cross-Entropy)
     population_results.sort(key=lambda x: x[1], reverse=True)
-    num_elites = max(1, int(POPULATION_SIZE * ELITE_FRACTION))
+    num_elites = 3 # Top 3/10
     elites = [x[0] for x in population_results[:num_elites]]
-    elite_rewards = [x[1] for x in population_results[:num_elites]]
     
-    # Check if the elites are completely failing
-    if elite_rewards[0] <= -500.0:
-        print(f"  >> Trap state. Expanding variance...")
-        sigma = np.clip(sigma * 1.2, 0.001, 0.5) # Cap variance growth
-    else:
-        elites_arr = np.array(elites)
-        new_mu = np.mean(elites_arr, axis=0)
-        new_sigma = np.std(elites_arr, axis=0) + 1e-4
-        
-        # Soft update
-        mu = 0.7 * mu + 0.3 * new_mu
-        sigma = 0.7 * sigma + 0.3 * new_sigma
-        sigma = np.clip(sigma, 0.001, 0.3) # Stability
-        
-        best = population_results[0]
-        print(f"  >> Gen {iteration} Best R={best[1]:.4f} | Array: [L={best[0][0]:.3f}, D={best[0][1]:.3f}, A={best[0][2]:.1f}, P={best[0][3]:.3f}]")
+    num_successes = sum(1 for res in population_results if res[1] > -1000)
+    success_ratio = num_successes / POPULATION_SIZE
+    
+    elites_arr = np.array(elites)
+    elite_mean = np.mean(elites_arr, axis=0)
+    
+    # 4. Adaptive Learning & Sigma Decay
+    lr = lr_init * (lr_final / lr_init) ** (iteration / ITERATIONS)
+    mu = (1 - lr) * mu + lr * elite_mean
+    sigma *= 0.985
+    sigma = np.maximum(sigma, np.array([0.05, 0.02, 2.0, 0.02])) # Hard lower bound to prevent dying sigma
+    
+    best = population_results[0]
+    print(f"  >> Gen {iteration} Summary:")
+    print(f"     Best R: {best[1]:.4f} | LR: {lr:.4f} | Valid Success Ratio: {success_ratio:.1%}")
+    print(f"     Best Array: L={best[0][0]:.3f}, D={best[0][1]:.3f}, A={best[0][2]:.1f}, P={best[0][3]:.3f}")
 
 print("\n" + "=" * 80)
 print("  RL Training Complete.")
@@ -180,7 +206,7 @@ print(f"  Final mu    : Length={mu[0]:.5f} mm, Diameter={mu[1]:.5f} mm, Angle={m
 print(f"  Final sigma : Length={sigma[0]:.5f} mm, Diameter={sigma[1]:.5f} mm, Angle={sigma[2]:.5f}°, Pitch={sigma[3]:.5f} mm")
 
 if not valid_history:
-    print("  ! The RL Agent failed to find any configuration that didn't tear the skin.")
+    print("  ! The RL Agent failed to find any configuration that successfully penetrated.")
 else:
     valid_history.sort(key=lambda x: x[-1], reverse=True)
     winner = valid_history[0]

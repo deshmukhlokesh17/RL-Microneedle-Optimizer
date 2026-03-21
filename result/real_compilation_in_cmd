@@ -1,0 +1,2877 @@
+root@50a266fa88e6:/workspace# python3 param_sweep.py
+  [Init] Globally caching FEniCSx tissue mesh & forms for ultra-fast RL sweep...
+  [Init] Material Assignment: 1600 SC cells, 22400 Dermis cells.
+  [Init] JIT Compiling Linear Elastic Forms...
+  [Init] FEniCSx Caching Complete. Ready for ultra-fast loops.
+
+================================================================================
+  RL Optimization Engine (Evolutionary Strategy): Finding Optimal Array
+  - Learning Type: Gaussian Evolutionary Strategy (RL / Cross-Entropy Method)
+  - Agents: 10 per iteration (all agents share the same multivariate distribution pool)
+  - Mutation step size / Learning rate: Smooth soft-update factor of 0.3
+  - Painless Efficiency Reward enabled.
+================================================================================
+
+[Generation 1/150] Sampling...
+  mu    : L=0.5760, D=0.1800, A=18.9000, P=0.6870
+  sigma : L=0.0500, D=0.0200, A=2.0000, P=0.0200
+  [1/10] Failed to Penetrate | Max Stress: 4.2MPa
+        -> Geo: [L=0.543, D=0.202, A=20.4, P=0.710] | Force: 0.3477 N | Stress: 4.24 MPa | Pen. Depth: 0.543 mm
+  [2/10] Failed to Penetrate | Max Stress: 4.1MPa
+        -> Geo: [L=0.576, D=0.198, A=18.6, P=0.729] | Force: 0.3549 N | Stress: 4.07 MPa | Pen. Depth: 0.576 mm
+  [3/10] SUCCESS | Force: 0.39N | Stress: 4.8MPa | Depth: 0.58mm
+        -> Geo: [L=0.577, D=0.206, A=18.5, P=0.685] | Force: 0.3851 N | Stress: 4.83 MPa | Pen. Depth: 0.577 mm
+  [4/10] SUCCESS | Force: 0.35N | Stress: 4.9MPa | Depth: 0.60mm
+        -> Geo: [L=0.603, D=0.191, A=15.5, P=0.669] | Force: 0.3453 N | Stress: 4.91 MPa | Pen. Depth: 0.600 mm
+  [5/10] Failed to Penetrate | Max Stress: 4.7MPa
+        -> Geo: [L=0.569, D=0.211, A=18.7, P=0.667] | Force: 0.3984 N | Stress: 4.65 MPa | Pen. Depth: 0.569 mm
+  [6/10] Failed to Penetrate | Max Stress: 3.9MPa
+        -> Geo: [L=0.667, D=0.190, A=19.9, P=0.733] | Force: 0.3799 N | Stress: 3.92 MPa | Pen. Depth: 0.667 mm
+  [7/10] Failed to Penetrate | Max Stress: 4.3MPa
+        -> Geo: [L=0.522, D=0.196, A=20.3, P=0.650] | Force: 0.3156 N | Stress: 4.27 MPa | Pen. Depth: 0.522 mm
+  [8/10] Failed to Penetrate | Max Stress: 4.2MPa
+        -> Geo: [L=0.500, D=0.180, A=20.3, P=0.673] | Force: 0.2545 N | Stress: 4.19 MPa | Pen. Depth: 0.500 mm
+  [9/10] Failed to Penetrate | Max Stress: 3.9MPa
+        -> Geo: [L=0.500, D=0.192, A=24.3, P=0.701] | Force: 0.2884 N | Stress: 3.90 MPa | Pen. Depth: 0.500 mm
+  [10/10] Failed to Penetrate | Max Stress: 4.4MPa
+        -> Geo: [L=0.543, D=0.189, A=17.4, P=0.664] | Force: 0.3040 N | Stress: 4.44 MPa | Pen. Depth: 0.543 mm
+  >> Gen 1 Summary:
+     Best R: 11.8692 | LR: 0.0985 | Valid Success Ratio: 100.0%
+     Best Array: L=0.603, D=0.191, A=15.5, P=0.669
+
+[Generation 2/150] Sampling...
+  mu    : L=0.5767, D=0.1823, A=18.7701, P=0.6857
+  sigma : L=0.0500, D=0.0200, A=2.0000, P=0.0200
+  [1/10] SUCCESS | Force: 0.31N | Stress: 4.9MPa | Depth: 0.60mm
+        -> Geo: [L=0.663, D=0.180, A=22.2, P=0.650] | Force: 0.3054 N | Stress: 4.91 MPa | Pen. Depth: 0.600 mm
+  [2/10] Failed to Penetrate | Max Stress: 4.1MPa
+        -> Geo: [L=0.522, D=0.192, A=18.4, P=0.707] | Force: 0.3030 N | Stress: 4.07 MPa | Pen. Depth: 0.522 mm
+  [3/10] Failed to Penetrate | Max Stress: 4.2MPa
+        -> Geo: [L=0.505, D=0.180, A=20.4, P=0.678] | Force: 0.2573 N | Stress: 4.23 MPa | Pen. Depth: 0.505 mm
+  [4/10] Failed to Penetrate | Max Stress: 3.9MPa
+        -> Geo: [L=0.500, D=0.180, A=18.1, P=0.713] | Force: 0.2545 N | Stress: 3.90 MPa | Pen. Depth: 0.500 mm
+  [5/10] Failed to Penetrate | Max Stress: 4.5MPa
+        -> Geo: [L=0.532, D=0.205, A=18.1, P=0.676] | Force: 0.3520 N | Stress: 4.46 MPa | Pen. Depth: 0.532 mm
+  [6/10] Failed to Penetrate | Max Stress: 4.7MPa
+        -> Geo: [L=0.573, D=0.180, A=17.9, P=0.660] | Force: 0.2917 N | Stress: 4.69 MPa | Pen. Depth: 0.573 mm
+  [7/10] Failed to Penetrate | Max Stress: 4.4MPa
+        -> Geo: [L=0.525, D=0.220, A=18.0, P=0.688] | Force: 0.3976 N | Stress: 4.40 MPa | Pen. Depth: 0.525 mm
+  [8/10] SUCCESS | Force: 0.30N | Stress: 4.9MPa | Depth: 0.59mm
+        -> Geo: [L=0.589, D=0.180, A=19.2, P=0.674] | Force: 0.2995 N | Stress: 4.93 MPa | Pen. Depth: 0.589 mm
+  [9/10] SUCCESS | Force: 0.33N | Stress: 5.0MPa | Depth: 0.60mm
+        -> Geo: [L=0.638, D=0.187, A=21.1, P=0.677] | Force: 0.3286 N | Stress: 5.02 MPa | Pen. Depth: 0.600 mm
+  [10/10] SUCCESS | Force: 0.30N | Stress: 4.9MPa | Depth: 0.58mm
+        -> Geo: [L=0.582, D=0.182, A=21.8, P=0.687] | Force: 0.3027 N | Stress: 4.87 MPa | Pen. Depth: 0.582 mm
+  >> Gen 2 Summary:
+     Best R: 12.6509 | LR: 0.0970 | Valid Success Ratio: 100.0%
+     Best Array: L=0.589, D=0.180, A=19.2, P=0.674
+
+[Generation 3/150] Sampling...
+  mu    : L=0.5800, D=0.1821, A=18.9947, P=0.6842
+  sigma : L=0.0500, D=0.0200, A=2.0000, P=0.0200
+  [1/10] Failed to Penetrate | Max Stress: 4.5MPa
+        -> Geo: [L=0.574, D=0.194, A=16.4, P=0.702] | Force: 0.3396 N | Stress: 4.48 MPa | Pen. Depth: 0.574 mm
+  [2/10] Failed to Penetrate | Max Stress: 4.5MPa
+        -> Geo: [L=0.532, D=0.185, A=21.5, P=0.690] | Force: 0.2867 N | Stress: 4.45 MPa | Pen. Depth: 0.532 mm
+  [3/10] Failed to Penetrate | Max Stress: 4.8MPa
+        -> Geo: [L=0.568, D=0.185, A=19.0, P=0.698] | Force: 0.3040 N | Stress: 4.75 MPa | Pen. Depth: 0.568 mm
+  [4/10] SUCCESS | Force: 0.31N | Stress: 5.0MPa | Depth: 0.60mm
+        -> Geo: [L=0.604, D=0.180, A=20.9, P=0.687] | Force: 0.3054 N | Stress: 5.02 MPa | Pen. Depth: 0.600 mm
+  [5/10] Failed to Penetrate | Max Stress: 4.3MPa
+        -> Geo: [L=0.555, D=0.180, A=18.6, P=0.704] | Force: 0.2827 N | Stress: 4.34 MPa | Pen. Depth: 0.555 mm
+  [6/10] Failed to Penetrate | Max Stress: 4.7MPa
+        -> Geo: [L=0.572, D=0.180, A=18.3, P=0.659] | Force: 0.2911 N | Stress: 4.68 MPa | Pen. Depth: 0.572 mm
+  [7/10] SUCCESS | Force: 0.33N | Stress: 4.9MPa | Depth: 0.60mm
+        -> Geo: [L=0.606, D=0.187, A=17.2, P=0.669] | Force: 0.3303 N | Stress: 4.91 MPa | Pen. Depth: 0.600 mm
+  [8/10] Failed to Penetrate | Max Stress: 4.6MPa
+        -> Geo: [L=0.544, D=0.180, A=20.6, P=0.681] | Force: 0.2767 N | Stress: 4.55 MPa | Pen. Depth: 0.544 mm
+  [9/10] Failed to Penetrate | Max Stress: 4.7MPa
+        -> Geo: [L=0.606, D=0.180, A=20.0, P=0.706] | Force: 0.3086 N | Stress: 4.73 MPa | Pen. Depth: 0.606 mm
+  [10/10] Failed to Penetrate | Max Stress: 4.1MPa
+        -> Geo: [L=0.583, D=0.180, A=17.0, P=0.718] | Force: 0.2969 N | Stress: 4.12 MPa | Pen. Depth: 0.583 mm
+  >> Gen 3 Summary:
+     Best R: 12.5680 | LR: 0.0955 | Valid Success Ratio: 100.0%
+     Best Array: L=0.604, D=0.180, A=20.9, P=0.687
+
+[Generation 4/150] Sampling...
+  mu    : L=0.5812, D=0.1823, A=18.9985, P=0.6842
+  sigma : L=0.0500, D=0.0200, A=2.0000, P=0.0200
+  [1/10] Failed to Penetrate | Max Stress: 4.5MPa
+  [2/10] SUCCESS | Force: 0.33N | Stress: 5.0MPa | Depth: 0.59mm
+  [3/10] SUCCESS | Force: 0.36N | Stress: 4.9MPa | Depth: 0.60mm
+  [4/10] Failed to Penetrate | Max Stress: 4.4MPa
+  [5/10] SUCCESS | Force: 0.31N | Stress: 5.0MPa | Depth: 0.60mm
+  [6/10] Failed to Penetrate | Max Stress: 4.3MPa
+  [7/10] Failed to Penetrate | Max Stress: 4.5MPa
+  [8/10] SUCCESS | Force: 0.31N | Stress: 5.0MPa | Depth: 0.60mm
+  [9/10] Failed to Penetrate | Max Stress: 4.4MPa
+  [10/10] SUCCESS | Force: 0.31N | Stress: 4.8MPa | Depth: 0.59mm
+  >> Gen 4 Summary:
+     Best R: 12.5986 | LR: 0.0940 | Valid Success Ratio: 100.0%
+     Best Array: L=0.601, D=0.180, A=19.6, P=0.699
+
+[Generation 5/150] Sampling...
+  mu    : L=0.5825, D=0.1824, A=18.8208, P=0.6842
+  sigma : L=0.0500, D=0.0200, A=2.0000, P=0.0200
+  [1/10] Failed to Penetrate | Max Stress: 4.7MPa
+  [2/10] SUCCESS | Force: 0.31N | Stress: 5.0MPa | Depth: 0.60mm
+  [3/10] SUCCESS | Force: 0.48N | Stress: 5.0MPa | Depth: 0.60mm
+  [4/10] SUCCESS | Force: 0.43N | Stress: 5.0MPa | Depth: 0.60mm
+  [5/10] SUCCESS | Force: 0.30N | Stress: 4.9MPa | Depth: 0.59mm
+  [6/10] Failed to Penetrate | Max Stress: 4.4MPa
+  [7/10] Failed to Penetrate | Max Stress: 4.4MPa
+  [8/10] Failed to Penetrate | Max Stress: 4.5MPa
+  [9/10] SUCCESS | Force: 0.31N | Stress: 4.9MPa | Depth: 0.60mm
+  [10/10] Failed to Penetrate | Max Stress: 4.2MPa
+  >> Gen 5 Summary:
+     Best R: 12.6588 | LR: 0.0926 | Valid Success Ratio: 100.0%
+     Best Array: L=0.587, D=0.180, A=21.2, P=0.679
+
+[Generation 6/150] Sampling...
+  mu    : L=0.5870, D=0.1822, A=18.9761, P=0.6832
+  sigma : L=0.0500, D=0.0200, A=2.0000, P=0.0200
+  [1/10] Failed to Penetrate | Max Stress: 4.6MPa
+  [2/10] Failed to Penetrate | Max Stress: 3.6MPa
+  [3/10] Failed to Penetrate | Max Stress: 4.4MPa
+  [4/10] SUCCESS | Force: 0.31N | Stress: 5.0MPa | Depth: 0.60mm
+  [5/10] SUCCESS | Force: 0.30N | Stress: 4.9MPa | Depth: 0.59mm
+  [6/10] SUCCESS | Force: 0.30N | Stress: 4.9MPa | Depth: 0.60mm
+  [7/10] Failed to Penetrate | Max Stress: 4.5MPa
+  [8/10] Failed to Penetrate | Max Stress: 4.8MPa
+  [9/10] Failed to Penetrate | Max Stress: 4.3MPa
+  [10/10] Failed to Penetrate | Max Stress: 4.0MPa
+  >> Gen 6 Summary:
+     Best R: 12.6474 | LR: 0.0912 | Valid Success Ratio: 100.0%
+     Best Array: L=0.589, D=0.180, A=23.4, P=0.690
+
+[Generation 7/150] Sampling...
+  mu    : L=0.5886, D=0.1820, A=19.2158, P=0.6827
+  sigma : L=0.0500, D=0.0200, A=2.0000, P=0.0200
+  [1/10] SUCCESS | Force: 0.40N | Stress: 4.9MPa | Depth: 0.59mm
+  [2/10] SUCCESS | Force: 0.31N | Stress: 5.0MPa | Depth: 0.60mm
+  [3/10] Failed to Penetrate | Max Stress: 4.5MPa
+  [4/10] SUCCESS | Force: 0.31N | Stress: 5.0MPa | Depth: 0.60mm
+  [5/10] Failed to Penetrate | Max Stress: 4.5MPa
+  [6/10] Failed to Penetrate | Max Stress: 4.5MPa
+  [7/10] SUCCESS | Force: 0.34N | Stress: 5.0MPa | Depth: 0.60mm
+  [8/10] SUCCESS | Force: 0.42N | Stress: 5.0MPa | Depth: 0.60mm
+  [9/10] SUCCESS | Force: 0.31N | Stress: 4.9MPa | Depth: 0.60mm
+  [10/10] SUCCESS | Force: 0.35N | Stress: 5.0MPa | Depth: 0.60mm
+  >> Gen 7 Summary:
+     Best R: 12.5043 | LR: 0.0898 | Valid Success Ratio: 100.0%
+     Best Array: L=0.612, D=0.180, A=23.6, P=0.674
+
+[Generation 8/150] Sampling...
+  mu    : L=0.5919, D=0.1818, A=19.3569, P=0.6821
+  sigma : L=0.0500, D=0.0200, A=2.0000, P=0.0200
+  [1/10] Failed to Penetrate | Max Stress: 4.5MPa
+  [2/10] Failed to Penetrate | Max Stress: 4.5MPa
+  [3/10] SUCCESS | Force: 0.31N | Stress: 5.0MPa | Depth: 0.60mm
+  [4/10] Failed to Penetrate | Max Stress: 4.5MPa
+  [5/10] SUCCESS | Force: 0.32N | Stress: 4.9MPa | Depth: 0.59mm
+  [6/10] Failed to Penetrate | Max Stress: 4.7MPa
+  [7/10] Failed to Penetrate | Max Stress: 4.8MPa
+  [8/10] SUCCESS | Force: 0.32N | Stress: 5.0MPa | Depth: 0.60mm
+  [9/10] SUCCESS | Force: 0.34N | Stress: 5.0MPa | Depth: 0.59mm
+  [10/10] SUCCESS | Force: 0.30N | Stress: 4.9MPa | Depth: 0.60mm
+  >> Gen 8 Summary:
+     Best R: 12.6171 | LR: 0.0884 | Valid Success Ratio: 100.0%
+     Best Array: L=0.597, D=0.180, A=21.0, P=0.669
+
+[Generation 9/150] Sampling...
+  mu    : L=0.5929, D=0.1818, A=19.2833, P=0.6823
+  sigma : L=0.0500, D=0.0200, A=2.0000, P=0.0200
+  [1/10] SUCCESS | Force: 0.31N | Stress: 5.0MPa | Depth: 0.60mm
+  [2/10] SUCCESS | Force: 0.33N | Stress: 5.0MPa | Depth: 0.60mm
+  [3/10] SUCCESS | Force: 0.31N | Stress: 5.0MPa | Depth: 0.60mm
+  [4/10] SUCCESS | Force: 0.33N | Stress: 4.9MPa | Depth: 0.60mm
+  [5/10] SUCCESS | Force: 0.30N | Stress: 4.9MPa | Depth: 0.58mm
+  [6/10] SUCCESS | Force: 0.31N | Stress: 5.0MPa | Depth: 0.60mm
+  [7/10] SUCCESS | Force: 0.34N | Stress: 4.9MPa | Depth: 0.60mm
+  [8/10] SUCCESS | Force: 0.31N | Stress: 4.9MPa | Depth: 0.60mm
+  [9/10] SUCCESS | Force: 0.29N | Stress: 4.8MPa | Depth: 0.58mm
+  [10/10] SUCCESS | Force: 0.31N | Stress: 5.0MPa | Depth: 0.60mm
+  >> Gen 9 Summary:
+     Best R: 12.6938 | LR: 0.0871 | Valid Success Ratio: 100.0%
+     Best Array: L=0.578, D=0.180, A=20.9, P=0.677
+
+[Generation 10/150] Sampling...
+  mu    : L=0.5926, D=0.1817, A=19.2540, P=0.6827
+  sigma : L=0.0500, D=0.0200, A=2.0000, P=0.0200
+  [1/10] Failed to Penetrate | Max Stress: 4.6MPa
+  [2/10] Failed to Penetrate | Max Stress: 4.6MPa
+  [3/10] Failed to Penetrate | Max Stress: 4.7MPa
+  [4/10] SUCCESS | Force: 0.34N | Stress: 4.9MPa | Depth: 0.60mm
+  [5/10] Failed to Penetrate | Max Stress: 3.8MPa
+  [6/10] SUCCESS | Force: 0.34N | Stress: 5.0MPa | Depth: 0.60mm
+  [7/10] Failed to Penetrate | Max Stress: 4.7MPa
+  [8/10] SUCCESS | Force: 0.31N | Stress: 4.9MPa | Depth: 0.60mm
+  [9/10] Failed to Penetrate | Max Stress: 4.1MPa
+  [10/10] Failed to Penetrate | Max Stress: 4.3MPa
+  >> Gen 10 Summary:
+     Best R: 12.3612 | LR: 0.0858 | Valid Success Ratio: 100.0%
+     Best Array: L=0.629, D=0.180, A=21.4, P=0.667
+
+[Generation 11/150] Sampling...
+  mu    : L=0.5943, D=0.1821, A=19.3494, P=0.6818
+  sigma : L=0.0500, D=0.0200, A=2.0000, P=0.0200
+  [1/10] Failed to Penetrate | Max Stress: 4.8MPa
+  [2/10] SUCCESS | Force: 0.37N | Stress: 5.0MPa | Depth: 0.60mm
+  [3/10] SUCCESS | Force: 0.31N | Stress: 5.0MPa | Depth: 0.60mm
+  [4/10] SUCCESS | Force: 0.34N | Stress: 4.9MPa | Depth: 0.63mm
+  [5/10] SUCCESS | Force: 0.37N | Stress: 4.9MPa | Depth: 0.60mm
+  [6/10] SUCCESS | Force: 0.41N | Stress: 5.0MPa | Depth: 0.60mm
+  [7/10] Failed to Penetrate | Max Stress: 4.6MPa
+  [8/10] Failed to Penetrate | Max Stress: 4.4MPa
+  [9/10] Failed to Penetrate | Max Stress: 4.5MPa
+  [10/10] Failed to Penetrate | Max Stress: 4.7MPa
+  >> Gen 11 Summary:
+     Best R: 12.5288 | LR: 0.0845 | Valid Success Ratio: 100.0%
+     Best Array: L=0.609, D=0.180, A=18.3, P=0.695
+
+[Generation 12/150] Sampling...
+  mu    : L=0.5959, D=0.1825, A=19.3223, P=0.6820
+  sigma : L=0.0500, D=0.0200, A=2.0000, P=0.0200
+  [1/10] SUCCESS | Force: 0.32N | Stress: 5.0MPa | Depth: 0.60mm
+  [2/10] Failed to Penetrate | Max Stress: 4.8MPa
+  [3/10] Failed to Penetrate | Max Stress: 4.4MPa
+  [4/10] SUCCESS | Force: 0.30N | Stress: 5.0MPa | Depth: 0.59mm
+  [5/10] Failed to Penetrate | Max Stress: 4.3MPa
+  [6/10] SUCCESS | Force: 0.38N | Stress: 4.8MPa | Depth: 0.62mm
+  [7/10] SUCCESS | Force: 0.34N | Stress: 4.9MPa | Depth: 0.60mm
+  [8/10] SUCCESS | Force: 0.34N | Stress: 4.9MPa | Depth: 0.60mm
+  [9/10] SUCCESS | Force: 0.31N | Stress: 5.0MPa | Depth: 0.60mm
+  [10/10] Failed to Penetrate | Max Stress: 4.5MPa
+  >> Gen 12 Summary:
+     Best R: 12.6398 | LR: 0.0832 | Valid Success Ratio: 100.0%
+     Best Array: L=0.591, D=0.180, A=17.9, P=0.687
+
+[Generation 13/150] Sampling...
+  mu    : L=0.5962, D=0.1826, A=19.3852, P=0.6816
+  sigma : L=0.0500, D=0.0200, A=2.0000, P=0.0200
+  [1/10] Failed to Penetrate | Max Stress: 4.6MPa
+  [2/10] SUCCESS | Force: 0.31N | Stress: 4.9MPa | Depth: 0.60mm
+  [3/10] Failed to Penetrate | Max Stress: 4.6MPa
+  [4/10] SUCCESS | Force: 0.33N | Stress: 4.9MPa | Depth: 0.60mm
+  [5/10] SUCCESS | Force: 0.38N | Stress: 5.1MPa | Depth: 0.65mm
+  [6/10] SUCCESS | Force: 0.30N | Stress: 5.0MPa | Depth: 0.60mm
+  [7/10] SUCCESS | Force: 0.35N | Stress: 5.0MPa | Depth: 0.60mm
+  [8/10] Failed to Penetrate | Max Stress: 4.7MPa
+  [9/10] Failed to Penetrate | Max Stress: 4.6MPa
+  [10/10] Failed to Penetrate | Max Stress: 4.2MPa
+  >> Gen 13 Summary:
+     Best R: 12.6101 | LR: 0.0819 | Valid Success Ratio: 100.0%
+     Best Array: L=0.599, D=0.180, A=17.4, P=0.696
+
+[Generation 14/150] Sampling...
+  mu    : L=0.5968, D=0.1826, A=19.2966, P=0.6807
+  sigma : L=0.0500, D=0.0200, A=2.0000, P=0.0200
+  [1/10] Failed to Penetrate | Max Stress: 4.1MPa
+  [2/10] SUCCESS | Force: 0.36N | Stress: 4.9MPa | Depth: 0.62mm
+  [3/10] Failed to Penetrate | Max Stress: 4.5MPa
+  [4/10] SUCCESS | Force: 0.32N | Stress: 5.0MPa | Depth: 0.60mm
+  [5/10] Failed to Penetrate | Max Stress: 4.4MPa
+  [6/10] Failed to Penetrate | Max Stress: 4.8MPa
+  [7/10] SUCCESS | Force: 0.41N | Stress: 5.0MPa | Depth: 0.60mm
+  [8/10] Failed to Penetrate | Max Stress: 4.3MPa
+  [9/10] SUCCESS | Force: 0.32N | Stress: 4.9MPa | Depth: 0.63mm
+  [10/10] Failed to Penetrate | Max Stress: 4.6MPa
+  >> Gen 14 Summary:
+     Best R: 12.5031 | LR: 0.0807 | Valid Success Ratio: 100.0%
+     Best Array: L=0.626, D=0.180, A=17.2, P=0.706
+
+[Generation 15/150] Sampling...
+  mu    : L=0.5994, D=0.1828, A=19.3222, P=0.6820
+  sigma : L=0.0500, D=0.0200, A=2.0000, P=0.0200
+  [1/10] Failed to Penetrate | Max Stress: 4.1MPa
+  [2/10] SUCCESS | Force: 0.33N | Stress: 4.9MPa | Depth: 0.58mm
+  [3/10] SUCCESS | Force: 0.33N | Stress: 5.0MPa | Depth: 0.60mm
+  [4/10] SUCCESS | Force: 0.31N | Stress: 5.0MPa | Depth: 0.60mm
+  [5/10] Failed to Penetrate | Max Stress: 4.1MPa
+  [6/10] SUCCESS | Force: 0.35N | Stress: 5.0MPa | Depth: 0.60mm
+  [7/10] SUCCESS | Force: 0.45N | Stress: 5.0MPa | Depth: 0.60mm
+  [8/10] Failed to Penetrate | Max Stress: 4.5MPa
+  [9/10] SUCCESS | Force: 0.31N | Stress: 5.0MPa | Depth: 0.60mm
+  [10/10] Failed to Penetrate | Max Stress: 4.8MPa
+  >> Gen 15 Summary:
+     Best R: 12.5480 | LR: 0.0794 | Valid Success Ratio: 100.0%
+     Best Array: L=0.607, D=0.180, A=22.4, P=0.691
+
+[Generation 16/150] Sampling...
+  mu    : L=0.6012, D=0.1828, A=19.3473, P=0.6820
+  sigma : L=0.0500, D=0.0200, A=2.0000, P=0.0200
+  [1/10] SUCCESS | Force: 0.31N | Stress: 5.0MPa | Depth: 0.60mm
+  [2/10] SUCCESS | Force: 0.41N | Stress: 4.8MPa | Depth: 0.62mm
+  [3/10] SUCCESS | Force: 0.31N | Stress: 4.9MPa | Depth: 0.60mm
+  [4/10] SUCCESS | Force: 0.34N | Stress: 5.0MPa | Depth: 0.60mm
+  [5/10] Failed to Penetrate | Max Stress: 4.6MPa
+  [6/10] Failed to Penetrate | Max Stress: 3.2MPa
+  [7/10] Failed to Penetrate | Max Stress: 4.4MPa
+  [8/10] Failed to Penetrate | Max Stress: 4.3MPa
+  [9/10] SUCCESS | Force: 0.30N | Stress: 5.0MPa | Depth: 0.60mm
+  [10/10] SUCCESS | Force: 0.37N | Stress: 5.0MPa | Depth: 0.60mm
+  >> Gen 16 Summary:
+     Best R: 12.6105 | LR: 0.0782 | Valid Success Ratio: 100.0%
+     Best Array: L=0.599, D=0.180, A=20.6, P=0.677
+
+[Generation 17/150] Sampling...
+  mu    : L=0.6022, D=0.1826, A=19.3637, P=0.6817
+  sigma : L=0.0500, D=0.0200, A=2.0000, P=0.0200
+  [1/10] SUCCESS | Force: 0.31N | Stress: 5.0MPa | Depth: 0.60mm
+  [2/10] Failed to Penetrate | Max Stress: 4.7MPa
+  [3/10] Failed to Penetrate | Max Stress: 4.8MPa
+  [4/10] SUCCESS | Force: 0.31N | Stress: 5.0MPa | Depth: 0.60mm
+  [5/10] SUCCESS | Force: 0.31N | Stress: 4.9MPa | Depth: 0.60mm
+  [6/10] Failed to Penetrate | Max Stress: 4.7MPa
+  [7/10] SUCCESS | Force: 0.32N | Stress: 5.0MPa | Depth: 0.60mm
+  [8/10] Failed to Penetrate | Max Stress: 4.7MPa
+  [9/10] SUCCESS | Force: 0.33N | Stress: 5.1MPa | Depth: 0.65mm
+  [10/10] Failed to Penetrate | Max Stress: 4.2MPa
+  >> Gen 17 Summary:
+     Best R: 12.5886 | LR: 0.0770 | Valid Success Ratio: 100.0%
+     Best Array: L=0.602, D=0.180, A=17.0, P=0.671
+
+[Generation 18/150] Sampling...
+  mu    : L=0.6039, D=0.1825, A=19.3698, P=0.6818
+  sigma : L=0.0500, D=0.0200, A=2.0000, P=0.0200
+  [1/10] Failed to Penetrate | Max Stress: 4.7MPa
+  [2/10] Failed to Penetrate | Max Stress: 4.5MPa
+  [3/10] SUCCESS | Force: 0.36N | Stress: 5.0MPa | Depth: 0.60mm
+  [4/10] SUCCESS | Force: 0.34N | Stress: 5.0MPa | Depth: 0.60mm
+  [5/10] SUCCESS | Force: 0.31N | Stress: 5.0MPa | Depth: 0.60mm
+  [6/10] Failed to Penetrate | Max Stress: 4.4MPa
+  [7/10] Failed to Penetrate | Max Stress: 4.8MPa
+  [8/10] SUCCESS | Force: 0.30N | Stress: 4.9MPa | Depth: 0.59mm
+  [9/10] SUCCESS | Force: 0.31N | Stress: 5.0MPa | Depth: 0.60mm
+  [10/10] Failed to Penetrate | Max Stress: 4.4MPa
+  >> Gen 18 Summary:
+     Best R: 12.6460 | LR: 0.0759 | Valid Success Ratio: 100.0%
+     Best Array: L=0.590, D=0.180, A=19.7, P=0.690
+
+[Generation 19/150] Sampling...
+  mu    : L=0.6047, D=0.1825, A=19.3208, P=0.6821
+  sigma : L=0.0500, D=0.0200, A=2.0000, P=0.0200
+  [1/10] Failed to Penetrate | Max Stress: 4.6MPa
+  [2/10] Failed to Penetrate | Max Stress: 4.4MPa
+  [3/10] SUCCESS | Force: 0.45N | Stress: 5.1MPa | Depth: 0.65mm
+  [4/10] Failed to Penetrate | Max Stress: 4.7MPa
+  [5/10] SUCCESS | Force: 0.33N | Stress: 4.9MPa | Depth: 0.58mm
+  [6/10] SUCCESS | Force: 0.35N | Stress: 4.9MPa | Depth: 0.60mm
+  [7/10] SUCCESS | Force: 0.31N | Stress: 5.0MPa | Depth: 0.60mm
+  [8/10] SUCCESS | Force: 0.34N | Stress: 5.1MPa | Depth: 0.65mm
+  [9/10] Failed to Penetrate | Max Stress: 4.4MPa
+  [10/10] Failed to Penetrate | Max Stress: 4.3MPa
+  >> Gen 19 Summary:
+     Best R: 12.3078 | LR: 0.0747 | Valid Success Ratio: 100.0%
+     Best Array: L=0.635, D=0.180, A=21.2, P=0.685
+
+[Generation 20/150] Sampling...
+  mu    : L=0.6063, D=0.1827, A=19.4220, P=0.6826
+  sigma : L=0.0500, D=0.0200, A=2.0000, P=0.0200
+  [1/10] Failed to Penetrate | Max Stress: 3.6MPa
+  [2/10] SUCCESS | Force: 0.29N | Stress: 4.8MPa | Depth: 0.58mm
+  [3/10] Failed to Penetrate | Max Stress: 4.5MPa
+  [4/10] Failed to Penetrate | Max Stress: 4.4MPa
+  [5/10] Failed to Penetrate | Max Stress: 4.6MPa
+  [6/10] Failed to Penetrate | Max Stress: 4.7MPa
+  [7/10] SUCCESS | Force: 0.31N | Stress: 4.9MPa | Depth: 0.60mm
+  [8/10] SUCCESS | Force: 0.40N | Stress: 5.0MPa | Depth: 0.60mm
+  [9/10] Failed to Penetrate | Max Stress: 4.6MPa
+  [10/10] Failed to Penetrate | Max Stress: 4.2MPa
+  >> Gen 20 Summary:
+     Best R: 12.6898 | LR: 0.0736 | Valid Success Ratio: 100.0%
+     Best Array: L=0.579, D=0.180, A=18.4, P=0.683
+
+[Generation 21/150] Sampling...
+  mu    : L=0.6076, D=0.1831, A=19.4114, P=0.6822
+  sigma : L=0.0500, D=0.0200, A=2.0000, P=0.0200
+  [1/10] SUCCESS | Force: 0.51N | Stress: 5.0MPa | Depth: 0.60mm
+  [2/10] SUCCESS | Force: 0.31N | Stress: 4.9MPa | Depth: 0.60mm
+  [3/10] SUCCESS | Force: 0.31N | Stress: 5.0MPa | Depth: 0.60mm
+  [4/10] Failed to Penetrate | Max Stress: 4.6MPa
+  [5/10] SUCCESS | Force: 0.39N | Stress: 5.1MPa | Depth: 0.65mm
+  [6/10] Failed to Penetrate | Max Stress: 4.6MPa
+  [7/10] SUCCESS | Force: 0.34N | Stress: 5.0MPa | Depth: 0.60mm
+  [8/10] SUCCESS | Force: 0.31N | Stress: 5.0MPa | Depth: 0.60mm
+  [9/10] Failed to Penetrate | Max Stress: 4.7MPa
+  [10/10] Failed to Penetrate | Max Stress: 4.0MPa
+  >> Gen 21 Summary:
+     Best R: 12.3478 | LR: 0.0724 | Valid Success Ratio: 100.0%
+     Best Array: L=0.616, D=0.182, A=22.4, P=0.678
+
+[Generation 22/150] Sampling...
+  mu    : L=0.6100, D=0.1829, A=19.4157, P=0.6818
+  sigma : L=0.0500, D=0.0200, A=2.0000, P=0.0200
+  [1/10] Failed to Penetrate | Max Stress: 4.3MPa
+  [2/10] Failed to Penetrate | Max Stress: 4.2MPa
+  [3/10] SUCCESS | Force: 0.31N | Stress: 4.9MPa | Depth: 0.60mm
+  [4/10] SUCCESS | Force: 0.36N | Stress: 5.0MPa | Depth: 0.60mm
+  [5/10] SUCCESS | Force: 0.55N | Stress: 5.0MPa | Depth: 0.60mm
+  [6/10] Failed to Penetrate | Max Stress: 4.4MPa
+  [7/10] Failed to Penetrate | Max Stress: 4.6MPa
+  [8/10] Failed to Penetrate | Max Stress: 4.6MPa
+  [9/10] Failed to Penetrate | Max Stress: 4.0MPa
+  [10/10] SUCCESS | Force: 0.32N | Stress: 5.0MPa | Depth: 0.60mm
+  >> Gen 22 Summary:
+     Best R: 12.2516 | LR: 0.0713 | Valid Success Ratio: 100.0%
+     Best Array: L=0.610, D=0.184, A=19.2, P=0.685
+
+[Generation 23/150] Sampling...
+  mu    : L=0.6135, D=0.1832, A=19.3575, P=0.6813
+  sigma : L=0.0500, D=0.0200, A=2.0000, P=0.0200
+  [1/10] Failed to Penetrate | Max Stress: 4.2MPa
+  [2/10] SUCCESS | Force: 0.31N | Stress: 5.0MPa | Depth: 0.60mm
+  [3/10] SUCCESS | Force: 0.33N | Stress: 4.9MPa | Depth: 0.59mm
+  [4/10] SUCCESS | Force: 0.43N | Stress: 4.9MPa | Depth: 0.60mm
+  [5/10] SUCCESS | Force: 0.31N | Stress: 5.0MPa | Depth: 0.60mm
+  [6/10] Failed to Penetrate | Max Stress: 4.7MPa
+  [7/10] SUCCESS | Force: 0.31N | Stress: 5.0MPa | Depth: 0.60mm
+  [8/10] SUCCESS | Force: 0.38N | Stress: 5.1MPa | Depth: 0.65mm
+  [9/10] SUCCESS | Force: 0.36N | Stress: 4.9MPa | Depth: 0.59mm
+  [10/10] SUCCESS | Force: 0.31N | Stress: 4.9MPa | Depth: 0.60mm
+  >> Gen 23 Summary:
+     Best R: 12.5004 | LR: 0.0703 | Valid Success Ratio: 100.0%
+     Best Array: L=0.612, D=0.180, A=22.8, P=0.681
+
+[Generation 24/150] Sampling...
+  mu    : L=0.6149, D=0.1830, A=19.5416, P=0.6811
+  sigma : L=0.0500, D=0.0200, A=2.0000, P=0.0200
+  [1/10] SUCCESS | Force: 0.47N | Stress: 5.0MPa | Depth: 0.60mm
+  [2/10] Failed to Penetrate | Max Stress: 4.6MPa
+  [3/10] SUCCESS | Force: 0.33N | Stress: 5.0MPa | Depth: 0.60mm
+  [4/10] Failed to Penetrate | Max Stress: 4.7MPa
+  [5/10] SUCCESS | Force: 0.32N | Stress: 5.0MPa | Depth: 0.60mm
+  [6/10] Failed to Penetrate | Max Stress: 4.7MPa
+  [7/10] SUCCESS | Force: 0.44N | Stress: 4.9MPa | Depth: 0.59mm
+  [8/10] Failed to Penetrate | Max Stress: 4.6MPa
+  [9/10] SUCCESS | Force: 0.42N | Stress: 5.1MPa | Depth: 0.65mm
+  [10/10] SUCCESS | Force: 0.31N | Stress: 4.9MPa | Depth: 0.60mm
+  >> Gen 24 Summary:
+     Best R: 12.4971 | LR: 0.0692 | Valid Success Ratio: 100.0%
+     Best Array: L=0.613, D=0.180, A=21.0, P=0.666
+
+[Generation 25/150] Sampling...
+  mu    : L=0.6154, D=0.1830, A=19.4334, P=0.6809
+  sigma : L=0.0500, D=0.0200, A=2.0000, P=0.0200
+  [1/10] Failed to Penetrate | Max Stress: 4.6MPa
+  [2/10] SUCCESS | Force: 0.30N | Stress: 4.9MPa | Depth: 0.59mm
+  [3/10] SUCCESS | Force: 0.31N | Stress: 4.9MPa | Depth: 0.60mm
+  [4/10] SUCCESS | Force: 0.32N | Stress: 4.9MPa | Depth: 0.63mm
+  [5/10] SUCCESS | Force: 0.30N | Stress: 4.9MPa | Depth: 0.58mm
+  [6/10] SUCCESS | Force: 0.36N | Stress: 4.9MPa | Depth: 0.60mm
+  [7/10] SUCCESS | Force: 0.31N | Stress: 5.0MPa | Depth: 0.60mm
+  [8/10] SUCCESS | Force: 0.31N | Stress: 4.9MPa | Depth: 0.60mm
+  [9/10] SUCCESS | Force: 0.32N | Stress: 5.0MPa | Depth: 0.60mm
+  [10/10] Failed to Penetrate | Max Stress: 4.4MPa
+  >> Gen 25 Summary:
+     Best R: 12.6843 | LR: 0.0681 | Valid Success Ratio: 100.0%
+     Best Array: L=0.580, D=0.180, A=20.3, P=0.687
+
+[Generation 26/150] Sampling...
+  mu    : L=0.6144, D=0.1828, A=19.5095, P=0.6815
+  sigma : L=0.0500, D=0.0200, A=2.0000, P=0.0200
+  [1/10] SUCCESS | Force: 0.37N | Stress: 5.0MPa | Depth: 0.60mm
+  [2/10] SUCCESS | Force: 0.31N | Stress: 4.9MPa | Depth: 0.60mm
+  [3/10] SUCCESS | Force: 0.31N | Stress: 5.0MPa | Depth: 0.60mm
+  [4/10] SUCCESS | Force: 0.47N | Stress: 5.0MPa | Depth: 0.60mm
+  [5/10] SUCCESS | Force: 0.32N | Stress: 5.0MPa | Depth: 0.60mm
+  [6/10] SUCCESS | Force: 0.30N | Stress: 4.9MPa | Depth: 0.59mm
+  [7/10] SUCCESS | Force: 0.64N | Stress: 5.1MPa | Depth: 0.65mm
+  [8/10] SUCCESS | Force: 0.43N | Stress: 5.0MPa | Depth: 0.60mm
+  [9/10] SUCCESS | Force: 0.36N | Stress: 4.9MPa | Depth: 0.60mm
+  [10/10] Failed to Penetrate | Max Stress: 4.6MPa
+  >> Gen 26 Summary:
+     Best R: 12.6579 | LR: 0.0671 | Valid Success Ratio: 100.0%
+     Best Array: L=0.587, D=0.180, A=18.8, P=0.688
+
+[Generation 27/150] Sampling...
+  mu    : L=0.6132, D=0.1827, A=19.4919, P=0.6820
+  sigma : L=0.0500, D=0.0200, A=2.0000, P=0.0200
+  [1/10] SUCCESS | Force: 0.32N | Stress: 4.9MPa | Depth: 0.60mm
+  [2/10] SUCCESS | Force: 0.34N | Stress: 5.0MPa | Depth: 0.60mm
+  [3/10] SUCCESS | Force: 0.38N | Stress: 4.9MPa | Depth: 0.60mm
+  [4/10] Failed to Penetrate | Max Stress: 4.5MPa
+  [5/10] SUCCESS | Force: 0.31N | Stress: 5.0MPa | Depth: 0.60mm
+  [6/10] SUCCESS | Force: 0.38N | Stress: 5.0MPa | Depth: 0.60mm
+  [7/10] SUCCESS | Force: 0.46N | Stress: 5.0MPa | Depth: 0.60mm
+  [8/10] SUCCESS | Force: 0.31N | Stress: 4.9MPa | Depth: 0.59mm
+  [9/10] Failed to Penetrate | Max Stress: 4.8MPa
+  [10/10] SUCCESS | Force: 0.31N | Stress: 5.0MPa | Depth: 0.60mm
+  >> Gen 27 Summary:
+     Best R: 12.5574 | LR: 0.0661 | Valid Success Ratio: 100.0%
+     Best Array: L=0.606, D=0.180, A=18.0, P=0.674
+
+[Generation 28/150] Sampling...
+  mu    : L=0.6123, D=0.1828, A=19.5074, P=0.6819
+  sigma : L=0.0500, D=0.0200, A=2.0000, P=0.0200
+  [1/10] SUCCESS | Force: 0.30N | Stress: 4.9MPa | Depth: 0.58mm
+  [2/10] Failed to Penetrate | Max Stress: 4.6MPa
+  [3/10] SUCCESS | Force: 0.42N | Stress: 5.0MPa | Depth: 0.60mm
+  [4/10] SUCCESS | Force: 0.33N | Stress: 5.0MPa | Depth: 0.60mm
+  [5/10] SUCCESS | Force: 0.33N | Stress: 5.0MPa | Depth: 0.60mm
+  [6/10] Failed to Penetrate | Max Stress: 3.7MPa
+  [7/10] SUCCESS | Force: 0.31N | Stress: 5.0MPa | Depth: 0.60mm
+  [8/10] SUCCESS | Force: 0.29N | Stress: 4.8MPa | Depth: 0.58mm
+  [9/10] SUCCESS | Force: 0.34N | Stress: 4.8MPa | Depth: 0.58mm
+  [10/10] SUCCESS | Force: 0.31N | Stress: 5.0MPa | Depth: 0.60mm
+  >> Gen 28 Summary:
+     Best R: 12.6940 | LR: 0.0651 | Valid Success Ratio: 100.0%
+     Best Array: L=0.578, D=0.180, A=19.2, P=0.671
+
+[Generation 29/150] Sampling...
+  mu    : L=0.6112, D=0.1826, A=19.3885, P=0.6813
+  sigma : L=0.0500, D=0.0200, A=2.0000, P=0.0200
+  [1/10] Failed to Penetrate | Max Stress: 3.8MPa
+  [2/10] Failed to Penetrate | Max Stress: 3.4MPa
+  [3/10] SUCCESS | Force: 0.31N | Stress: 5.0MPa | Depth: 0.60mm
+  [4/10] SUCCESS | Force: 0.31N | Stress: 5.0MPa | Depth: 0.60mm
+  [5/10] SUCCESS | Force: 0.33N | Stress: 4.9MPa | Depth: 0.59mm
+  [6/10] SUCCESS | Force: 0.31N | Stress: 5.0MPa | Depth: 0.60mm
+  [7/10] Failed to Penetrate | Max Stress: 4.3MPa
+  [8/10] Failed to Penetrate | Max Stress: 4.8MPa
+  [9/10] Failed to Penetrate | Max Stress: 4.7MPa
+  [10/10] Failed to Penetrate | Max Stress: 4.4MPa
+  >> Gen 29 Summary:
+     Best R: 12.5934 | LR: 0.0641 | Valid Success Ratio: 100.0%
+     Best Array: L=0.601, D=0.180, A=17.3, P=0.692
+
+[Generation 30/150] Sampling...
+  mu    : L=0.6117, D=0.1825, A=19.3307, P=0.6819
+  sigma : L=0.0500, D=0.0200, A=2.0000, P=0.0200
+  [1/10] Failed to Penetrate | Max Stress: 4.5MPa
+  [2/10] Failed to Penetrate | Max Stress: 4.5MPa
+  [3/10] SUCCESS | Force: 0.32N | Stress: 5.0MPa | Depth: 0.60mm
+  [4/10] Failed to Penetrate | Max Stress: 4.5MPa
+  [5/10] Failed to Penetrate | Max Stress: 4.8MPa
+  [6/10] SUCCESS | Force: 0.30N | Stress: 4.9MPa | Depth: 0.58mm
+  [7/10] SUCCESS | Force: 0.29N | Stress: 4.8MPa | Depth: 0.58mm
+  [8/10] SUCCESS | Force: 0.31N | Stress: 5.0MPa | Depth: 0.60mm
+  [9/10] SUCCESS | Force: 0.43N | Stress: 5.0MPa | Depth: 0.60mm
+  [10/10] Failed to Penetrate | Max Stress: 4.6MPa
+  >> Gen 30 Summary:
+     Best R: 12.7046 | LR: 0.0631 | Valid Success Ratio: 100.0%
+     Best Array: L=0.575, D=0.180, A=17.7, P=0.673
+
+[Generation 31/150] Sampling...
+  mu    : L=0.6108, D=0.1823, A=19.4173, P=0.6816
+  sigma : L=0.0500, D=0.0200, A=2.0000, P=0.0200
+  [1/10] Failed to Penetrate | Max Stress: 4.6MPa
+  [2/10] SUCCESS | Force: 0.45N | Stress: 4.9MPa | Depth: 0.60mm
+  [3/10] SUCCESS | Force: 0.31N | Stress: 5.0MPa | Depth: 0.60mm
+  [4/10] SUCCESS | Force: 0.31N | Stress: 5.0MPa | Depth: 0.60mm
+  [5/10] SUCCESS | Force: 0.43N | Stress: 5.1MPa | Depth: 0.65mm
+  [6/10] SUCCESS | Force: 0.31N | Stress: 4.9MPa | Depth: 0.60mm
+  [7/10] SUCCESS | Force: 0.30N | Stress: 5.0MPa | Depth: 0.59mm
+  [8/10] Failed to Penetrate | Max Stress: 4.8MPa
+  [9/10] SUCCESS | Force: 0.40N | Stress: 5.0MPa | Depth: 0.60mm
+  [10/10] Failed to Penetrate | Max Stress: 4.8MPa
+  >> Gen 31 Summary:
+     Best R: 12.6304 | LR: 0.0621 | Valid Success Ratio: 100.0%
+     Best Array: L=0.594, D=0.180, A=19.6, P=0.695
+
+[Generation 32/150] Sampling...
+  mu    : L=0.6114, D=0.1822, A=19.4673, P=0.6812
+  sigma : L=0.0500, D=0.0200, A=2.0000, P=0.0200
+  [1/10] Failed to Penetrate | Max Stress: 4.5MPa
+  [2/10] Failed to Penetrate | Max Stress: 4.8MPa
+  [3/10] SUCCESS | Force: 0.35N | Stress: 5.0MPa | Depth: 0.60mm
+  [4/10] SUCCESS | Force: 0.31N | Stress: 4.9MPa | Depth: 0.60mm
+  [5/10] SUCCESS | Force: 0.31N | Stress: 4.9MPa | Depth: 0.60mm
+  [6/10] Failed to Penetrate | Max Stress: 4.7MPa
+  [7/10] SUCCESS | Force: 0.35N | Stress: 5.0MPa | Depth: 0.59mm
+  [8/10] SUCCESS | Force: 0.31N | Stress: 5.0MPa | Depth: 0.60mm
+  [9/10] SUCCESS | Force: 0.39N | Stress: 4.8MPa | Depth: 0.58mm
+  [10/10] SUCCESS | Force: 0.31N | Stress: 5.0MPa | Depth: 0.60mm
+  >> Gen 32 Summary:
+     Best R: 12.4295 | LR: 0.0612 | Valid Success Ratio: 100.0%
+     Best Array: L=0.621, D=0.180, A=21.1, P=0.666
+
+[Generation 33/150] Sampling...
+  mu    : L=0.6122, D=0.1821, A=19.5203, P=0.6805
+  sigma : L=0.0500, D=0.0200, A=2.0000, P=0.0200
+  [1/10] SUCCESS | Force: 0.37N | Stress: 5.1MPa | Depth: 0.65mm
+  [2/10] Failed to Penetrate | Max Stress: 4.8MPa
+  [3/10] Failed to Penetrate | Max Stress: 4.6MPa
+  [4/10] SUCCESS | Force: 0.43N | Stress: 5.0MPa | Depth: 0.60mm
+  [5/10] SUCCESS | Force: 0.31N | Stress: 4.9MPa | Depth: 0.60mm
+  [6/10] Failed to Penetrate | Max Stress: 4.7MPa
+  [7/10] SUCCESS | Force: 0.40N | Stress: 5.0MPa | Depth: 0.60mm
+  [8/10] SUCCESS | Force: 0.31N | Stress: 5.0MPa | Depth: 0.60mm
+  [9/10] SUCCESS | Force: 0.30N | Stress: 4.9MPa | Depth: 0.58mm
+  [10/10] SUCCESS | Force: 0.31N | Stress: 5.0MPa | Depth: 0.60mm
+  >> Gen 33 Summary:
+     Best R: 12.6753 | LR: 0.0603 | Valid Success Ratio: 100.0%
+     Best Array: L=0.582, D=0.180, A=19.2, P=0.671
+
+[Generation 34/150] Sampling...
+  mu    : L=0.6116, D=0.1819, A=19.4521, P=0.6802
+  sigma : L=0.0500, D=0.0200, A=2.0000, P=0.0200
+  [1/10] SUCCESS | Force: 0.47N | Stress: 4.9MPa | Depth: 0.60mm
+  [2/10] Failed to Penetrate | Max Stress: 4.3MPa
+  [3/10] SUCCESS | Force: 0.31N | Stress: 5.0MPa | Depth: 0.60mm
+  [4/10] SUCCESS | Force: 0.41N | Stress: 5.1MPa | Depth: 0.65mm
+  [5/10] Failed to Penetrate | Max Stress: 4.7MPa
+  [6/10] Failed to Penetrate | Max Stress: 4.5MPa
+  [7/10] Failed to Penetrate | Max Stress: 4.7MPa
+  [8/10] Failed to Penetrate | Max Stress: 4.6MPa
+  [9/10] Failed to Penetrate | Max Stress: 4.4MPa
+  [10/10] SUCCESS | Force: 0.33N | Stress: 5.0MPa | Depth: 0.60mm
+  >> Gen 34 Summary:
+     Best R: 12.3969 | LR: 0.0593 | Valid Success Ratio: 100.0%
+     Best Array: L=0.625, D=0.180, A=20.5, P=0.688
+
+[Generation 35/150] Sampling...
+  mu    : L=0.6127, D=0.1824, A=19.5176, P=0.6807
+  sigma : L=0.0500, D=0.0200, A=2.0000, P=0.0200
+  [1/10] SUCCESS | Force: 0.32N | Stress: 4.9MPa | Depth: 0.60mm
+  [2/10] Failed to Penetrate | Max Stress: 4.8MPa
+  [3/10] SUCCESS | Force: 0.30N | Stress: 4.9MPa | Depth: 0.59mm
+  [4/10] SUCCESS | Force: 0.30N | Stress: 4.9MPa | Depth: 0.60mm
+  [5/10] Failed to Penetrate | Max Stress: 4.8MPa
+  [6/10] SUCCESS | Force: 0.31N | Stress: 4.9MPa | Depth: 0.60mm
+  [7/10] Failed to Penetrate | Max Stress: 4.6MPa
+  [8/10] SUCCESS | Force: 0.42N | Stress: 4.9MPa | Depth: 0.59mm
+  [9/10] SUCCESS | Force: 0.37N | Stress: 5.0MPa | Depth: 0.60mm
+  [10/10] Failed to Penetrate | Max Stress: 4.4MPa
+  >> Gen 35 Summary:
+     Best R: 12.6420 | LR: 0.0584 | Valid Success Ratio: 100.0%
+     Best Array: L=0.591, D=0.180, A=21.9, P=0.688
+
+[Generation 36/150] Sampling...
+  mu    : L=0.6121, D=0.1823, A=19.5837, P=0.6796
+  sigma : L=0.0500, D=0.0200, A=2.0000, P=0.0200
+  [1/10] SUCCESS | Force: 0.50N | Stress: 4.9MPa | Depth: 0.60mm
+  [2/10] SUCCESS | Force: 0.31N | Stress: 5.0MPa | Depth: 0.60mm
+  [3/10] Failed to Penetrate | Max Stress: 4.4MPa
+  [4/10] SUCCESS | Force: 0.46N | Stress: 5.0MPa | Depth: 0.60mm
+  [5/10] Failed to Penetrate | Max Stress: 4.8MPa
+  [6/10] SUCCESS | Force: 0.33N | Stress: 5.1MPa | Depth: 0.65mm
+  [7/10] SUCCESS | Force: 0.31N | Stress: 5.0MPa | Depth: 0.60mm
+  [8/10] SUCCESS | Force: 0.31N | Stress: 5.0MPa | Depth: 0.60mm
+  [9/10] SUCCESS | Force: 0.31N | Stress: 5.0MPa | Depth: 0.60mm
+  [10/10] Failed to Penetrate | Max Stress: 4.7MPa
+  >> Gen 36 Summary:
+     Best R: 12.4096 | LR: 0.0575 | Valid Success Ratio: 100.0%
+     Best Array: L=0.649, D=0.180, A=20.4, P=0.711
+
+[Generation 37/150] Sampling...
+  mu    : L=0.6134, D=0.1822, A=19.5540, P=0.6802
+  sigma : L=0.0500, D=0.0200, A=2.0000, P=0.0200
+  [1/10] Failed to Penetrate | Max Stress: 4.5MPa
+  [2/10] Failed to Penetrate | Max Stress: 4.7MPa
+  [3/10] SUCCESS | Force: 0.33N | Stress: 5.0MPa | Depth: 0.64mm
+  [4/10] Failed to Penetrate | Max Stress: 4.6MPa
+  [5/10] Failed to Penetrate | Max Stress: 4.6MPa
+  [6/10] Failed to Penetrate | Max Stress: 4.6MPa
+  [7/10] Failed to Penetrate | Max Stress: 4.2MPa
+  [8/10] Failed to Penetrate | Max Stress: 4.7MPa
+  [9/10] SUCCESS | Force: 0.36N | Stress: 4.9MPa | Depth: 0.60mm
+  [10/10] Failed to Penetrate | Max Stress: 4.6MPa
+  >> Gen 37 Summary:
+     Best R: 12.4477 | LR: 0.0567 | Valid Success Ratio: 100.0%
+     Best Array: L=0.639, D=0.180, A=16.5, P=0.707
+
+[Generation 38/150] Sampling...
+  mu    : L=0.6131, D=0.1823, A=19.4761, P=0.6800
+  sigma : L=0.0500, D=0.0200, A=2.0000, P=0.0200
+  [1/10] SUCCESS | Force: 0.37N | Stress: 5.0MPa | Depth: 0.60mm
+  [2/10] Failed to Penetrate | Max Stress: 4.3MPa
+  [3/10] Failed to Penetrate | Max Stress: 4.5MPa
+  [4/10] SUCCESS | Force: 0.31N | Stress: 4.9MPa | Depth: 0.60mm
+  [5/10] SUCCESS | Force: 0.36N | Stress: 5.0MPa | Depth: 0.64mm
+  [6/10] SUCCESS | Force: 0.32N | Stress: 5.0MPa | Depth: 0.60mm
+  [7/10] Failed to Penetrate | Max Stress: 4.6MPa
+  [8/10] SUCCESS | Force: 0.37N | Stress: 5.0MPa | Depth: 0.60mm
+  [9/10] SUCCESS | Force: 0.34N | Stress: 5.0MPa | Depth: 0.60mm
+  [10/10] SUCCESS | Force: 0.31N | Stress: 5.0MPa | Depth: 0.60mm
+  >> Gen 38 Summary:
+     Best R: 12.5722 | LR: 0.0558 | Valid Success Ratio: 100.0%
+     Best Array: L=0.604, D=0.180, A=17.0, P=0.647
+
+[Generation 39/150] Sampling...
+  mu    : L=0.6133, D=0.1823, A=19.4169, P=0.6791
+  sigma : L=0.0500, D=0.0200, A=2.0000, P=0.0200
+  [1/10] SUCCESS | Force: 0.30N | Stress: 4.8MPa | Depth: 0.59mm
+  [2/10] SUCCESS | Force: 0.31N | Stress: 5.0MPa | Depth: 0.60mm
+  [3/10] Failed to Penetrate | Max Stress: 4.7MPa
+  [4/10] Failed to Penetrate | Max Stress: 4.7MPa
+  [5/10] Failed to Penetrate | Max Stress: 4.6MPa
+  [6/10] SUCCESS | Force: 0.32N | Stress: 4.8MPa | Depth: 0.57mm
+  [7/10] SUCCESS | Force: 0.31N | Stress: 4.9MPa | Depth: 0.60mm
+  [8/10] Failed to Penetrate | Max Stress: 4.5MPa
+  [9/10] Failed to Penetrate | Max Stress: 4.1MPa
+  [10/10] SUCCESS | Force: 0.31N | Stress: 5.0MPa | Depth: 0.60mm
+  >> Gen 39 Summary:
+     Best R: 12.6552 | LR: 0.0550 | Valid Success Ratio: 100.0%
+     Best Array: L=0.587, D=0.180, A=16.4, P=0.652
+
+[Generation 40/150] Sampling...
+  mu    : L=0.6121, D=0.1823, A=19.4397, P=0.6783
+  sigma : L=0.0500, D=0.0200, A=2.0000, P=0.0200
+  [1/10] Failed to Penetrate | Max Stress: 4.8MPa
+  [2/10] SUCCESS | Force: 0.39N | Stress: 4.8MPa | Depth: 0.62mm
+  [3/10] Failed to Penetrate | Max Stress: 4.5MPa
+  [4/10] SUCCESS | Force: 0.31N | Stress: 4.9MPa | Depth: 0.60mm
+  [5/10] SUCCESS | Force: 0.37N | Stress: 5.0MPa | Depth: 0.60mm
+  [6/10] SUCCESS | Force: 0.39N | Stress: 5.0MPa | Depth: 0.60mm
+  [7/10] SUCCESS | Force: 0.31N | Stress: 4.9MPa | Depth: 0.60mm
+  [8/10] Failed to Penetrate | Max Stress: 4.2MPa
+  [9/10] Failed to Penetrate | Max Stress: 4.6MPa
+  [10/10] SUCCESS | Force: 0.31N | Stress: 4.9MPa | Depth: 0.60mm
+  >> Gen 40 Summary:
+     Best R: 12.4616 | LR: 0.0541 | Valid Success Ratio: 100.0%
+     Best Array: L=0.617, D=0.180, A=17.5, P=0.670
+
+[Generation 41/150] Sampling...
+  mu    : L=0.6131, D=0.1822, A=19.4068, P=0.6777
+  sigma : L=0.0500, D=0.0200, A=2.0000, P=0.0200
+  [1/10] Failed to Penetrate | Max Stress: 4.3MPa
+  [2/10] SUCCESS | Force: 0.43N | Stress: 4.9MPa | Depth: 0.60mm
+  [3/10] SUCCESS | Force: 0.46N | Stress: 5.0MPa | Depth: 0.60mm
+  [4/10] Failed to Penetrate | Max Stress: 4.7MPa
+  [5/10] SUCCESS | Force: 0.44N | Stress: 5.0MPa | Depth: 0.60mm
+  [6/10] Failed to Penetrate | Max Stress: 4.3MPa
+  [7/10] SUCCESS | Force: 0.40N | Stress: 5.0MPa | Depth: 0.60mm
+  [8/10] SUCCESS | Force: 0.35N | Stress: 4.9MPa | Depth: 0.59mm
+  [9/10] SUCCESS | Force: 0.38N | Stress: 5.0MPa | Depth: 0.59mm
+  [10/10] SUCCESS | Force: 0.33N | Stress: 5.1MPa | Depth: 0.65mm
+  >> Gen 41 Summary:
+     Best R: 12.1785 | LR: 0.0533 | Valid Success Ratio: 100.0%
+     Best Array: L=0.677, D=0.180, A=18.8, P=0.711
+
+[Generation 42/150] Sampling...
+  mu    : L=0.6135, D=0.1827, A=19.3175, P=0.6784
+  sigma : L=0.0500, D=0.0200, A=2.0000, P=0.0200
+  [1/10] SUCCESS | Force: 0.31N | Stress: 5.0MPa | Depth: 0.60mm
+  [2/10] SUCCESS | Force: 0.31N | Stress: 4.9MPa | Depth: 0.60mm
+  [3/10] SUCCESS | Force: 0.42N | Stress: 5.0MPa | Depth: 0.60mm
+  [4/10] SUCCESS | Force: 0.38N | Stress: 5.0MPa | Depth: 0.60mm
+  [5/10] SUCCESS | Force: 0.33N | Stress: 5.1MPa | Depth: 0.65mm
+  [6/10] SUCCESS | Force: 0.39N | Stress: 5.0MPa | Depth: 0.60mm
+  [7/10] Failed to Penetrate | Max Stress: 4.8MPa
+  [8/10] SUCCESS | Force: 0.36N | Stress: 5.0MPa | Depth: 0.60mm
+  [9/10] Failed to Penetrate | Max Stress: 4.6MPa
+  [10/10] Failed to Penetrate | Max Stress: 4.5MPa
+  >> Gen 42 Summary:
+     Best R: 12.3099 | LR: 0.0525 | Valid Success Ratio: 100.0%
+     Best Array: L=0.635, D=0.180, A=20.2, P=0.664
+
+[Generation 43/150] Sampling...
+  mu    : L=0.6170, D=0.1826, A=19.3729, P=0.6785
+  sigma : L=0.0500, D=0.0200, A=2.0000, P=0.0200
+  [1/10] Failed to Penetrate | Max Stress: 4.5MPa
+  [2/10] SUCCESS | Force: 0.32N | Stress: 4.9MPa | Depth: 0.60mm
+  [3/10] SUCCESS | Force: 0.35N | Stress: 4.9MPa | Depth: 0.62mm
+  [4/10] SUCCESS | Force: 0.32N | Stress: 5.0MPa | Depth: 0.60mm
+  [5/10] Failed to Penetrate | Max Stress: 4.5MPa
+  [6/10] SUCCESS | Force: 0.42N | Stress: 5.1MPa | Depth: 0.65mm
+  [7/10] Failed to Penetrate | Max Stress: 4.6MPa
+  [8/10] Failed to Penetrate | Max Stress: 4.3MPa
+  [9/10] SUCCESS | Force: 0.31N | Stress: 5.0MPa | Depth: 0.60mm
+  [10/10] SUCCESS | Force: 0.31N | Stress: 5.0MPa | Depth: 0.60mm
+  >> Gen 43 Summary:
+     Best R: 12.4241 | LR: 0.0517 | Valid Success Ratio: 100.0%
+     Best Array: L=0.600, D=0.183, A=19.4, P=0.664
+
+[Generation 44/150] Sampling...
+  mu    : L=0.6170, D=0.1826, A=19.3267, P=0.6783
+  sigma : L=0.0500, D=0.0200, A=2.0000, P=0.0200
+  [1/10] SUCCESS | Force: 0.30N | Stress: 5.0MPa | Depth: 0.59mm
+  [2/10] SUCCESS | Force: 0.31N | Stress: 4.9MPa | Depth: 0.60mm
+  [3/10] Failed to Penetrate | Max Stress: 4.8MPa
+  [4/10] SUCCESS | Force: 0.32N | Stress: 5.0MPa | Depth: 0.60mm
+  [5/10] SUCCESS | Force: 0.37N | Stress: 5.1MPa | Depth: 0.65mm
+  [6/10] SUCCESS | Force: 0.31N | Stress: 4.9MPa | Depth: 0.60mm
+  [7/10] Failed to Penetrate | Max Stress: 4.5MPa
+  [8/10] SUCCESS | Force: 0.41N | Stress: 5.0MPa | Depth: 0.60mm
+  [9/10] SUCCESS | Force: 0.31N | Stress: 4.9MPa | Depth: 0.60mm
+  [10/10] SUCCESS | Force: 0.34N | Stress: 5.0MPa | Depth: 0.60mm
+  >> Gen 44 Summary:
+     Best R: 12.6333 | LR: 0.0509 | Valid Success Ratio: 100.0%
+     Best Array: L=0.593, D=0.180, A=21.1, P=0.673
+
+[Generation 45/150] Sampling...
+  mu    : L=0.6165, D=0.1825, A=19.3113, P=0.6778
+  sigma : L=0.0500, D=0.0200, A=2.0000, P=0.0200
+  [1/10] SUCCESS | Force: 0.31N | Stress: 5.0MPa | Depth: 0.60mm
+  [2/10] SUCCESS | Force: 0.31N | Stress: 4.9MPa | Depth: 0.60mm
+  [3/10] SUCCESS | Force: 0.33N | Stress: 4.9MPa | Depth: 0.60mm
+  [4/10] Failed to Penetrate | Max Stress: 4.5MPa
+  [5/10] SUCCESS | Force: 0.34N | Stress: 4.9MPa | Depth: 0.60mm
+  [6/10] SUCCESS | Force: 0.33N | Stress: 5.0MPa | Depth: 0.60mm
+  [7/10] SUCCESS | Force: 0.34N | Stress: 5.0MPa | Depth: 0.64mm
+  [8/10] SUCCESS | Force: 0.31N | Stress: 5.0MPa | Depth: 0.60mm
+  [9/10] Failed to Penetrate | Max Stress: 4.6MPa
+  [10/10] Failed to Penetrate | Max Stress: 4.8MPa
+  >> Gen 45 Summary:
+     Best R: 12.4458 | LR: 0.0501 | Valid Success Ratio: 100.0%
+     Best Array: L=0.619, D=0.180, A=18.7, P=0.668
+
+[Generation 46/150] Sampling...
+  mu    : L=0.6174, D=0.1825, A=19.2637, P=0.6782
+  sigma : L=0.0500, D=0.0200, A=2.0000, P=0.0200
+  [1/10] SUCCESS | Force: 0.31N | Stress: 5.0MPa | Depth: 0.60mm
+  [2/10] Failed to Penetrate | Max Stress: 4.5MPa
+  [3/10] SUCCESS | Force: 0.35N | Stress: 5.1MPa | Depth: 0.65mm
+  [4/10] SUCCESS | Force: 0.32N | Stress: 5.0MPa | Depth: 0.60mm
+  [5/10] Failed to Penetrate | Max Stress: 4.2MPa
+  [6/10] SUCCESS | Force: 0.29N | Stress: 4.8MPa | Depth: 0.57mm
+  [7/10] SUCCESS | Force: 0.31N | Stress: 5.0MPa | Depth: 0.60mm
+  [8/10] SUCCESS | Force: 0.33N | Stress: 4.9MPa | Depth: 0.60mm
+  [9/10] SUCCESS | Force: 0.32N | Stress: 5.0MPa | Depth: 0.60mm
+  [10/10] SUCCESS | Force: 0.31N | Stress: 4.9MPa | Depth: 0.60mm
+  >> Gen 46 Summary:
+     Best R: 12.7065 | LR: 0.0494 | Valid Success Ratio: 100.0%
+     Best Array: L=0.575, D=0.180, A=16.3, P=0.697
+
+[Generation 47/150] Sampling...
+  mu    : L=0.6169, D=0.1824, A=19.1460, P=0.6781
+  sigma : L=0.0500, D=0.0200, A=2.0000, P=0.0200
+  [1/10] SUCCESS | Force: 0.31N | Stress: 5.0MPa | Depth: 0.60mm
+  [2/10] SUCCESS | Force: 0.37N | Stress: 4.9MPa | Depth: 0.60mm
+  [3/10] SUCCESS | Force: 0.31N | Stress: 4.9MPa | Depth: 0.60mm
+  [4/10] SUCCESS | Force: 0.45N | Stress: 5.1MPa | Depth: 0.65mm
+  [5/10] SUCCESS | Force: 0.39N | Stress: 4.9MPa | Depth: 0.63mm
+  [6/10] SUCCESS | Force: 0.33N | Stress: 5.0MPa | Depth: 0.60mm
+  [7/10] SUCCESS | Force: 0.31N | Stress: 5.0MPa | Depth: 0.60mm
+  [8/10] Failed to Penetrate | Max Stress: 4.6MPa
+  [9/10] SUCCESS | Force: 0.36N | Stress: 4.9MPa | Depth: 0.60mm
+  [10/10] SUCCESS | Force: 0.31N | Stress: 4.9MPa | Depth: 0.60mm
+  >> Gen 47 Summary:
+     Best R: 12.4680 | LR: 0.0486 | Valid Success Ratio: 100.0%
+     Best Array: L=0.616, D=0.180, A=15.5, P=0.689
+
+[Generation 48/150] Sampling...
+  mu    : L=0.6177, D=0.1823, A=19.0532, P=0.6781
+  sigma : L=0.0500, D=0.0200, A=2.0000, P=0.0200
+  [1/10] SUCCESS | Force: 0.44N | Stress: 4.9MPa | Depth: 0.60mm
+  [2/10] SUCCESS | Force: 0.53N | Stress: 5.0MPa | Depth: 0.60mm
+  [3/10] SUCCESS | Force: 0.43N | Stress: 5.0MPa | Depth: 0.60mm
+  [4/10] SUCCESS | Force: 0.31N | Stress: 4.9MPa | Depth: 0.60mm
+  [5/10] SUCCESS | Force: 0.37N | Stress: 5.0MPa | Depth: 0.60mm
+  [6/10] SUCCESS | Force: 0.30N | Stress: 4.8MPa | Depth: 0.59mm
+  [7/10] SUCCESS | Force: 0.40N | Stress: 4.8MPa | Depth: 0.59mm
+  [8/10] Failed to Penetrate | Max Stress: 4.3MPa
+  [9/10] SUCCESS | Force: 0.44N | Stress: 4.9MPa | Depth: 0.60mm
+  [10/10] SUCCESS | Force: 0.38N | Stress: 5.0MPa | Depth: 0.60mm
+  >> Gen 48 Summary:
+     Best R: 12.5908 | LR: 0.0479 | Valid Success Ratio: 100.0%
+     Best Array: L=0.588, D=0.181, A=19.1, P=0.641
+
+[Generation 49/150] Sampling...
+  mu    : L=0.6180, D=0.1825, A=19.0418, P=0.6775
+  sigma : L=0.0500, D=0.0200, A=2.0000, P=0.0200
+  [1/10] SUCCESS | Force: 0.31N | Stress: 5.0MPa | Depth: 0.60mm
+  [2/10] SUCCESS | Force: 0.34N | Stress: 4.9MPa | Depth: 0.60mm
+  [3/10] SUCCESS | Force: 0.30N | Stress: 4.8MPa | Depth: 0.59mm
+  [4/10] Failed to Penetrate | Max Stress: 4.8MPa
+  [5/10] SUCCESS | Force: 0.32N | Stress: 5.0MPa | Depth: 0.60mm
+  [6/10] SUCCESS | Force: 0.30N | Stress: 5.0MPa | Depth: 0.59mm
+  [7/10] SUCCESS | Force: 0.36N | Stress: 4.9MPa | Depth: 0.60mm
+  [8/10] SUCCESS | Force: 0.38N | Stress: 5.0MPa | Depth: 0.60mm
+  [9/10] SUCCESS | Force: 0.37N | Stress: 5.0MPa | Depth: 0.60mm
+  [10/10] SUCCESS | Force: 0.30N | Stress: 5.0MPa | Depth: 0.60mm
+  >> Gen 49 Summary:
+     Best R: 12.6388 | LR: 0.0471 | Valid Success Ratio: 100.0%
+     Best Array: L=0.592, D=0.180, A=21.7, P=0.688
+
+[Generation 50/150] Sampling...
+  mu    : L=0.6168, D=0.1824, A=19.1156, P=0.6774
+  sigma : L=0.0500, D=0.0200, A=2.0000, P=0.0200
+  [1/10] SUCCESS | Force: 0.31N | Stress: 4.9MPa | Depth: 0.60mm
+  [2/10] SUCCESS | Force: 0.31N | Stress: 5.0MPa | Depth: 0.60mm
+  [3/10] Failed to Penetrate | Max Stress: 4.6MPa
+  [4/10] Failed to Penetrate | Max Stress: 4.7MPa
+  [5/10] SUCCESS | Force: 0.31N | Stress: 5.0MPa | Depth: 0.60mm
+  [6/10] SUCCESS | Force: 0.31N | Stress: 4.9MPa | Depth: 0.60mm
+  [7/10] SUCCESS | Force: 0.37N | Stress: 4.9MPa | Depth: 0.60mm
+  [8/10] SUCCESS | Force: 0.38N | Stress: 5.1MPa | Depth: 0.65mm
+  [9/10] SUCCESS | Force: 0.40N | Stress: 5.0MPa | Depth: 0.60mm
+  [10/10] SUCCESS | Force: 0.31N | Stress: 4.9MPa | Depth: 0.60mm
+  >> Gen 50 Summary:
+     Best R: 12.4348 | LR: 0.0464 | Valid Success Ratio: 100.0%
+     Best Array: L=0.620, D=0.180, A=20.5, P=0.676
+
+[Generation 51/150] Sampling...
+  mu    : L=0.6175, D=0.1823, A=19.0818, P=0.6770
+  sigma : L=0.0500, D=0.0200, A=2.0000, P=0.0200
+  [1/10] SUCCESS | Force: 0.31N | Stress: 5.0MPa | Depth: 0.60mm
+  [2/10] SUCCESS | Force: 0.37N | Stress: 5.0MPa | Depth: 0.60mm
+  [3/10] Failed to Penetrate | Max Stress: 4.7MPa
+  [4/10] SUCCESS | Force: 0.31N | Stress: 5.0MPa | Depth: 0.60mm
+  [5/10] Failed to Penetrate | Max Stress: 4.4MPa
+  [6/10] SUCCESS | Force: 0.38N | Stress: 5.0MPa | Depth: 0.60mm
+  [7/10] SUCCESS | Force: 0.31N | Stress: 4.9MPa | Depth: 0.60mm
+  [8/10] Failed to Penetrate | Max Stress: 4.6MPa
+  [9/10] SUCCESS | Force: 0.33N | Stress: 5.1MPa | Depth: 0.65mm
+  [10/10] SUCCESS | Force: 0.44N | Stress: 4.9MPa | Depth: 0.60mm
+  >> Gen 51 Summary:
+     Best R: 12.3019 | LR: 0.0457 | Valid Success Ratio: 100.0%
+     Best Array: L=0.662, D=0.180, A=19.0, P=0.705
+
+[Generation 52/150] Sampling...
+  mu    : L=0.6191, D=0.1822, A=19.0878, P=0.6777
+  sigma : L=0.0500, D=0.0200, A=2.0000, P=0.0200
+  [1/10] SUCCESS | Force: 0.31N | Stress: 5.0MPa | Depth: 0.60mm
+  [2/10] SUCCESS | Force: 0.31N | Stress: 4.9MPa | Depth: 0.60mm
+  [3/10] SUCCESS | Force: 0.33N | Stress: 5.0MPa | Depth: 0.60mm
+  [4/10] SUCCESS | Force: 0.31N | Stress: 4.9MPa | Depth: 0.60mm
+  [5/10] SUCCESS | Force: 0.56N | Stress: 5.0MPa | Depth: 0.60mm
+  [6/10] SUCCESS | Force: 0.31N | Stress: 5.0MPa | Depth: 0.60mm
+  [7/10] SUCCESS | Force: 0.35N | Stress: 4.8MPa | Depth: 0.59mm
+  [8/10] SUCCESS | Force: 0.33N | Stress: 4.9MPa | Depth: 0.60mm
+  [9/10] SUCCESS | Force: 0.33N | Stress: 5.0MPa | Depth: 0.60mm
+  [10/10] Failed to Penetrate | Max Stress: 4.5MPa
+  >> Gen 52 Summary:
+     Best R: 12.5917 | LR: 0.0450 | Valid Success Ratio: 100.0%
+     Best Array: L=0.602, D=0.180, A=17.6, P=0.674
+
+[Generation 53/150] Sampling...
+  mu    : L=0.6182, D=0.1822, A=19.0455, P=0.6771
+  sigma : L=0.0500, D=0.0200, A=2.0000, P=0.0200
+  [1/10] Failed to Penetrate | Max Stress: 4.6MPa
+  [2/10] SUCCESS | Force: 0.31N | Stress: 4.9MPa | Depth: 0.60mm
+  [3/10] SUCCESS | Force: 0.33N | Stress: 5.0MPa | Depth: 0.60mm
+  [4/10] SUCCESS | Force: 0.40N | Stress: 5.0MPa | Depth: 0.60mm
+  [5/10] SUCCESS | Force: 0.31N | Stress: 4.9MPa | Depth: 0.60mm
+  [6/10] SUCCESS | Force: 0.32N | Stress: 5.0MPa | Depth: 0.60mm
+  [7/10] Failed to Penetrate | Max Stress: 4.4MPa
+  [8/10] SUCCESS | Force: 0.31N | Stress: 5.0MPa | Depth: 0.60mm
+  [9/10] Failed to Penetrate | Max Stress: 4.5MPa
+  [10/10] SUCCESS | Force: 0.31N | Stress: 5.0MPa | Depth: 0.60mm
+  >> Gen 53 Summary:
+     Best R: 12.5627 | LR: 0.0443 | Valid Success Ratio: 100.0%
+     Best Array: L=0.605, D=0.180, A=20.1, P=0.682
+
+[Generation 54/150] Sampling...
+  mu    : L=0.6185, D=0.1821, A=19.0909, P=0.6767
+  sigma : L=0.0500, D=0.0200, A=2.0000, P=0.0200
+  [1/10] SUCCESS | Force: 0.33N | Stress: 5.0MPa | Depth: 0.60mm
+  [2/10] Failed to Penetrate | Max Stress: 4.6MPa
+  [3/10] SUCCESS | Force: 0.50N | Stress: 5.0MPa | Depth: 0.60mm
+  [4/10] SUCCESS | Force: 0.31N | Stress: 5.0MPa | Depth: 0.60mm
+  [5/10] SUCCESS | Force: 0.30N | Stress: 4.9MPa | Depth: 0.59mm
+  [6/10] Failed to Penetrate | Max Stress: 4.2MPa
+  [7/10] SUCCESS | Force: 0.31N | Stress: 4.9MPa | Depth: 0.60mm
+  [8/10] Failed to Penetrate | Max Stress: 4.8MPa
+  [9/10] Failed to Penetrate | Max Stress: 4.1MPa
+  [10/10] SUCCESS | Force: 0.37N | Stress: 5.0MPa | Depth: 0.60mm
+  >> Gen 54 Summary:
+     Best R: 12.6301 | LR: 0.0437 | Valid Success Ratio: 100.0%
+     Best Array: L=0.589, D=0.180, A=16.8, P=0.683
+
+[Generation 55/150] Sampling...
+  mu    : L=0.6189, D=0.1820, A=19.0525, P=0.6767
+  sigma : L=0.0500, D=0.0200, A=2.0000, P=0.0200
+  [1/10] Failed to Penetrate | Max Stress: 4.8MPa
+  [2/10] SUCCESS | Force: 0.31N | Stress: 5.0MPa | Depth: 0.60mm
+  [3/10] Failed to Penetrate | Max Stress: 4.7MPa
+  [4/10] Failed to Penetrate | Max Stress: 4.2MPa
+  [5/10] SUCCESS | Force: 0.40N | Stress: 5.0MPa | Depth: 0.60mm
+  [6/10] Failed to Penetrate | Max Stress: 4.7MPa
+  [7/10] Failed to Penetrate | Max Stress: 4.2MPa
+  [8/10] Failed to Penetrate | Max Stress: 4.7MPa
+  [9/10] SUCCESS | Force: 0.31N | Stress: 5.0MPa | Depth: 0.60mm
+  [10/10] SUCCESS | Force: 0.33N | Stress: 4.9MPa | Depth: 0.60mm
+  >> Gen 55 Summary:
+     Best R: 12.1381 | LR: 0.0430 | Valid Success Ratio: 100.0%
+     Best Array: L=0.599, D=0.188, A=20.1, P=0.637
+
+[Generation 56/150] Sampling...
+  mu    : L=0.6207, D=0.1820, A=19.0924, P=0.6765
+  sigma : L=0.0500, D=0.0200, A=2.0000, P=0.0200
+  [1/10] SUCCESS | Force: 0.31N | Stress: 4.9MPa | Depth: 0.60mm
+  [2/10] Failed to Penetrate | Max Stress: 4.4MPa
+  [3/10] SUCCESS | Force: 0.31N | Stress: 5.0MPa | Depth: 0.60mm
+  [4/10] Failed to Penetrate | Max Stress: 4.5MPa
+  [5/10] SUCCESS | Force: 0.31N | Stress: 5.0MPa | Depth: 0.60mm
+  [6/10] Failed to Penetrate | Max Stress: 4.7MPa
+  [7/10] SUCCESS | Force: 0.32N | Stress: 5.0MPa | Depth: 0.60mm
+  [8/10] SUCCESS | Force: 0.31N | Stress: 4.9MPa | Depth: 0.60mm
+  [9/10] SUCCESS | Force: 0.31N | Stress: 5.0MPa | Depth: 0.60mm
+  [10/10] Failed to Penetrate | Max Stress: 4.3MPa
+  >> Gen 56 Summary:
+     Best R: 12.5892 | LR: 0.0423 | Valid Success Ratio: 100.0%
+     Best Array: L=0.602, D=0.180, A=17.7, P=0.664
+
+[Generation 57/150] Sampling...
+  mu    : L=0.6202, D=0.1819, A=19.0730, P=0.6765
+  sigma : L=0.0500, D=0.0200, A=2.0000, P=0.0200
+  [1/10] SUCCESS | Force: 0.35N | Stress: 4.9MPa | Depth: 0.60mm
+  [2/10] SUCCESS | Force: 0.35N | Stress: 5.0MPa | Depth: 0.60mm
+  [3/10] SUCCESS | Force: 0.31N | Stress: 4.9MPa | Depth: 0.60mm
+  [4/10] SUCCESS | Force: 0.33N | Stress: 5.1MPa | Depth: 0.65mm
+  [5/10] SUCCESS | Force: 0.38N | Stress: 4.9MPa | Depth: 0.60mm
+  [6/10] SUCCESS | Force: 0.35N | Stress: 5.0MPa | Depth: 0.60mm
+  [7/10] SUCCESS | Force: 0.35N | Stress: 4.9MPa | Depth: 0.60mm
+  [8/10] SUCCESS | Force: 0.31N | Stress: 5.0MPa | Depth: 0.60mm
+  [9/10] Failed to Penetrate | Max Stress: 4.6MPa
+  [10/10] SUCCESS | Force: 0.34N | Stress: 5.0MPa | Depth: 0.60mm
+  >> Gen 57 Summary:
+     Best R: 12.5651 | LR: 0.0417 | Valid Success Ratio: 100.0%
+     Best Array: L=0.605, D=0.180, A=19.4, P=0.690
+
+[Generation 58/150] Sampling...
+  mu    : L=0.6208, D=0.1819, A=19.0000, P=0.6767
+  sigma : L=0.0500, D=0.0200, A=2.0000, P=0.0200
+  [1/10] SUCCESS | Force: 0.41N | Stress: 5.1MPa | Depth: 0.65mm
+  [2/10] SUCCESS | Force: 0.36N | Stress: 5.0MPa | Depth: 0.60mm
+  [3/10] SUCCESS | Force: 0.37N | Stress: 4.9MPa | Depth: 0.60mm
+  [4/10] SUCCESS | Force: 0.40N | Stress: 5.0MPa | Depth: 0.60mm
+  [5/10] SUCCESS | Force: 0.40N | Stress: 4.9MPa | Depth: 0.58mm
+  [6/10] SUCCESS | Force: 0.30N | Stress: 5.0MPa | Depth: 0.59mm
+  [7/10] SUCCESS | Force: 0.31N | Stress: 5.0MPa | Depth: 0.60mm
+  [8/10] SUCCESS | Force: 0.35N | Stress: 4.9MPa | Depth: 0.60mm
+  [9/10] SUCCESS | Force: 0.30N | Stress: 4.9MPa | Depth: 0.58mm
+  [10/10] SUCCESS | Force: 0.30N | Stress: 4.8MPa | Depth: 0.59mm
+  >> Gen 58 Summary:
+     Best R: 12.6684 | LR: 0.0411 | Valid Success Ratio: 100.0%
+     Best Array: L=0.584, D=0.180, A=24.2, P=0.680
+
+[Generation 59/150] Sampling...
+  mu    : L=0.6195, D=0.1818, A=19.0922, P=0.6765
+  sigma : L=0.0500, D=0.0200, A=2.0000, P=0.0200
+  [1/10] Failed to Penetrate | Max Stress: 4.5MPa
+  [2/10] SUCCESS | Force: 0.31N | Stress: 5.0MPa | Depth: 0.60mm
+  [3/10] SUCCESS | Force: 0.33N | Stress: 4.9MPa | Depth: 0.60mm
+  [4/10] Failed to Penetrate | Max Stress: 4.3MPa
+  [5/10] Failed to Penetrate | Max Stress: 4.5MPa
+  [6/10] SUCCESS | Force: 0.33N | Stress: 5.0MPa | Depth: 0.60mm
+  [7/10] SUCCESS | Force: 0.35N | Stress: 4.8MPa | Depth: 0.58mm
+  [8/10] SUCCESS | Force: 0.51N | Stress: 5.1MPa | Depth: 0.65mm
+  [9/10] SUCCESS | Force: 0.35N | Stress: 4.9MPa | Depth: 0.60mm
+  [10/10] SUCCESS | Force: 0.31N | Stress: 5.0MPa | Depth: 0.60mm
+  >> Gen 59 Summary:
+     Best R: 11.6551 | LR: 0.0404 | Valid Success Ratio: 100.0%
+     Best Array: L=0.579, D=0.197, A=19.8, P=0.674
+
+[Generation 60/150] Sampling...
+  mu    : L=0.6208, D=0.1820, A=19.0597, P=0.6765
+  sigma : L=0.0500, D=0.0200, A=2.0000, P=0.0200
+  [1/10] SUCCESS | Force: 0.31N | Stress: 4.9MPa | Depth: 0.60mm
+  [2/10] SUCCESS | Force: 0.31N | Stress: 4.9MPa | Depth: 0.60mm
+  [3/10] Failed to Penetrate | Max Stress: 4.8MPa
+  [4/10] SUCCESS | Force: 0.31N | Stress: 4.9MPa | Depth: 0.60mm
+  [5/10] SUCCESS | Force: 0.31N | Stress: 4.9MPa | Depth: 0.60mm
+  [6/10] SUCCESS | Force: 0.36N | Stress: 4.9MPa | Depth: 0.60mm
+  [7/10] Failed to Penetrate | Max Stress: 4.4MPa
+  [8/10] SUCCESS | Force: 0.31N | Stress: 4.9MPa | Depth: 0.60mm
+  [9/10] SUCCESS | Force: 0.32N | Stress: 5.0MPa | Depth: 0.60mm
+  [10/10] SUCCESS | Force: 0.40N | Stress: 5.0MPa | Depth: 0.60mm
+  >> Gen 60 Summary:
+     Best R: 12.3770 | LR: 0.0398 | Valid Success Ratio: 100.0%
+     Best Array: L=0.627, D=0.180, A=20.9, P=0.656
+
+[Generation 61/150] Sampling...
+  mu    : L=0.6208, D=0.1820, A=19.0680, P=0.6759
+  sigma : L=0.0500, D=0.0200, A=2.0000, P=0.0200
+  [1/10] Failed to Penetrate | Max Stress: 4.4MPa
+  [2/10] SUCCESS | Force: 0.43N | Stress: 4.9MPa | Depth: 0.58mm
+  [3/10] SUCCESS | Force: 0.33N | Stress: 5.0MPa | Depth: 0.60mm
+  [4/10] SUCCESS | Force: 0.29N | Stress: 4.9MPa | Depth: 0.58mm
+  [5/10] Failed to Penetrate | Max Stress: 4.4MPa
+  [6/10] SUCCESS | Force: 0.31N | Stress: 4.9MPa | Depth: 0.60mm
+  [7/10] SUCCESS | Force: 0.31N | Stress: 4.9MPa | Depth: 0.60mm
+  [8/10] Failed to Penetrate | Max Stress: 4.8MPa
+  [9/10] SUCCESS | Force: 0.31N | Stress: 4.9MPa | Depth: 0.60mm
+  [10/10] SUCCESS | Force: 0.41N | Stress: 5.0MPa | Depth: 0.60mm
+  >> Gen 61 Summary:
+     Best R: 12.6872 | LR: 0.0392 | Valid Success Ratio: 100.0%
+     Best Array: L=0.579, D=0.180, A=18.5, P=0.688
+
+[Generation 62/150] Sampling...
+  mu    : L=0.6203, D=0.1820, A=19.0371, P=0.6758
+  sigma : L=0.0500, D=0.0200, A=2.0000, P=0.0200
+  [1/10] SUCCESS | Force: 0.31N | Stress: 5.0MPa | Depth: 0.60mm
+  [2/10] Failed to Penetrate | Max Stress: 4.5MPa
+  [3/10] SUCCESS | Force: 0.33N | Stress: 4.9MPa | Depth: 0.60mm
+  [4/10] SUCCESS | Force: 0.36N | Stress: 5.0MPa | Depth: 0.60mm
+  [5/10] SUCCESS | Force: 0.45N | Stress: 4.9MPa | Depth: 0.59mm
+  [6/10] SUCCESS | Force: 0.50N | Stress: 5.1MPa | Depth: 0.65mm
+  [7/10] SUCCESS | Force: 0.32N | Stress: 4.9MPa | Depth: 0.60mm
+  [8/10] SUCCESS | Force: 0.30N | Stress: 5.0MPa | Depth: 0.60mm
+  [9/10] SUCCESS | Force: 0.31N | Stress: 4.9MPa | Depth: 0.60mm
+  [10/10] SUCCESS | Force: 0.36N | Stress: 5.1MPa | Depth: 0.65mm
+  >> Gen 62 Summary:
+     Best R: 12.6103 | LR: 0.0386 | Valid Success Ratio: 100.0%
+     Best Array: L=0.599, D=0.180, A=19.8, P=0.697
+
+[Generation 63/150] Sampling...
+  mu    : L=0.6208, D=0.1820, A=19.0224, P=0.6757
+  sigma : L=0.0500, D=0.0200, A=2.0000, P=0.0200
+  [1/10] SUCCESS | Force: 0.40N | Stress: 5.0MPa | Depth: 0.60mm
+  [2/10] SUCCESS | Force: 0.31N | Stress: 4.9MPa | Depth: 0.60mm
+  [3/10] SUCCESS | Force: 0.33N | Stress: 4.9MPa | Depth: 0.60mm
+  [4/10] SUCCESS | Force: 0.33N | Stress: 4.9MPa | Depth: 0.60mm
+  [5/10] Failed to Penetrate | Max Stress: 4.2MPa
+  [6/10] Failed to Penetrate | Max Stress: 4.6MPa
+  [7/10] SUCCESS | Force: 0.36N | Stress: 5.0MPa | Depth: 0.60mm
+  [8/10] SUCCESS | Force: 0.47N | Stress: 4.9MPa | Depth: 0.60mm
+  [9/10] SUCCESS | Force: 0.31N | Stress: 5.0MPa | Depth: 0.60mm
+  [10/10] Failed to Penetrate | Max Stress: 4.2MPa
+  >> Gen 63 Summary:
+     Best R: 12.5193 | LR: 0.0380 | Valid Success Ratio: 100.0%
+     Best Array: L=0.610, D=0.180, A=16.4, P=0.695
+
+[Generation 64/150] Sampling...
+  mu    : L=0.6211, D=0.1820, A=19.0498, P=0.6755
+  sigma : L=0.0500, D=0.0200, A=2.0000, P=0.0200
+  [1/10] Failed to Penetrate | Max Stress: 3.2MPa
+  [2/10] SUCCESS | Force: 0.31N | Stress: 4.9MPa | Depth: 0.60mm
+  [3/10] SUCCESS | Force: 0.31N | Stress: 4.9MPa | Depth: 0.60mm
+  [4/10] SUCCESS | Force: 0.35N | Stress: 4.9MPa | Depth: 0.59mm
+  [5/10] SUCCESS | Force: 0.35N | Stress: 5.0MPa | Depth: 0.60mm
+  [6/10] SUCCESS | Force: 0.32N | Stress: 5.0MPa | Depth: 0.60mm
+  [7/10] SUCCESS | Force: 0.30N | Stress: 4.9MPa | Depth: 0.58mm
+  [8/10] SUCCESS | Force: 0.33N | Stress: 4.9MPa | Depth: 0.58mm
+  [9/10] SUCCESS | Force: 0.31N | Stress: 4.9MPa | Depth: 0.60mm
+  [10/10] SUCCESS | Force: 0.31N | Stress: 4.9MPa | Depth: 0.60mm
+  >> Gen 64 Summary:
+     Best R: 12.6835 | LR: 0.0374 | Valid Success Ratio: 100.0%
+     Best Array: L=0.580, D=0.180, A=17.6, P=0.685
+
+[Generation 65/150] Sampling...
+  mu    : L=0.6200, D=0.1821, A=19.0591, P=0.6758
+  sigma : L=0.0500, D=0.0200, A=2.0000, P=0.0200
+  [1/10] SUCCESS | Force: 0.32N | Stress: 4.9MPa | Depth: 0.62mm
+  [2/10] SUCCESS | Force: 0.33N | Stress: 4.9MPa | Depth: 0.60mm
+  [3/10] SUCCESS | Force: 0.31N | Stress: 5.0MPa | Depth: 0.60mm
+  [4/10] SUCCESS | Force: 0.43N | Stress: 4.9MPa | Depth: 0.60mm
+  [5/10] SUCCESS | Force: 0.31N | Stress: 5.0MPa | Depth: 0.60mm
+  [6/10] SUCCESS | Force: 0.31N | Stress: 4.9MPa | Depth: 0.60mm
+  [7/10] SUCCESS | Force: 0.37N | Stress: 4.9MPa | Depth: 0.60mm
+  [8/10] SUCCESS | Force: 0.35N | Stress: 4.8MPa | Depth: 0.69mm
+  [9/10] Failed to Penetrate | Max Stress: 4.7MPa
+  [10/10] SUCCESS | Force: 0.31N | Stress: 4.9MPa | Depth: 0.60mm
+  >> Gen 65 Summary:
+     Best R: 12.5128 | LR: 0.0369 | Valid Success Ratio: 100.0%
+     Best Array: L=0.623, D=0.180, A=19.9, P=0.704
+
+[Generation 66/150] Sampling...
+  mu    : L=0.6207, D=0.1820, A=19.0430, P=0.6763
+  sigma : L=0.0500, D=0.0200, A=2.0000, P=0.0200
+  [1/10] Failed to Penetrate | Max Stress: 4.6MPa
+  [2/10] Failed to Penetrate | Max Stress: 4.5MPa
+  [3/10] Failed to Penetrate | Max Stress: 4.7MPa
+  [4/10] Failed to Penetrate | Max Stress: 4.3MPa
+  [5/10] SUCCESS | Force: 0.36N | Stress: 5.0MPa | Depth: 0.60mm
+  [6/10] SUCCESS | Force: 0.33N | Stress: 5.0MPa | Depth: 0.60mm
+  [7/10] SUCCESS | Force: 0.34N | Stress: 4.9MPa | Depth: 0.60mm
+  [8/10] SUCCESS | Force: 0.34N | Stress: 5.0MPa | Depth: 0.60mm
+  [9/10] Failed to Penetrate | Max Stress: 4.6MPa
+  [10/10] SUCCESS | Force: 0.31N | Stress: 4.8MPa | Depth: 0.62mm
+  >> Gen 66 Summary:
+     Best R: 12.5449 | LR: 0.0363 | Valid Success Ratio: 100.0%
+     Best Array: L=0.615, D=0.180, A=17.1, P=0.711
+
+[Generation 67/150] Sampling...
+  mu    : L=0.6206, D=0.1821, A=19.0326, P=0.6766
+  sigma : L=0.0500, D=0.0200, A=2.0000, P=0.0200
+  [1/10] SUCCESS | Force: 0.31N | Stress: 5.0MPa | Depth: 0.60mm
+  [2/10] Failed to Penetrate | Max Stress: 4.6MPa
+  [3/10] Failed to Penetrate | Max Stress: 4.8MPa
+  [4/10] Failed to Penetrate | Max Stress: 4.7MPa
+  [5/10] SUCCESS | Force: 0.31N | Stress: 5.0MPa | Depth: 0.60mm
+  [6/10] Failed to Penetrate | Max Stress: 4.5MPa
+  [7/10] SUCCESS | Force: 0.31N | Stress: 4.9MPa | Depth: 0.60mm
+  [8/10] SUCCESS | Force: 0.35N | Stress: 4.9MPa | Depth: 0.60mm
+  [9/10] SUCCESS | Force: 0.31N | Stress: 5.0MPa | Depth: 0.60mm
+  [10/10] Failed to Penetrate | Max Stress: 4.6MPa
+  >> Gen 67 Summary:
+     Best R: 12.5258 | LR: 0.0358 | Valid Success Ratio: 100.0%
+     Best Array: L=0.609, D=0.180, A=18.9, P=0.690
+
+[Generation 68/150] Sampling...
+  mu    : L=0.6214, D=0.1821, A=19.0289, P=0.6764
+  sigma : L=0.0500, D=0.0200, A=2.0000, P=0.0200
+  [1/10] SUCCESS | Force: 0.35N | Stress: 5.0MPa | Depth: 0.60mm
+  [2/10] SUCCESS | Force: 0.31N | Stress: 4.9MPa | Depth: 0.60mm
+  [3/10] SUCCESS | Force: 0.37N | Stress: 4.9MPa | Depth: 0.60mm
+  [4/10] SUCCESS | Force: 0.31N | Stress: 5.0MPa | Depth: 0.60mm
+  [5/10] SUCCESS | Force: 0.30N | Stress: 4.9MPa | Depth: 0.59mm
+  [6/10] SUCCESS | Force: 0.31N | Stress: 4.9MPa | Depth: 0.60mm
+  [7/10] SUCCESS | Force: 0.39N | Stress: 4.9MPa | Depth: 0.60mm
+  [8/10] Failed to Penetrate | Max Stress: 4.7MPa
+  [9/10] Failed to Penetrate | Max Stress: 4.4MPa
+  [10/10] SUCCESS | Force: 0.31N | Stress: 4.9MPa | Depth: 0.60mm
+  >> Gen 68 Summary:
+     Best R: 12.6627 | LR: 0.0352 | Valid Success Ratio: 100.0%
+     Best Array: L=0.586, D=0.180, A=17.4, P=0.691
+
+[Generation 69/150] Sampling...
+  mu    : L=0.6211, D=0.1820, A=18.9880, P=0.6764
+  sigma : L=0.0500, D=0.0200, A=2.0000, P=0.0200
+  [1/10] SUCCESS | Force: 0.32N | Stress: 4.9MPa | Depth: 0.59mm
+  [2/10] SUCCESS | Force: 0.31N | Stress: 4.9MPa | Depth: 0.60mm
+  [3/10] SUCCESS | Force: 0.33N | Stress: 4.9MPa | Depth: 0.60mm
+  [4/10] SUCCESS | Force: 0.33N | Stress: 5.0MPa | Depth: 0.60mm
+  [5/10] Failed to Penetrate | Max Stress: 4.6MPa
+  [6/10] SUCCESS | Force: 0.35N | Stress: 5.0MPa | Depth: 0.60mm
+  [7/10] SUCCESS | Force: 0.31N | Stress: 5.0MPa | Depth: 0.60mm
+  [8/10] Failed to Penetrate | Max Stress: 4.5MPa
+  [9/10] SUCCESS | Force: 0.31N | Stress: 5.0MPa | Depth: 0.60mm
+  [10/10] SUCCESS | Force: 0.42N | Stress: 4.9MPa | Depth: 0.60mm
+  >> Gen 69 Summary:
+     Best R: 12.2915 | LR: 0.0347 | Valid Success Ratio: 100.0%
+     Best Array: L=0.637, D=0.180, A=14.1, P=0.678
+
+[Generation 70/150] Sampling...
+  mu    : L=0.6212, D=0.1820, A=18.8748, P=0.6766
+  sigma : L=0.0500, D=0.0200, A=2.0000, P=0.0200
+  [1/10] Failed to Penetrate | Max Stress: 4.5MPa
+  [2/10] SUCCESS | Force: 0.44N | Stress: 4.9MPa | Depth: 0.60mm
+  [3/10] SUCCESS | Force: 0.34N | Stress: 4.9MPa | Depth: 0.60mm
+  [4/10] SUCCESS | Force: 0.31N | Stress: 5.0MPa | Depth: 0.60mm
+  [5/10] SUCCESS | Force: 0.31N | Stress: 5.0MPa | Depth: 0.60mm
+  [6/10] SUCCESS | Force: 0.33N | Stress: 4.9MPa | Depth: 0.58mm
+  [7/10] SUCCESS | Force: 0.31N | Stress: 5.0MPa | Depth: 0.60mm
+  [8/10] SUCCESS | Force: 0.31N | Stress: 4.9MPa | Depth: 0.60mm
+  [9/10] Failed to Penetrate | Max Stress: 4.4MPa
+  [10/10] SUCCESS | Force: 0.33N | Stress: 5.1MPa | Depth: 0.65mm
+  >> Gen 70 Summary:
+     Best R: 12.4550 | LR: 0.0341 | Valid Success Ratio: 100.0%
+     Best Array: L=0.618, D=0.180, A=14.9, P=0.659
+
+[Generation 71/150] Sampling...
+  mu    : L=0.6214, D=0.1820, A=18.7906, P=0.6766
+  sigma : L=0.0500, D=0.0200, A=2.0000, P=0.0200
+  [1/10] SUCCESS | Force: 0.31N | Stress: 5.0MPa | Depth: 0.60mm
+  [2/10] Failed to Penetrate | Max Stress: 4.4MPa
+  [3/10] SUCCESS | Force: 0.31N | Stress: 5.0MPa | Depth: 0.60mm
+  [4/10] SUCCESS | Force: 0.43N | Stress: 4.9MPa | Depth: 0.60mm
+  [5/10] SUCCESS | Force: 0.30N | Stress: 5.0MPa | Depth: 0.60mm
+  [6/10] Failed to Penetrate | Max Stress: 4.7MPa
+  [7/10] SUCCESS | Force: 0.31N | Stress: 4.9MPa | Depth: 0.60mm
+  [8/10] SUCCESS | Force: 0.34N | Stress: 4.9MPa | Depth: 0.60mm
+  [9/10] SUCCESS | Force: 0.31N | Stress: 4.9MPa | Depth: 0.60mm
+  [10/10] SUCCESS | Force: 0.30N | Stress: 4.9MPa | Depth: 0.59mm
+  >> Gen 71 Summary:
+     Best R: 12.6505 | LR: 0.0336 | Valid Success Ratio: 100.0%
+     Best Array: L=0.589, D=0.180, A=18.8, P=0.690
+
+[Generation 72/150] Sampling...
+  mu    : L=0.6204, D=0.1819, A=18.7768, P=0.6768
+  sigma : L=0.0500, D=0.0200, A=2.0000, P=0.0200
+  [1/10] Failed to Penetrate | Max Stress: 4.4MPa
+  [2/10] SUCCESS | Force: 0.31N | Stress: 5.0MPa | Depth: 0.60mm
+  [3/10] SUCCESS | Force: 0.41N | Stress: 5.0MPa | Depth: 0.60mm
+  [4/10] SUCCESS | Force: 0.31N | Stress: 5.0MPa | Depth: 0.60mm
+  [5/10] SUCCESS | Force: 0.46N | Stress: 4.9MPa | Depth: 0.60mm
+  [6/10] SUCCESS | Force: 0.31N | Stress: 5.0MPa | Depth: 0.60mm
+  [7/10] SUCCESS | Force: 0.32N | Stress: 5.0MPa | Depth: 0.60mm
+  [8/10] SUCCESS | Force: 0.37N | Stress: 5.1MPa | Depth: 0.65mm
+  [9/10] SUCCESS | Force: 0.35N | Stress: 5.0MPa | Depth: 0.60mm
+  [10/10] SUCCESS | Force: 0.31N | Stress: 4.9MPa | Depth: 0.60mm
+  >> Gen 72 Summary:
+     Best R: 12.5790 | LR: 0.0331 | Valid Success Ratio: 100.0%
+     Best Array: L=0.603, D=0.180, A=18.4, P=0.677
+
+[Generation 73/150] Sampling...
+  mu    : L=0.6201, D=0.1819, A=18.7442, P=0.6771
+  sigma : L=0.0500, D=0.0200, A=2.0000, P=0.0200
+  [1/10] SUCCESS | Force: 0.30N | Stress: 5.0MPa | Depth: 0.59mm
+  [2/10] SUCCESS | Force: 0.42N | Stress: 4.9MPa | Depth: 0.60mm
+  [3/10] Failed to Penetrate | Max Stress: 4.8MPa
+  [4/10] Failed to Penetrate | Max Stress: 4.7MPa
+  [5/10] SUCCESS | Force: 0.31N | Stress: 4.9MPa | Depth: 0.60mm
+  [6/10] SUCCESS | Force: 0.31N | Stress: 4.9MPa | Depth: 0.60mm
+  [7/10] SUCCESS | Force: 0.35N | Stress: 4.9MPa | Depth: 0.69mm
+  [8/10] SUCCESS | Force: 0.35N | Stress: 4.9MPa | Depth: 0.60mm
+  [9/10] SUCCESS | Force: 0.31N | Stress: 5.0MPa | Depth: 0.60mm
+  [10/10] SUCCESS | Force: 0.46N | Stress: 4.9MPa | Depth: 0.60mm
+  >> Gen 73 Summary:
+     Best R: 12.6324 | LR: 0.0326 | Valid Success Ratio: 100.0%
+     Best Array: L=0.593, D=0.180, A=19.7, P=0.687
+
+[Generation 74/150] Sampling...
+  mu    : L=0.6196, D=0.1819, A=18.7738, P=0.6768
+  sigma : L=0.0500, D=0.0200, A=2.0000, P=0.0200
+  [1/10] Failed to Penetrate | Max Stress: 4.8MPa
+  [2/10] SUCCESS | Force: 0.33N | Stress: 4.9MPa | Depth: 0.60mm
+  [3/10] SUCCESS | Force: 0.31N | Stress: 5.0MPa | Depth: 0.60mm
+  [4/10] SUCCESS | Force: 0.31N | Stress: 5.0MPa | Depth: 0.60mm
+  [5/10] SUCCESS | Force: 0.31N | Stress: 4.9MPa | Depth: 0.60mm
+  [6/10] SUCCESS | Force: 0.31N | Stress: 4.9MPa | Depth: 0.60mm
+  [7/10] SUCCESS | Force: 0.31N | Stress: 4.9MPa | Depth: 0.60mm
+  [8/10] SUCCESS | Force: 0.31N | Stress: 5.0MPa | Depth: 0.60mm
+  [9/10] Failed to Penetrate | Max Stress: 4.8MPa
+  [10/10] SUCCESS | Force: 0.41N | Stress: 5.0MPa | Depth: 0.60mm
+  >> Gen 74 Summary:
+     Best R: 12.5921 | LR: 0.0321 | Valid Success Ratio: 100.0%
+     Best Array: L=0.602, D=0.180, A=18.1, P=0.686
+
+[Generation 75/150] Sampling...
+  mu    : L=0.6194, D=0.1818, A=18.7130, P=0.6767
+  sigma : L=0.0500, D=0.0200, A=2.0000, P=0.0200
+  [1/10] SUCCESS | Force: 0.31N | Stress: 5.0MPa | Depth: 0.60mm
+  [2/10] SUCCESS | Force: 0.31N | Stress: 5.0MPa | Depth: 0.60mm
+  [3/10] Failed to Penetrate | Max Stress: 4.4MPa
+  [4/10] SUCCESS | Force: 0.32N | Stress: 4.9MPa | Depth: 0.60mm
+  [5/10] SUCCESS | Force: 0.39N | Stress: 5.0MPa | Depth: 0.60mm
+  [6/10] SUCCESS | Force: 0.31N | Stress: 4.9MPa | Depth: 0.60mm
+  [7/10] SUCCESS | Force: 0.31N | Stress: 4.9MPa | Depth: 0.60mm
+  [8/10] SUCCESS | Force: 0.36N | Stress: 5.0MPa | Depth: 0.60mm
+  [9/10] Failed to Penetrate | Max Stress: 4.8MPa
+  [10/10] SUCCESS | Force: 0.31N | Stress: 4.9MPa | Depth: 0.60mm
+  >> Gen 75 Summary:
+     Best R: 12.4262 | LR: 0.0316 | Valid Success Ratio: 100.0%
+     Best Array: L=0.621, D=0.180, A=20.2, P=0.691
+
+[Generation 76/150] Sampling...
+  mu    : L=0.6196, D=0.1818, A=18.7402, P=0.6763
+  sigma : L=0.0500, D=0.0200, A=2.0000, P=0.0200
+  [1/10] SUCCESS | Force: 0.31N | Stress: 5.0MPa | Depth: 0.60mm
+  [2/10] Failed to Penetrate | Max Stress: 4.4MPa
+  [3/10] SUCCESS | Force: 0.44N | Stress: 4.9MPa | Depth: 0.60mm
+  [4/10] SUCCESS | Force: 0.31N | Stress: 4.9MPa | Depth: 0.60mm
+  [5/10] SUCCESS | Force: 0.37N | Stress: 5.1MPa | Depth: 0.65mm
+  [6/10] SUCCESS | Force: 0.31N | Stress: 4.9MPa | Depth: 0.60mm
+  [7/10] SUCCESS | Force: 0.45N | Stress: 5.0MPa | Depth: 0.60mm
+  [8/10] SUCCESS | Force: 0.31N | Stress: 4.9MPa | Depth: 0.60mm
+  [9/10] Failed to Penetrate | Max Stress: 4.7MPa
+  [10/10] SUCCESS | Force: 0.40N | Stress: 4.9MPa | Depth: 0.59mm
+  >> Gen 76 Summary:
+     Best R: 12.5644 | LR: 0.0311 | Valid Success Ratio: 100.0%
+     Best Array: L=0.605, D=0.180, A=19.1, P=0.688
+
+[Generation 77/150] Sampling...
+  mu    : L=0.6199, D=0.1817, A=18.7905, P=0.6762
+  sigma : L=0.0500, D=0.0200, A=2.0000, P=0.0200
+  [1/10] SUCCESS | Force: 0.37N | Stress: 4.9MPa | Depth: 0.58mm
+  [2/10] SUCCESS | Force: 0.42N | Stress: 4.9MPa | Depth: 0.60mm
+  [3/10] SUCCESS | Force: 0.45N | Stress: 4.9MPa | Depth: 0.60mm
+  [4/10] SUCCESS | Force: 0.43N | Stress: 4.9MPa | Depth: 0.60mm
+  [5/10] SUCCESS | Force: 0.33N | Stress: 5.1MPa | Depth: 0.65mm
+  [6/10] SUCCESS | Force: 0.34N | Stress: 5.0MPa | Depth: 0.60mm
+  [7/10] SUCCESS | Force: 0.31N | Stress: 4.9MPa | Depth: 0.60mm
+  [8/10] SUCCESS | Force: 0.31N | Stress: 5.0MPa | Depth: 0.60mm
+  [9/10] SUCCESS | Force: 0.31N | Stress: 5.0MPa | Depth: 0.60mm
+  [10/10] SUCCESS | Force: 0.32N | Stress: 4.9MPa | Depth: 0.60mm
+  >> Gen 77 Summary:
+     Best R: 12.5824 | LR: 0.0307 | Valid Success Ratio: 100.0%
+     Best Array: L=0.603, D=0.180, A=19.3, P=0.692
+
+[Generation 78/150] Sampling...
+  mu    : L=0.6200, D=0.1817, A=18.7617, P=0.6766
+  sigma : L=0.0500, D=0.0200, A=2.0000, P=0.0200
+  [1/10] SUCCESS | Force: 0.33N | Stress: 5.0MPa | Depth: 0.60mm
+  [2/10] SUCCESS | Force: 0.31N | Stress: 5.0MPa | Depth: 0.60mm
+  [3/10] SUCCESS | Force: 0.31N | Stress: 5.0MPa | Depth: 0.60mm
+  [4/10] SUCCESS | Force: 0.31N | Stress: 5.0MPa | Depth: 0.60mm
+  [5/10] SUCCESS | Force: 0.44N | Stress: 5.0MPa | Depth: 0.60mm
+  [6/10] Failed to Penetrate | Max Stress: 4.6MPa
+  [7/10] Failed to Penetrate | Max Stress: 4.7MPa
+  [8/10] Failed to Penetrate | Max Stress: 4.6MPa
+  [9/10] SUCCESS | Force: 0.31N | Stress: 4.9MPa | Depth: 0.60mm
+  [10/10] SUCCESS | Force: 0.31N | Stress: 5.0MPa | Depth: 0.60mm
+  >> Gen 78 Summary:
+     Best R: 12.6023 | LR: 0.0302 | Valid Success Ratio: 100.0%
+     Best Array: L=0.600, D=0.180, A=19.7, P=0.683
+
+[Generation 79/150] Sampling...
+  mu    : L=0.6199, D=0.1816, A=18.7415, P=0.6766
+  sigma : L=0.0500, D=0.0200, A=2.0000, P=0.0200
+  [1/10] SUCCESS | Force: 0.38N | Stress: 4.9MPa | Depth: 0.60mm
+  [2/10] SUCCESS | Force: 0.32N | Stress: 4.9MPa | Depth: 0.60mm
+  [3/10] SUCCESS | Force: 0.31N | Stress: 4.9MPa | Depth: 0.60mm
+  [4/10] SUCCESS | Force: 0.32N | Stress: 5.0MPa | Depth: 0.60mm
+  [5/10] SUCCESS | Force: 0.31N | Stress: 5.0MPa | Depth: 0.60mm
+  [6/10] Failed to Penetrate | Max Stress: 4.2MPa
+  [7/10] SUCCESS | Force: 0.31N | Stress: 5.0MPa | Depth: 0.60mm
+  [8/10] Failed to Penetrate | Max Stress: 4.4MPa
+  [9/10] SUCCESS | Force: 0.30N | Stress: 4.9MPa | Depth: 0.60mm
+  [10/10] SUCCESS | Force: 0.31N | Stress: 5.0MPa | Depth: 0.60mm
+  >> Gen 79 Summary:
+     Best R: 12.6174 | LR: 0.0297 | Valid Success Ratio: 100.0%
+     Best Array: L=0.597, D=0.180, A=19.8, P=0.667
+
+[Generation 80/150] Sampling...
+  mu    : L=0.6194, D=0.1816, A=18.7676, P=0.6767
+  sigma : L=0.0500, D=0.0200, A=2.0000, P=0.0200
+  [1/10] Failed to Penetrate | Max Stress: 4.5MPa
+  [2/10] Failed to Penetrate | Max Stress: 4.7MPa
+  [3/10] SUCCESS | Force: 0.38N | Stress: 5.0MPa | Depth: 0.60mm
+  [4/10] SUCCESS | Force: 0.31N | Stress: 5.0MPa | Depth: 0.60mm
+  [5/10] SUCCESS | Force: 0.31N | Stress: 4.9MPa | Depth: 0.58mm
+  [6/10] SUCCESS | Force: 0.32N | Stress: 4.9MPa | Depth: 0.58mm
+  [7/10] SUCCESS | Force: 0.31N | Stress: 4.9MPa | Depth: 0.60mm
+  [8/10] Failed to Penetrate | Max Stress: 4.6MPa
+  [9/10] SUCCESS | Force: 0.31N | Stress: 4.9MPa | Depth: 0.60mm
+  [10/10] Failed to Penetrate | Max Stress: 3.7MPa
+  >> Gen 80 Summary:
+     Best R: 12.5165 | LR: 0.0293 | Valid Success Ratio: 100.0%
+     Best Array: L=0.583, D=0.183, A=22.0, P=0.689
+
+[Generation 81/150] Sampling...
+  mu    : L=0.6187, D=0.1817, A=18.8596, P=0.6771
+  sigma : L=0.0500, D=0.0200, A=2.0000, P=0.0200
+  [1/10] SUCCESS | Force: 0.33N | Stress: 5.0MPa | Depth: 0.60mm
+  [2/10] SUCCESS | Force: 0.31N | Stress: 5.0MPa | Depth: 0.60mm
+  [3/10] SUCCESS | Force: 0.43N | Stress: 4.9MPa | Depth: 0.60mm
+  [4/10] SUCCESS | Force: 0.48N | Stress: 4.9MPa | Depth: 0.60mm
+  [5/10] SUCCESS | Force: 0.33N | Stress: 5.0MPa | Depth: 0.60mm
+  [6/10] SUCCESS | Force: 0.48N | Stress: 5.0MPa | Depth: 0.60mm
+  [7/10] SUCCESS | Force: 0.31N | Stress: 4.9MPa | Depth: 0.60mm
+  [8/10] SUCCESS | Force: 0.30N | Stress: 4.9MPa | Depth: 0.58mm
+  [9/10] SUCCESS | Force: 0.31N | Stress: 5.0MPa | Depth: 0.60mm
+  [10/10] SUCCESS | Force: 0.31N | Stress: 4.9MPa | Depth: 0.60mm
+  >> Gen 81 Summary:
+     Best R: 12.6736 | LR: 0.0288 | Valid Success Ratio: 100.0%
+     Best Array: L=0.583, D=0.180, A=17.7, P=0.674
+
+[Generation 82/150] Sampling...
+  mu    : L=0.6182, D=0.1816, A=18.8472, P=0.6771
+  sigma : L=0.0500, D=0.0200, A=2.0000, P=0.0200
+  [1/10] SUCCESS | Force: 0.31N | Stress: 5.0MPa | Depth: 0.60mm
+  [2/10] Failed to Penetrate | Max Stress: 4.7MPa
+  [3/10] SUCCESS | Force: 0.31N | Stress: 5.0MPa | Depth: 0.60mm
+  [4/10] SUCCESS | Force: 0.43N | Stress: 5.0MPa | Depth: 0.60mm
+  [5/10] SUCCESS | Force: 0.49N | Stress: 5.1MPa | Depth: 0.65mm
+  [6/10] SUCCESS | Force: 0.31N | Stress: 4.9MPa | Depth: 0.60mm
+  [7/10] SUCCESS | Force: 0.36N | Stress: 4.8MPa | Depth: 0.59mm
+  [8/10] SUCCESS | Force: 0.36N | Stress: 4.9MPa | Depth: 0.59mm
+  [9/10] SUCCESS | Force: 0.30N | Stress: 4.9MPa | Depth: 0.60mm
+  [10/10] SUCCESS | Force: 0.31N | Stress: 5.0MPa | Depth: 0.60mm
+  >> Gen 82 Summary:
+     Best R: 12.6164 | LR: 0.0284 | Valid Success Ratio: 100.0%
+     Best Array: L=0.597, D=0.180, A=21.2, P=0.644
+
+[Generation 83/150] Sampling...
+  mu    : L=0.6180, D=0.1816, A=18.8544, P=0.6768
+  sigma : L=0.0500, D=0.0200, A=2.0000, P=0.0200
+  [1/10] SUCCESS | Force: 0.31N | Stress: 5.0MPa | Depth: 0.60mm
+  [2/10] Failed to Penetrate | Max Stress: 4.5MPa
+  [3/10] SUCCESS | Force: 0.31N | Stress: 5.0MPa | Depth: 0.60mm
+  [4/10] SUCCESS | Force: 0.38N | Stress: 5.0MPa | Depth: 0.60mm
+  [5/10] SUCCESS | Force: 0.31N | Stress: 4.9MPa | Depth: 0.60mm
+  [6/10] SUCCESS | Force: 0.31N | Stress: 5.0MPa | Depth: 0.60mm
+  [7/10] SUCCESS | Force: 0.31N | Stress: 5.0MPa | Depth: 0.60mm
+  [8/10] Failed to Penetrate | Max Stress: 4.5MPa
+  [9/10] SUCCESS | Force: 0.40N | Stress: 4.9MPa | Depth: 0.60mm
+  [10/10] SUCCESS | Force: 0.41N | Stress: 5.0MPa | Depth: 0.60mm
+  >> Gen 83 Summary:
+     Best R: 12.4986 | LR: 0.0280 | Valid Success Ratio: 100.0%
+     Best Array: L=0.613, D=0.180, A=18.9, P=0.674
+
+[Generation 84/150] Sampling...
+  mu    : L=0.6182, D=0.1815, A=18.9062, P=0.6767
+  sigma : L=0.0500, D=0.0200, A=2.0000, P=0.0200
+  [1/10] Failed to Penetrate | Max Stress: 4.8MPa
+  [2/10] SUCCESS | Force: 0.31N | Stress: 5.0MPa | Depth: 0.60mm
+  [3/10] SUCCESS | Force: 0.31N | Stress: 5.0MPa | Depth: 0.60mm
+  [4/10] SUCCESS | Force: 0.33N | Stress: 5.0MPa | Depth: 0.60mm
+  [5/10] SUCCESS | Force: 0.31N | Stress: 5.0MPa | Depth: 0.60mm
+  [6/10] SUCCESS | Force: 0.31N | Stress: 5.0MPa | Depth: 0.60mm
+  [7/10] SUCCESS | Force: 0.31N | Stress: 5.0MPa | Depth: 0.60mm
+  [8/10] SUCCESS | Force: 0.34N | Stress: 5.0MPa | Depth: 0.60mm
+  [9/10] Failed to Penetrate | Max Stress: 4.6MPa
+  [10/10] SUCCESS | Force: 0.41N | Stress: 5.0MPa | Depth: 0.60mm
+  >> Gen 84 Summary:
+     Best R: 12.5496 | LR: 0.0275 | Valid Success Ratio: 100.0%
+     Best Array: L=0.607, D=0.180, A=18.4, P=0.700
+
+[Generation 85/150] Sampling...
+  mu    : L=0.6185, D=0.1815, A=18.9102, P=0.6770
+  sigma : L=0.0500, D=0.0200, A=2.0000, P=0.0200
+  [1/10] SUCCESS | Force: 0.30N | Stress: 4.8MPa | Depth: 0.59mm
+  [2/10] Failed to Penetrate | Max Stress: 3.6MPa
+  [3/10] SUCCESS | Force: 0.31N | Stress: 5.0MPa | Depth: 0.60mm
+  [4/10] SUCCESS | Force: 0.31N | Stress: 5.0MPa | Depth: 0.60mm
+  [5/10] SUCCESS | Force: 0.31N | Stress: 5.0MPa | Depth: 0.60mm
+  [6/10] SUCCESS | Force: 0.34N | Stress: 5.0MPa | Depth: 0.60mm
+  [7/10] SUCCESS | Force: 0.31N | Stress: 5.0MPa | Depth: 0.60mm
+  [8/10] SUCCESS | Force: 0.34N | Stress: 4.9MPa | Depth: 0.60mm
+  [9/10] SUCCESS | Force: 0.31N | Stress: 4.9MPa | Depth: 0.60mm
+  [10/10] SUCCESS | Force: 0.38N | Stress: 4.9MPa | Depth: 0.60mm
+  >> Gen 85 Summary:
+     Best R: 12.6366 | LR: 0.0271 | Valid Success Ratio: 100.0%
+     Best Array: L=0.592, D=0.180, A=16.0, P=0.664
+
+[Generation 86/150] Sampling...
+  mu    : L=0.6183, D=0.1815, A=18.8560, P=0.6770
+  sigma : L=0.0500, D=0.0200, A=2.0000, P=0.0200
+  [1/10] SUCCESS | Force: 0.31N | Stress: 5.0MPa | Depth: 0.60mm
+  [2/10] Failed to Penetrate | Max Stress: 4.5MPa
+  [3/10] SUCCESS | Force: 0.33N | Stress: 5.0MPa | Depth: 0.60mm
+  [4/10] SUCCESS | Force: 0.31N | Stress: 5.0MPa | Depth: 0.60mm
+  [5/10] Failed to Penetrate | Max Stress: 4.6MPa
+  [6/10] Failed to Penetrate | Max Stress: 4.0MPa
+  [7/10] SUCCESS | Force: 0.31N | Stress: 4.9MPa | Depth: 0.60mm
+  [8/10] SUCCESS | Force: 0.30N | Stress: 5.0MPa | Depth: 0.59mm
+  [9/10] SUCCESS | Force: 0.31N | Stress: 4.9MPa | Depth: 0.60mm
+  [10/10] SUCCESS | Force: 0.30N | Stress: 5.0MPa | Depth: 0.60mm
+  >> Gen 86 Summary:
+     Best R: 12.6261 | LR: 0.0267 | Valid Success Ratio: 100.0%
+     Best Array: L=0.595, D=0.180, A=20.2, P=0.681
+
+[Generation 87/150] Sampling...
+  mu    : L=0.6180, D=0.1814, A=18.8644, P=0.6771
+  sigma : L=0.0500, D=0.0200, A=2.0000, P=0.0200
+  [1/10] SUCCESS | Force: 0.31N | Stress: 5.0MPa | Depth: 0.60mm
+  [2/10] SUCCESS | Force: 0.36N | Stress: 5.0MPa | Depth: 0.60mm
+  [3/10] SUCCESS | Force: 0.30N | Stress: 4.8MPa | Depth: 0.59mm
+  [4/10] SUCCESS | Force: 0.31N | Stress: 5.0MPa | Depth: 0.60mm
+  [5/10] SUCCESS | Force: 0.37N | Stress: 4.9MPa | Depth: 0.60mm
+  [6/10] Failed to Penetrate | Max Stress: 4.6MPa
+  [7/10] SUCCESS | Force: 0.36N | Stress: 4.9MPa | Depth: 0.58mm
+  [8/10] SUCCESS | Force: 0.31N | Stress: 4.9MPa | Depth: 0.60mm
+  [9/10] SUCCESS | Force: 0.33N | Stress: 5.1MPa | Depth: 0.65mm
+  [10/10] Failed to Penetrate | Max Stress: 4.4MPa
+  >> Gen 87 Summary:
+     Best R: 12.6357 | LR: 0.0263 | Valid Success Ratio: 100.0%
+     Best Array: L=0.592, D=0.180, A=21.1, P=0.651
+
+[Generation 88/150] Sampling...
+  mu    : L=0.6187, D=0.1814, A=18.8806, P=0.6769
+  sigma : L=0.0500, D=0.0200, A=2.0000, P=0.0200
+  [1/10] SUCCESS | Force: 0.35N | Stress: 4.8MPa | Depth: 0.59mm
+  [2/10] SUCCESS | Force: 0.31N | Stress: 5.0MPa | Depth: 0.60mm
+  [3/10] SUCCESS | Force: 0.39N | Stress: 5.0MPa | Depth: 0.60mm
+  [4/10] Failed to Penetrate | Max Stress: 4.7MPa
+  [5/10] SUCCESS | Force: 0.31N | Stress: 4.9MPa | Depth: 0.60mm
+  [6/10] SUCCESS | Force: 0.31N | Stress: 5.0MPa | Depth: 0.60mm
+  [7/10] SUCCESS | Force: 0.31N | Stress: 5.0MPa | Depth: 0.60mm
+  [8/10] SUCCESS | Force: 0.31N | Stress: 5.0MPa | Depth: 0.60mm
+  [9/10] SUCCESS | Force: 0.31N | Stress: 5.0MPa | Depth: 0.60mm
+  [10/10] SUCCESS | Force: 0.31N | Stress: 5.0MPa | Depth: 0.60mm
+  >> Gen 88 Summary:
+     Best R: 12.5849 | LR: 0.0259 | Valid Success Ratio: 100.0%
+     Best Array: L=0.602, D=0.180, A=17.0, P=0.697
+
+[Generation 89/150] Sampling...
+  mu    : L=0.6183, D=0.1814, A=18.8739, P=0.6772
+  sigma : L=0.0500, D=0.0200, A=2.0000, P=0.0200
+  [1/10] SUCCESS | Force: 0.31N | Stress: 5.0MPa | Depth: 0.60mm
+  [2/10] SUCCESS | Force: 0.32N | Stress: 4.9MPa | Depth: 0.60mm
+  [3/10] SUCCESS | Force: 0.36N | Stress: 4.8MPa | Depth: 0.57mm
+  [4/10] Failed to Penetrate | Max Stress: 4.2MPa
+  [5/10] SUCCESS | Force: 0.36N | Stress: 5.0MPa | Depth: 0.60mm
+  [6/10] SUCCESS | Force: 0.32N | Stress: 5.0MPa | Depth: 0.60mm
+  [7/10] SUCCESS | Force: 0.48N | Stress: 5.0MPa | Depth: 0.60mm
+  [8/10] SUCCESS | Force: 0.31N | Stress: 4.9MPa | Depth: 0.60mm
+  [9/10] Failed to Penetrate | Max Stress: 4.6MPa
+  [10/10] Failed to Penetrate | Max Stress: 4.1MPa
+  >> Gen 89 Summary:
+     Best R: 12.3030 | LR: 0.0255 | Valid Success Ratio: 100.0%
+     Best Array: L=0.615, D=0.183, A=21.0, P=0.684
+
+[Generation 90/150] Sampling...
+  mu    : L=0.6186, D=0.1814, A=18.8966, P=0.6766
+  sigma : L=0.0500, D=0.0200, A=2.0000, P=0.0200
+  [1/10] SUCCESS | Force: 0.30N | Stress: 4.9MPa | Depth: 0.60mm
+  [2/10] SUCCESS | Force: 0.31N | Stress: 5.0MPa | Depth: 0.60mm
+  [3/10] SUCCESS | Force: 0.31N | Stress: 4.9MPa | Depth: 0.60mm
+  [4/10] SUCCESS | Force: 0.31N | Stress: 5.0MPa | Depth: 0.60mm
+  [5/10] Failed to Penetrate | Max Stress: 4.6MPa
+  [6/10] SUCCESS | Force: 0.41N | Stress: 4.9MPa | Depth: 0.60mm
+  [7/10] SUCCESS | Force: 0.29N | Stress: 4.8MPa | Depth: 0.58mm
+  [8/10] Failed to Penetrate | Max Stress: 4.6MPa
+  [9/10] Failed to Penetrate | Max Stress: 4.6MPa
+  [10/10] SUCCESS | Force: 0.45N | Stress: 4.8MPa | Depth: 0.59mm
+  >> Gen 90 Summary:
+     Best R: 12.6979 | LR: 0.0251 | Valid Success Ratio: 100.0%
+     Best Array: L=0.577, D=0.180, A=18.8, P=0.691
+
+[Generation 91/150] Sampling...
+  mu    : L=0.6181, D=0.1813, A=18.8647, P=0.6765
+  sigma : L=0.0500, D=0.0200, A=2.0000, P=0.0200
+  [1/10] SUCCESS | Force: 0.33N | Stress: 4.9MPa | Depth: 0.63mm
+  [2/10] Failed to Penetrate | Max Stress: 4.5MPa
+  [3/10] Failed to Penetrate | Max Stress: 4.3MPa
+  [4/10] Failed to Penetrate | Max Stress: 4.7MPa
+  [5/10] SUCCESS | Force: 0.31N | Stress: 5.0MPa | Depth: 0.60mm
+  [6/10] Failed to Penetrate | Max Stress: 4.1MPa
+  [7/10] SUCCESS | Force: 0.38N | Stress: 5.0MPa | Depth: 0.60mm
+  [8/10] Failed to Penetrate | Max Stress: 4.2MPa
+  [9/10] SUCCESS | Force: 0.33N | Stress: 5.0MPa | Depth: 0.60mm
+  [10/10] SUCCESS | Force: 0.30N | Stress: 4.8MPa | Depth: 0.59mm
+  >> Gen 91 Summary:
+     Best R: 12.6513 | LR: 0.0247 | Valid Success Ratio: 100.0%
+     Best Array: L=0.588, D=0.180, A=18.6, P=0.648
+
+[Generation 92/150] Sampling...
+  mu    : L=0.6183, D=0.1813, A=18.8589, P=0.6764
+  sigma : L=0.0500, D=0.0200, A=2.0000, P=0.0200
+  [1/10] Failed to Penetrate | Max Stress: 4.6MPa
+  [2/10] Failed to Penetrate | Max Stress: 4.8MPa
+  [3/10] SUCCESS | Force: 0.35N | Stress: 4.9MPa | Depth: 0.60mm
+  [4/10] SUCCESS | Force: 0.35N | Stress: 5.0MPa | Depth: 0.59mm
+  [5/10] SUCCESS | Force: 0.31N | Stress: 5.0MPa | Depth: 0.60mm
+  [6/10] SUCCESS | Force: 0.34N | Stress: 5.0MPa | Depth: 0.60mm
+  [7/10] Failed to Penetrate | Max Stress: 3.4MPa
+  [8/10] SUCCESS | Force: 0.34N | Stress: 4.9MPa | Depth: 0.60mm
+  [9/10] SUCCESS | Force: 0.35N | Stress: 5.0MPa | Depth: 0.60mm
+  [10/10] Failed to Penetrate | Max Stress: 4.6MPa
+  >> Gen 92 Summary:
+     Best R: 12.0071 | LR: 0.0244 | Valid Success Ratio: 100.0%
+     Best Array: L=0.671, D=0.180, A=20.8, P=0.680
+
+[Generation 93/150] Sampling...
+  mu    : L=0.6183, D=0.1815, A=18.8717, P=0.6765
+  sigma : L=0.0500, D=0.0200, A=2.0000, P=0.0200
+  [1/10] Failed to Penetrate | Max Stress: 3.1MPa
+  [2/10] SUCCESS | Force: 0.30N | Stress: 4.9MPa | Depth: 0.60mm
+  [3/10] Failed to Penetrate | Max Stress: 4.5MPa
+  [4/10] SUCCESS | Force: 0.32N | Stress: 4.9MPa | Depth: 0.60mm
+  [5/10] Failed to Penetrate | Max Stress: 4.3MPa
+  [6/10] SUCCESS | Force: 0.31N | Stress: 4.9MPa | Depth: 0.60mm
+  [7/10] SUCCESS | Force: 0.31N | Stress: 5.0MPa | Depth: 0.60mm
+  [8/10] SUCCESS | Force: 0.31N | Stress: 5.0MPa | Depth: 0.60mm
+  [9/10] SUCCESS | Force: 0.31N | Stress: 5.0MPa | Depth: 0.60mm
+  [10/10] Failed to Penetrate | Max Stress: 4.2MPa
+  >> Gen 93 Summary:
+     Best R: 12.6180 | LR: 0.0240 | Valid Success Ratio: 100.0%
+     Best Array: L=0.597, D=0.180, A=21.4, P=0.667
+
+[Generation 94/150] Sampling...
+  mu    : L=0.6179, D=0.1815, A=18.8977, P=0.6766
+  sigma : L=0.0500, D=0.0200, A=2.0000, P=0.0200
+  [1/10] Failed to Penetrate | Max Stress: 4.2MPa
+  [2/10] SUCCESS | Force: 0.31N | Stress: 5.0MPa | Depth: 0.60mm
+  [3/10] SUCCESS | Force: 0.36N | Stress: 5.0MPa | Depth: 0.60mm
+  [4/10] SUCCESS | Force: 0.32N | Stress: 5.0MPa | Depth: 0.60mm
+  [5/10] SUCCESS | Force: 0.31N | Stress: 5.0MPa | Depth: 0.60mm
+  [6/10] Failed to Penetrate | Max Stress: 4.7MPa
+  [7/10] SUCCESS | Force: 0.31N | Stress: 4.9MPa | Depth: 0.60mm
+  [8/10] SUCCESS | Force: 0.42N | Stress: 5.0MPa | Depth: 0.60mm
+  [9/10] Failed to Penetrate | Max Stress: 4.5MPa
+  [10/10] SUCCESS | Force: 0.31N | Stress: 5.0MPa | Depth: 0.60mm
+  >> Gen 94 Summary:
+     Best R: 12.5480 | LR: 0.0236 | Valid Success Ratio: 100.0%
+     Best Array: L=0.607, D=0.180, A=18.6, P=0.697
+
+[Generation 95/150] Sampling...
+  mu    : L=0.6181, D=0.1815, A=18.8886, P=0.6767
+  sigma : L=0.0500, D=0.0200, A=2.0000, P=0.0200
+  [1/10] Failed to Penetrate | Max Stress: 4.6MPa
+  [2/10] SUCCESS | Force: 0.31N | Stress: 4.9MPa | Depth: 0.60mm
+  [3/10] SUCCESS | Force: 0.32N | Stress: 5.0MPa | Depth: 0.60mm
+  [4/10] SUCCESS | Force: 0.33N | Stress: 5.0MPa | Depth: 0.60mm
+  [5/10] SUCCESS | Force: 0.31N | Stress: 5.0MPa | Depth: 0.60mm
+  [6/10] SUCCESS | Force: 0.39N | Stress: 4.9MPa | Depth: 0.60mm
+  [7/10] SUCCESS | Force: 0.33N | Stress: 4.9MPa | Depth: 0.58mm
+  [8/10] SUCCESS | Force: 0.31N | Stress: 5.0MPa | Depth: 0.60mm
+  [9/10] SUCCESS | Force: 0.36N | Stress: 4.9MPa | Depth: 0.70mm
+  [10/10] SUCCESS | Force: 0.36N | Stress: 4.9MPa | Depth: 0.60mm
+  >> Gen 95 Summary:
+     Best R: 12.4884 | LR: 0.0233 | Valid Success Ratio: 100.0%
+     Best Array: L=0.614, D=0.180, A=20.4, P=0.662
+
+[Generation 96/150] Sampling...
+  mu    : L=0.6181, D=0.1814, A=18.9124, P=0.6767
+  sigma : L=0.0500, D=0.0200, A=2.0000, P=0.0200
+  [1/10] SUCCESS | Force: 0.31N | Stress: 5.0MPa | Depth: 0.60mm
+  [2/10] SUCCESS | Force: 0.34N | Stress: 4.9MPa | Depth: 0.60mm
+  [3/10] SUCCESS | Force: 0.31N | Stress: 5.0MPa | Depth: 0.60mm
+  [4/10] SUCCESS | Force: 0.33N | Stress: 4.9MPa | Depth: 0.60mm
+  [5/10] Failed to Penetrate | Max Stress: 4.3MPa
+  [6/10] SUCCESS | Force: 0.32N | Stress: 5.0MPa | Depth: 0.60mm
+  [7/10] SUCCESS | Force: 0.33N | Stress: 5.0MPa | Depth: 0.60mm
+  [8/10] Failed to Penetrate | Max Stress: 4.7MPa
+  [9/10] SUCCESS | Force: 0.31N | Stress: 5.0MPa | Depth: 0.60mm
+  [10/10] SUCCESS | Force: 0.31N | Stress: 5.0MPa | Depth: 0.60mm
+  >> Gen 96 Summary:
+     Best R: 12.4401 | LR: 0.0229 | Valid Success Ratio: 100.0%
+     Best Array: L=0.619, D=0.180, A=21.9, P=0.695
+
+[Generation 97/150] Sampling...
+  mu    : L=0.6180, D=0.1815, A=18.9324, P=0.6768
+  sigma : L=0.0500, D=0.0200, A=2.0000, P=0.0200
+  [1/10] SUCCESS | Force: 0.31N | Stress: 5.0MPa | Depth: 0.60mm
+  [2/10] SUCCESS | Force: 0.40N | Stress: 4.9MPa | Depth: 0.60mm
+  [3/10] SUCCESS | Force: 0.31N | Stress: 4.9MPa | Depth: 0.60mm
+  [4/10] Failed to Penetrate | Max Stress: 4.6MPa
+  [5/10] SUCCESS | Force: 0.34N | Stress: 5.0MPa | Depth: 0.60mm
+  [6/10] Failed to Penetrate | Max Stress: 4.7MPa
+  [7/10] SUCCESS | Force: 0.31N | Stress: 5.0MPa | Depth: 0.60mm
+  [8/10] Failed to Penetrate | Max Stress: 4.3MPa
+  [9/10] SUCCESS | Force: 0.43N | Stress: 5.0MPa | Depth: 0.60mm
+  [10/10] Failed to Penetrate | Max Stress: 4.7MPa
+  >> Gen 97 Summary:
+     Best R: 12.2113 | LR: 0.0226 | Valid Success Ratio: 100.0%
+     Best Array: L=0.646, D=0.180, A=18.9, P=0.684
+
+[Generation 98/150] Sampling...
+  mu    : L=0.6188, D=0.1815, A=18.9333, P=0.6766
+  sigma : L=0.0500, D=0.0200, A=2.0000, P=0.0200
+  [1/10] SUCCESS | Force: 0.40N | Stress: 5.0MPa | Depth: 0.60mm
+  [2/10] Failed to Penetrate | Max Stress: 4.8MPa
+  [3/10] Failed to Penetrate | Max Stress: 4.6MPa
+  [4/10] SUCCESS | Force: 0.33N | Stress: 4.9MPa | Depth: 0.60mm
+  [5/10] Failed to Penetrate | Max Stress: 4.7MPa
+  [6/10] SUCCESS | Force: 0.30N | Stress: 4.9MPa | Depth: 0.59mm
+  [7/10] Failed to Penetrate | Max Stress: 4.7MPa
+  [8/10] SUCCESS | Force: 0.34N | Stress: 5.1MPa | Depth: 0.65mm
+  [9/10] SUCCESS | Force: 0.31N | Stress: 4.9MPa | Depth: 0.60mm
+  [10/10] SUCCESS | Force: 0.41N | Stress: 5.0MPa | Depth: 0.60mm
+  >> Gen 98 Summary:
+     Best R: 12.6546 | LR: 0.0222 | Valid Success Ratio: 100.0%
+     Best Array: L=0.588, D=0.180, A=22.2, P=0.684
+
+[Generation 99/150] Sampling...
+  mu    : L=0.6187, D=0.1815, A=18.9687, P=0.6768
+  sigma : L=0.0500, D=0.0200, A=2.0000, P=0.0200
+  [1/10] SUCCESS | Force: 0.45N | Stress: 5.0MPa | Depth: 0.60mm
+  [2/10] Failed to Penetrate | Max Stress: 4.7MPa
+  [3/10] SUCCESS | Force: 0.31N | Stress: 5.0MPa | Depth: 0.60mm
+  [4/10] SUCCESS | Force: 0.32N | Stress: 4.9MPa | Depth: 0.60mm
+  [5/10] SUCCESS | Force: 0.34N | Stress: 5.0MPa | Depth: 0.60mm
+  [6/10] SUCCESS | Force: 0.31N | Stress: 5.0MPa | Depth: 0.60mm
+  [7/10] Failed to Penetrate | Max Stress: 4.7MPa
+  [8/10] SUCCESS | Force: 0.32N | Stress: 4.9MPa | Depth: 0.60mm
+  [9/10] Failed to Penetrate | Max Stress: 4.2MPa
+  [10/10] SUCCESS | Force: 0.31N | Stress: 5.0MPa | Depth: 0.60mm
+  >> Gen 99 Summary:
+     Best R: 12.5330 | LR: 0.0219 | Valid Success Ratio: 100.0%
+     Best Array: L=0.609, D=0.180, A=18.4, P=0.671
+
+[Generation 100/150] Sampling...
+  mu    : L=0.6189, D=0.1815, A=18.9413, P=0.6767
+  sigma : L=0.0500, D=0.0200, A=2.0000, P=0.0200
+  [1/10] SUCCESS | Force: 0.31N | Stress: 5.0MPa | Depth: 0.60mm
+  [2/10] SUCCESS | Force: 0.31N | Stress: 5.0MPa | Depth: 0.60mm
+  [3/10] SUCCESS | Force: 0.39N | Stress: 5.0MPa | Depth: 0.60mm
+  [4/10] SUCCESS | Force: 0.31N | Stress: 4.8MPa | Depth: 0.62mm
+  [5/10] SUCCESS | Force: 0.37N | Stress: 5.0MPa | Depth: 0.60mm
+  [6/10] SUCCESS | Force: 0.31N | Stress: 5.0MPa | Depth: 0.60mm
+  [7/10] Failed to Penetrate | Max Stress: 4.3MPa
+  [8/10] SUCCESS | Force: 0.30N | Stress: 4.9MPa | Depth: 0.59mm
+  [9/10] SUCCESS | Force: 0.30N | Stress: 5.0MPa | Depth: 0.60mm
+  [10/10] Failed to Penetrate | Max Stress: 4.5MPa
+  >> Gen 100 Summary:
+     Best R: 12.6215 | LR: 0.0215 | Valid Success Ratio: 100.0%
+     Best Array: L=0.595, D=0.180, A=18.3, P=0.669
+
+[Generation 101/150] Sampling...
+  mu    : L=0.6184, D=0.1814, A=18.9509, P=0.6768
+  sigma : L=0.0500, D=0.0200, A=2.0000, P=0.0200
+  [1/10] SUCCESS | Force: 0.31N | Stress: 5.0MPa | Depth: 0.60mm
+  [2/10] SUCCESS | Force: 0.38N | Stress: 5.0MPa | Depth: 0.60mm
+  [3/10] SUCCESS | Force: 0.37N | Stress: 5.0MPa | Depth: 0.60mm
+  [4/10] Failed to Penetrate | Max Stress: 4.7MPa
+  [5/10] SUCCESS | Force: 0.31N | Stress: 5.0MPa | Depth: 0.60mm
+  [6/10] Failed to Penetrate | Max Stress: 4.8MPa
+  [7/10] SUCCESS | Force: 0.36N | Stress: 4.9MPa | Depth: 0.60mm
+  [8/10] SUCCESS | Force: 0.30N | Stress: 4.9MPa | Depth: 0.59mm
+  [9/10] SUCCESS | Force: 0.46N | Stress: 4.8MPa | Depth: 0.68mm
+  [10/10] SUCCESS | Force: 0.40N | Stress: 5.0MPa | Depth: 0.60mm
+  >> Gen 101 Summary:
+     Best R: 12.6254 | LR: 0.0212 | Valid Success Ratio: 100.0%
+     Best Array: L=0.595, D=0.180, A=18.3, P=0.653
+
+[Generation 102/150] Sampling...
+  mu    : L=0.6189, D=0.1814, A=18.9711, P=0.6767
+  sigma : L=0.0500, D=0.0200, A=2.0000, P=0.0200
+  [1/10] SUCCESS | Force: 0.31N | Stress: 5.0MPa | Depth: 0.60mm
+  [2/10] SUCCESS | Force: 0.31N | Stress: 5.0MPa | Depth: 0.60mm
+  [3/10] SUCCESS | Force: 0.31N | Stress: 4.9MPa | Depth: 0.60mm
+  [4/10] SUCCESS | Force: 0.35N | Stress: 4.9MPa | Depth: 0.59mm
+  [5/10] SUCCESS | Force: 0.36N | Stress: 5.0MPa | Depth: 0.60mm
+  [6/10] SUCCESS | Force: 0.36N | Stress: 4.9MPa | Depth: 0.60mm
+  [7/10] SUCCESS | Force: 0.31N | Stress: 5.0MPa | Depth: 0.60mm
+  [8/10] SUCCESS | Force: 0.31N | Stress: 5.0MPa | Depth: 0.60mm
+  [9/10] SUCCESS | Force: 0.30N | Stress: 4.8MPa | Depth: 0.59mm
+  [10/10] SUCCESS | Force: 0.31N | Stress: 4.8MPa | Depth: 0.62mm
+  >> Gen 102 Summary:
+     Best R: 12.6359 | LR: 0.0209 | Valid Success Ratio: 100.0%
+     Best Array: L=0.592, D=0.180, A=21.1, P=0.639
+
+[Generation 103/150] Sampling...
+  mu    : L=0.6187, D=0.1814, A=18.9718, P=0.6766
+  sigma : L=0.0500, D=0.0200, A=2.0000, P=0.0200
+  [1/10] SUCCESS | Force: 0.31N | Stress: 4.9MPa | Depth: 0.60mm
+  [2/10] SUCCESS | Force: 0.31N | Stress: 5.0MPa | Depth: 0.60mm
+  [3/10] SUCCESS | Force: 0.40N | Stress: 4.9MPa | Depth: 0.60mm
+  [4/10] SUCCESS | Force: 0.30N | Stress: 4.8MPa | Depth: 0.59mm
+  [5/10] SUCCESS | Force: 0.34N | Stress: 5.0MPa | Depth: 0.60mm
+  [6/10] SUCCESS | Force: 0.41N | Stress: 5.0MPa | Depth: 0.60mm
+  [7/10] SUCCESS | Force: 0.37N | Stress: 5.0MPa | Depth: 0.60mm
+  [8/10] SUCCESS | Force: 0.41N | Stress: 5.0MPa | Depth: 0.60mm
+  [9/10] Failed to Penetrate | Max Stress: 4.4MPa
+  [10/10] SUCCESS | Force: 0.31N | Stress: 5.0MPa | Depth: 0.60mm
+  >> Gen 103 Summary:
+     Best R: 12.6459 | LR: 0.0206 | Valid Success Ratio: 100.0%
+     Best Array: L=0.590, D=0.180, A=16.6, P=0.650
+
+[Generation 104/150] Sampling...
+  mu    : L=0.6186, D=0.1813, A=18.9626, P=0.6763
+  sigma : L=0.0500, D=0.0200, A=2.0000, P=0.0200
+  [1/10] SUCCESS | Force: 0.31N | Stress: 5.0MPa | Depth: 0.60mm
+  [2/10] Failed to Penetrate | Max Stress: 4.7MPa
+  [3/10] Failed to Penetrate | Max Stress: 3.6MPa
+  [4/10] SUCCESS | Force: 0.30N | Stress: 4.9MPa | Depth: 0.59mm
+  [5/10] SUCCESS | Force: 0.31N | Stress: 5.0MPa | Depth: 0.60mm
+  [6/10] SUCCESS | Force: 0.31N | Stress: 5.0MPa | Depth: 0.60mm
+  [7/10] Failed to Penetrate | Max Stress: 4.0MPa
+  [8/10] SUCCESS | Force: 0.43N | Stress: 5.0MPa | Depth: 0.60mm
+  [9/10] SUCCESS | Force: 0.30N | Stress: 4.8MPa | Depth: 0.59mm
+  [10/10] Failed to Penetrate | Max Stress: 4.7MPa
+  >> Gen 104 Summary:
+     Best R: 12.6540 | LR: 0.0203 | Valid Success Ratio: 100.0%
+     Best Array: L=0.588, D=0.180, A=18.3, P=0.647
+
+[Generation 105/150] Sampling...
+  mu    : L=0.6183, D=0.1813, A=18.9853, P=0.6762
+  sigma : L=0.0500, D=0.0200, A=2.0000, P=0.0200
+  [1/10] SUCCESS | Force: 0.31N | Stress: 4.9MPa | Depth: 0.60mm
+  [2/10] SUCCESS | Force: 0.42N | Stress: 5.1MPa | Depth: 0.65mm
+  [3/10] SUCCESS | Force: 0.31N | Stress: 4.9MPa | Depth: 0.60mm
+  [4/10] Failed to Penetrate | Max Stress: 4.7MPa
+  [5/10] SUCCESS | Force: 0.31N | Stress: 4.8MPa | Depth: 0.62mm
+  [6/10] SUCCESS | Force: 0.31N | Stress: 4.9MPa | Depth: 0.60mm
+  [7/10] SUCCESS | Force: 0.37N | Stress: 4.9MPa | Depth: 0.60mm
+  [8/10] SUCCESS | Force: 0.31N | Stress: 5.0MPa | Depth: 0.60mm
+  [9/10] Failed to Penetrate | Max Stress: 4.7MPa
+  [10/10] SUCCESS | Force: 0.38N | Stress: 4.9MPa | Depth: 0.60mm
+  >> Gen 105 Summary:
+     Best R: 12.5480 | LR: 0.0200 | Valid Success Ratio: 100.0%
+     Best Array: L=0.607, D=0.180, A=21.2, P=0.659
+
+[Generation 106/150] Sampling...
+  mu    : L=0.6181, D=0.1813, A=18.9796, P=0.6763
+  sigma : L=0.0500, D=0.0200, A=2.0000, P=0.0200
+  [1/10] SUCCESS | Force: 0.46N | Stress: 4.9MPa | Depth: 0.60mm
+  [2/10] SUCCESS | Force: 0.39N | Stress: 5.0MPa | Depth: 0.60mm
+  [3/10] Failed to Penetrate | Max Stress: 4.8MPa
+  [4/10] SUCCESS | Force: 0.31N | Stress: 5.0MPa | Depth: 0.60mm
+  [5/10] SUCCESS | Force: 0.31N | Stress: 5.0MPa | Depth: 0.60mm
+  [6/10] SUCCESS | Force: 0.30N | Stress: 5.0MPa | Depth: 0.60mm
+  [7/10] SUCCESS | Force: 0.31N | Stress: 5.0MPa | Depth: 0.60mm
+  [8/10] SUCCESS | Force: 0.31N | Stress: 4.9MPa | Depth: 0.60mm
+  [9/10] SUCCESS | Force: 0.35N | Stress: 5.0MPa | Depth: 0.60mm
+  [10/10] SUCCESS | Force: 0.41N | Stress: 4.9MPa | Depth: 0.60mm
+  >> Gen 106 Summary:
+     Best R: 12.6086 | LR: 0.0196 | Valid Success Ratio: 100.0%
+     Best Array: L=0.599, D=0.180, A=16.7, P=0.692
+
+[Generation 107/150] Sampling...
+  mu    : L=0.6182, D=0.1813, A=18.9713, P=0.6766
+  sigma : L=0.0500, D=0.0200, A=2.0000, P=0.0200
+  [1/10] SUCCESS | Force: 0.43N | Stress: 4.9MPa | Depth: 0.60mm
+  [2/10] Failed to Penetrate | Max Stress: 4.8MPa
+  [3/10] SUCCESS | Force: 0.31N | Stress: 5.0MPa | Depth: 0.60mm
+  [4/10] SUCCESS | Force: 0.37N | Stress: 5.0MPa | Depth: 0.60mm
+  [5/10] Failed to Penetrate | Max Stress: 4.8MPa
+  [6/10] Failed to Penetrate | Max Stress: 4.7MPa
+  [7/10] SUCCESS | Force: 0.46N | Stress: 4.9MPa | Depth: 0.60mm
+  [8/10] SUCCESS | Force: 0.31N | Stress: 5.0MPa | Depth: 0.60mm
+  [9/10] SUCCESS | Force: 0.31N | Stress: 5.0MPa | Depth: 0.60mm
+  [10/10] SUCCESS | Force: 0.31N | Stress: 4.9MPa | Depth: 0.60mm
+  >> Gen 107 Summary:
+     Best R: 12.5676 | LR: 0.0193 | Valid Success Ratio: 100.0%
+     Best Array: L=0.604, D=0.180, A=19.3, P=0.673
+
+[Generation 108/150] Sampling...
+  mu    : L=0.6188, D=0.1813, A=19.0017, P=0.6764
+  sigma : L=0.0500, D=0.0200, A=2.0000, P=0.0200
+  [1/10] SUCCESS | Force: 0.37N | Stress: 4.9MPa | Depth: 0.60mm
+  [2/10] SUCCESS | Force: 0.35N | Stress: 4.9MPa | Depth: 0.60mm
+  [3/10] SUCCESS | Force: 0.31N | Stress: 4.9MPa | Depth: 0.60mm
+  [4/10] SUCCESS | Force: 0.33N | Stress: 5.1MPa | Depth: 0.65mm
+  [5/10] SUCCESS | Force: 0.31N | Stress: 4.9MPa | Depth: 0.60mm
+  [6/10] Failed to Penetrate | Max Stress: 4.6MPa
+  [7/10] SUCCESS | Force: 0.31N | Stress: 4.9MPa | Depth: 0.60mm
+  [8/10] SUCCESS | Force: 0.31N | Stress: 4.9MPa | Depth: 0.60mm
+  [9/10] SUCCESS | Force: 0.42N | Stress: 5.0MPa | Depth: 0.60mm
+  [10/10] Failed to Penetrate | Max Stress: 4.6MPa
+  >> Gen 108 Summary:
+     Best R: 12.4787 | LR: 0.0191 | Valid Success Ratio: 100.0%
+     Best Array: L=0.615, D=0.180, A=18.2, P=0.667
+
+[Generation 109/150] Sampling...
+  mu    : L=0.6191, D=0.1813, A=18.9846, P=0.6763
+  sigma : L=0.0500, D=0.0200, A=2.0000, P=0.0200
+  [1/10] SUCCESS | Force: 0.30N | Stress: 4.9MPa | Depth: 0.59mm
+  [2/10] Failed to Penetrate | Max Stress: 4.2MPa
+  [3/10] SUCCESS | Force: 0.34N | Stress: 5.0MPa | Depth: 0.60mm
+  [4/10] SUCCESS | Force: 0.31N | Stress: 5.0MPa | Depth: 0.60mm
+  [5/10] Failed to Penetrate | Max Stress: 4.8MPa
+  [6/10] Failed to Penetrate | Max Stress: 4.7MPa
+  [7/10] SUCCESS | Force: 0.48N | Stress: 4.9MPa | Depth: 0.63mm
+  [8/10] Failed to Penetrate | Max Stress: 4.6MPa
+  [9/10] SUCCESS | Force: 0.46N | Stress: 5.0MPa | Depth: 0.60mm
+  [10/10] SUCCESS | Force: 0.31N | Stress: 5.0MPa | Depth: 0.60mm
+  >> Gen 109 Summary:
+     Best R: 12.6444 | LR: 0.0188 | Valid Success Ratio: 100.0%
+     Best Array: L=0.590, D=0.180, A=20.0, P=0.673
+
+[Generation 110/150] Sampling...
+  mu    : L=0.6193, D=0.1812, A=19.0124, P=0.6765
+  sigma : L=0.0500, D=0.0200, A=2.0000, P=0.0200
+  [1/10] SUCCESS | Force: 0.34N | Stress: 5.0MPa | Depth: 0.60mm
+  [2/10] Failed to Penetrate | Max Stress: 4.5MPa
+  [3/10] SUCCESS | Force: 0.38N | Stress: 5.0MPa | Depth: 0.60mm
+  [4/10] SUCCESS | Force: 0.36N | Stress: 4.9MPa | Depth: 0.60mm
+  [5/10] SUCCESS | Force: 0.30N | Stress: 4.9MPa | Depth: 0.59mm
+  [6/10] SUCCESS | Force: 0.33N | Stress: 5.0MPa | Depth: 0.60mm
+  [7/10] Failed to Penetrate | Max Stress: 4.4MPa
+  [8/10] SUCCESS | Force: 0.29N | Stress: 4.8MPa | Depth: 0.57mm
+  [9/10] SUCCESS | Force: 0.31N | Stress: 4.9MPa | Depth: 0.60mm
+  [10/10] SUCCESS | Force: 0.31N | Stress: 4.9MPa | Depth: 0.60mm
+  >> Gen 110 Summary:
+     Best R: 12.7113 | LR: 0.0185 | Valid Success Ratio: 100.0%
+     Best Array: L=0.573, D=0.180, A=18.6, P=0.685
+
+[Generation 111/150] Sampling...
+  mu    : L=0.6189, D=0.1812, A=18.9682, P=0.6766
+  sigma : L=0.0500, D=0.0200, A=2.0000, P=0.0200
+  [1/10] Failed to Penetrate | Max Stress: 4.5MPa
+  [2/10] SUCCESS | Force: 0.33N | Stress: 4.9MPa | Depth: 0.60mm
+  [3/10] Failed to Penetrate | Max Stress: 4.6MPa
+  [4/10] SUCCESS | Force: 0.31N | Stress: 4.9MPa | Depth: 0.60mm
+  [5/10] SUCCESS | Force: 0.31N | Stress: 5.0MPa | Depth: 0.60mm
+  [6/10] SUCCESS | Force: 0.46N | Stress: 4.9MPa | Depth: 0.60mm
+  [7/10] SUCCESS | Force: 0.46N | Stress: 5.1MPa | Depth: 0.65mm
+  [8/10] SUCCESS | Force: 0.36N | Stress: 4.9MPa | Depth: 0.60mm
+  [9/10] Failed to Penetrate | Max Stress: 4.7MPa
+  [10/10] Failed to Penetrate | Max Stress: 4.4MPa
+  >> Gen 111 Summary:
+     Best R: 12.2232 | LR: 0.0182 | Valid Success Ratio: 100.0%
+     Best Array: L=0.645, D=0.180, A=16.0, P=0.665
+
+[Generation 112/150] Sampling...
+  mu    : L=0.6196, D=0.1812, A=18.9573, P=0.6764
+  sigma : L=0.0500, D=0.0200, A=2.0000, P=0.0200
+  [1/10] SUCCESS | Force: 0.32N | Stress: 4.9MPa | Depth: 0.60mm
+  [2/10] Failed to Penetrate | Max Stress: 4.7MPa
+  [3/10] SUCCESS | Force: 0.34N | Stress: 4.9MPa | Depth: 0.59mm
+  [4/10] SUCCESS | Force: 0.31N | Stress: 4.9MPa | Depth: 0.60mm
+  [5/10] Failed to Penetrate | Max Stress: 4.7MPa
+  [6/10] Failed to Penetrate | Max Stress: 4.5MPa
+  [7/10] SUCCESS | Force: 0.47N | Stress: 5.0MPa | Depth: 0.64mm
+  [8/10] SUCCESS | Force: 0.31N | Stress: 5.0MPa | Depth: 0.60mm
+  [9/10] SUCCESS | Force: 0.31N | Stress: 4.9MPa | Depth: 0.60mm
+  [10/10] Failed to Penetrate | Max Stress: 4.4MPa
+  >> Gen 112 Summary:
+     Best R: 12.4681 | LR: 0.0179 | Valid Success Ratio: 100.0%
+     Best Array: L=0.616, D=0.180, A=17.6, P=0.665
+
+[Generation 113/150] Sampling...
+  mu    : L=0.6197, D=0.1812, A=18.9332, P=0.6761
+  sigma : L=0.0500, D=0.0200, A=2.0000, P=0.0200
+  [1/10] Failed to Penetrate | Max Stress: 4.5MPa
+  [2/10] SUCCESS | Force: 0.38N | Stress: 5.0MPa | Depth: 0.60mm
+  [3/10] SUCCESS | Force: 0.31N | Stress: 4.9MPa | Depth: 0.60mm
+  [4/10] Failed to Penetrate | Max Stress: 4.2MPa
+  [5/10] SUCCESS | Force: 0.36N | Stress: 4.8MPa | Depth: 0.59mm
+  [6/10] SUCCESS | Force: 0.32N | Stress: 4.9MPa | Depth: 0.63mm
+  [7/10] SUCCESS | Force: 0.30N | Stress: 4.9MPa | Depth: 0.59mm
+  [8/10] Failed to Penetrate | Max Stress: 4.7MPa
+  [9/10] SUCCESS | Force: 0.33N | Stress: 5.0MPa | Depth: 0.60mm
+  [10/10] SUCCESS | Force: 0.35N | Stress: 5.0MPa | Depth: 0.60mm
+  >> Gen 113 Summary:
+     Best R: 12.6622 | LR: 0.0176 | Valid Success Ratio: 100.0%
+     Best Array: L=0.586, D=0.180, A=20.6, P=0.699
+
+[Generation 114/150] Sampling...
+  mu    : L=0.6199, D=0.1812, A=18.9413, P=0.6762
+  sigma : L=0.0500, D=0.0200, A=2.0000, P=0.0200
+  [1/10] Failed to Penetrate | Max Stress: 4.7MPa
+  [2/10] SUCCESS | Force: 0.31N | Stress: 5.0MPa | Depth: 0.60mm
+  [3/10] SUCCESS | Force: 0.31N | Stress: 5.0MPa | Depth: 0.60mm
+  [4/10] SUCCESS | Force: 0.34N | Stress: 4.9MPa | Depth: 0.60mm
+  [5/10] SUCCESS | Force: 0.31N | Stress: 5.0MPa | Depth: 0.60mm
+  [6/10] SUCCESS | Force: 0.31N | Stress: 5.0MPa | Depth: 0.60mm
+  [7/10] SUCCESS | Force: 0.42N | Stress: 4.9MPa | Depth: 0.60mm
+  [8/10] SUCCESS | Force: 0.46N | Stress: 5.0MPa | Depth: 0.60mm
+  [9/10] Failed to Penetrate | Max Stress: 4.7MPa
+  [10/10] SUCCESS | Force: 0.32N | Stress: 5.0MPa | Depth: 0.60mm
+  >> Gen 114 Summary:
+     Best R: 12.5261 | LR: 0.0174 | Valid Success Ratio: 100.0%
+     Best Array: L=0.609, D=0.180, A=20.0, P=0.687
+
+[Generation 115/150] Sampling...
+  mu    : L=0.6199, D=0.1812, A=18.9112, P=0.6763
+  sigma : L=0.0500, D=0.0200, A=2.0000, P=0.0200
+  [1/10] Failed to Penetrate | Max Stress: 4.5MPa
+  [2/10] SUCCESS | Force: 0.31N | Stress: 4.9MPa | Depth: 0.60mm
+  [3/10] SUCCESS | Force: 0.35N | Stress: 4.9MPa | Depth: 0.60mm
+  [4/10] SUCCESS | Force: 0.31N | Stress: 4.9MPa | Depth: 0.60mm
+  [5/10] SUCCESS | Force: 0.31N | Stress: 5.0MPa | Depth: 0.60mm
+  [6/10] SUCCESS | Force: 0.33N | Stress: 5.0MPa | Depth: 0.60mm
+  [7/10] SUCCESS | Force: 0.31N | Stress: 4.9MPa | Depth: 0.60mm
+  [8/10] SUCCESS | Force: 0.36N | Stress: 5.0MPa | Depth: 0.60mm
+  [9/10] SUCCESS | Force: 0.31N | Stress: 4.9MPa | Depth: 0.60mm
+  [10/10] SUCCESS | Force: 0.39N | Stress: 4.9MPa | Depth: 0.60mm
+  >> Gen 115 Summary:
+     Best R: 12.3316 | LR: 0.0171 | Valid Success Ratio: 100.0%
+     Best Array: L=0.632, D=0.180, A=19.3, P=0.660
+
+[Generation 116/150] Sampling...
+  mu    : L=0.6202, D=0.1812, A=18.8921, P=0.6760
+  sigma : L=0.0500, D=0.0200, A=2.0000, P=0.0200
+  [1/10] SUCCESS | Force: 0.36N | Stress: 4.9MPa | Depth: 0.60mm
+  [2/10] Failed to Penetrate | Max Stress: 4.7MPa
+  [3/10] SUCCESS | Force: 0.34N | Stress: 5.0MPa | Depth: 0.60mm
+  [4/10] SUCCESS | Force: 0.45N | Stress: 5.0MPa | Depth: 0.60mm
+  [5/10] Failed to Penetrate | Max Stress: 4.6MPa
+  [6/10] SUCCESS | Force: 0.31N | Stress: 4.9MPa | Depth: 0.60mm
+  [7/10] SUCCESS | Force: 0.41N | Stress: 5.1MPa | Depth: 0.65mm
+  [8/10] SUCCESS | Force: 0.38N | Stress: 5.0MPa | Depth: 0.60mm
+  [9/10] SUCCESS | Force: 0.34N | Stress: 4.9MPa | Depth: 0.60mm
+  [10/10] SUCCESS | Force: 0.31N | Stress: 5.0MPa | Depth: 0.60mm
+  >> Gen 116 Summary:
+     Best R: 12.3255 | LR: 0.0169 | Valid Success Ratio: 100.0%
+     Best Array: L=0.633, D=0.180, A=17.9, P=0.663
+
+[Generation 117/150] Sampling...
+  mu    : L=0.6204, D=0.1812, A=18.9171, P=0.6760
+  sigma : L=0.0500, D=0.0200, A=2.0000, P=0.0200
+  [1/10] SUCCESS | Force: 0.34N | Stress: 5.0MPa | Depth: 0.60mm
+  [2/10] SUCCESS | Force: 0.31N | Stress: 4.9MPa | Depth: 0.60mm
+  [3/10] SUCCESS | Force: 0.31N | Stress: 5.0MPa | Depth: 0.60mm
+  [4/10] SUCCESS | Force: 0.31N | Stress: 4.9MPa | Depth: 0.60mm
+  [5/10] Failed to Penetrate | Max Stress: 4.5MPa
+  [6/10] SUCCESS | Force: 0.34N | Stress: 4.9MPa | Depth: 0.60mm
+  [7/10] SUCCESS | Force: 0.51N | Stress: 5.0MPa | Depth: 0.64mm
+  [8/10] SUCCESS | Force: 0.33N | Stress: 4.8MPa | Depth: 0.59mm
+  [9/10] SUCCESS | Force: 0.38N | Stress: 5.0MPa | Depth: 0.64mm
+  [10/10] Failed to Penetrate | Max Stress: 4.5MPa
+  >> Gen 117 Summary:
+     Best R: 12.4182 | LR: 0.0166 | Valid Success Ratio: 100.0%
+     Best Array: L=0.622, D=0.180, A=20.1, P=0.676
+
+[Generation 118/150] Sampling...
+  mu    : L=0.6208, D=0.1812, A=18.9313, P=0.6759
+  sigma : L=0.0500, D=0.0200, A=2.0000, P=0.0200
+  [1/10] Failed to Penetrate | Max Stress: 4.1MPa
+  [2/10] SUCCESS | Force: 0.34N | Stress: 4.9MPa | Depth: 0.60mm
+  [3/10] SUCCESS | Force: 0.33N | Stress: 5.0MPa | Depth: 0.60mm
+  [4/10] SUCCESS | Force: 0.31N | Stress: 4.9MPa | Depth: 0.60mm
+  [5/10] SUCCESS | Force: 0.31N | Stress: 5.0MPa | Depth: 0.60mm
+  [6/10] SUCCESS | Force: 0.31N | Stress: 5.0MPa | Depth: 0.60mm
+  [7/10] SUCCESS | Force: 0.31N | Stress: 5.0MPa | Depth: 0.60mm
+  [8/10] Failed to Penetrate | Max Stress: 4.7MPa
+  [9/10] Failed to Penetrate | Max Stress: 3.9MPa
+  [10/10] Failed to Penetrate | Max Stress: 4.7MPa
+  >> Gen 118 Summary:
+     Best R: 12.4568 | LR: 0.0163 | Valid Success Ratio: 100.0%
+     Best Array: L=0.618, D=0.180, A=20.7, P=0.699
+
+[Generation 119/150] Sampling...
+  mu    : L=0.6208, D=0.1812, A=18.9287, P=0.6761
+  sigma : L=0.0500, D=0.0200, A=2.0000, P=0.0200
+  [1/10] SUCCESS | Force: 0.32N | Stress: 4.9MPa | Depth: 0.60mm
+  [2/10] SUCCESS | Force: 0.36N | Stress: 4.8MPa | Depth: 0.58mm
+  [3/10] SUCCESS | Force: 0.36N | Stress: 5.0MPa | Depth: 0.60mm
+  [4/10] SUCCESS | Force: 0.31N | Stress: 5.0MPa | Depth: 0.60mm
+  [5/10] SUCCESS | Force: 0.29N | Stress: 4.8MPa | Depth: 0.57mm
+  [6/10] Failed to Penetrate | Max Stress: 4.6MPa
+  [7/10] Failed to Penetrate | Max Stress: 4.2MPa
+  [8/10] SUCCESS | Force: 0.41N | Stress: 4.9MPa | Depth: 0.63mm
+  [9/10] SUCCESS | Force: 0.31N | Stress: 5.0MPa | Depth: 0.60mm
+  [10/10] SUCCESS | Force: 0.29N | Stress: 4.8MPa | Depth: 0.58mm
+  >> Gen 119 Summary:
+     Best R: 12.7055 | LR: 0.0161 | Valid Success Ratio: 100.0%
+     Best Array: L=0.575, D=0.180, A=19.0, P=0.688
+
+[Generation 120/150] Sampling...
+  mu    : L=0.6204, D=0.1812, A=18.9034, P=0.6763
+  sigma : L=0.0500, D=0.0200, A=2.0000, P=0.0200
+  [1/10] SUCCESS | Force: 0.31N | Stress: 5.0MPa | Depth: 0.60mm
+  [2/10] SUCCESS | Force: 0.31N | Stress: 5.0MPa | Depth: 0.60mm
+  [3/10] SUCCESS | Force: 0.32N | Stress: 5.0MPa | Depth: 0.60mm
+  [4/10] Failed to Penetrate | Max Stress: 4.5MPa
+  [5/10] SUCCESS | Force: 0.31N | Stress: 5.0MPa | Depth: 0.60mm
+  [6/10] SUCCESS | Force: 0.32N | Stress: 4.9MPa | Depth: 0.60mm
+  [7/10] SUCCESS | Force: 0.31N | Stress: 5.0MPa | Depth: 0.60mm
+  [8/10] SUCCESS | Force: 0.41N | Stress: 4.9MPa | Depth: 0.63mm
+  [9/10] Failed to Penetrate | Max Stress: 4.5MPa
+  [10/10] Failed to Penetrate | Max Stress: 4.4MPa
+  >> Gen 120 Summary:
+     Best R: 12.5534 | LR: 0.0158 | Valid Success Ratio: 100.0%
+     Best Array: L=0.606, D=0.180, A=20.0, P=0.684
+
+[Generation 121/150] Sampling...
+  mu    : L=0.6203, D=0.1811, A=18.8899, P=0.6763
+  sigma : L=0.0500, D=0.0200, A=2.0000, P=0.0200
+  [1/10] Failed to Penetrate | Max Stress: 4.0MPa
+  [2/10] Failed to Penetrate | Max Stress: 4.4MPa
+  [3/10] SUCCESS | Force: 0.37N | Stress: 4.9MPa | Depth: 0.60mm
+  [4/10] SUCCESS | Force: 0.34N | Stress: 4.9MPa | Depth: 0.60mm
+  [5/10] Failed to Penetrate | Max Stress: 4.1MPa
+  [6/10] Failed to Penetrate | Max Stress: 4.3MPa
+  [7/10] Failed to Penetrate | Max Stress: 4.6MPa
+  [8/10] SUCCESS | Force: 0.31N | Stress: 4.9MPa | Depth: 0.60mm
+  [9/10] Failed to Penetrate | Max Stress: 4.6MPa
+  [10/10] SUCCESS | Force: 0.39N | Stress: 4.9MPa | Depth: 0.60mm
+  >> Gen 121 Summary:
+     Best R: 12.2737 | LR: 0.0156 | Valid Success Ratio: 100.0%
+     Best Array: L=0.639, D=0.180, A=20.8, P=0.669
+
+[Generation 122/150] Sampling...
+  mu    : L=0.6205, D=0.1813, A=18.8894, P=0.6761
+  sigma : L=0.0500, D=0.0200, A=2.0000, P=0.0200
+  [1/10] Failed to Penetrate | Max Stress: 4.7MPa
+  [2/10] SUCCESS | Force: 0.31N | Stress: 5.0MPa | Depth: 0.60mm
+  [3/10] SUCCESS | Force: 0.46N | Stress: 4.9MPa | Depth: 0.60mm
+  [4/10] SUCCESS | Force: 0.33N | Stress: 5.0MPa | Depth: 0.60mm
+  [5/10] Failed to Penetrate | Max Stress: 4.8MPa
+  [6/10] Failed to Penetrate | Max Stress: 4.3MPa
+  [7/10] SUCCESS | Force: 0.31N | Stress: 5.0MPa | Depth: 0.60mm
+  [8/10] SUCCESS | Force: 0.33N | Stress: 5.1MPa | Depth: 0.65mm
+  [9/10] Failed to Penetrate | Max Stress: 4.6MPa
+  [10/10] SUCCESS | Force: 0.33N | Stress: 5.0MPa | Depth: 0.64mm
+  >> Gen 122 Summary:
+     Best R: 12.5695 | LR: 0.0154 | Valid Success Ratio: 100.0%
+     Best Array: L=0.604, D=0.180, A=19.6, P=0.689
+
+[Generation 123/150] Sampling...
+  mu    : L=0.6206, D=0.1813, A=18.8820, P=0.6765
+  sigma : L=0.0500, D=0.0200, A=2.0000, P=0.0200
+  [1/10] Failed to Penetrate | Max Stress: 4.3MPa
+  [2/10] SUCCESS | Force: 0.31N | Stress: 4.9MPa | Depth: 0.60mm
+  [3/10] SUCCESS | Force: 0.31N | Stress: 5.0MPa | Depth: 0.60mm
+  [4/10] SUCCESS | Force: 0.36N | Stress: 4.9MPa | Depth: 0.60mm
+  [5/10] Failed to Penetrate | Max Stress: 4.7MPa
+  [6/10] Failed to Penetrate | Max Stress: 4.3MPa
+  [7/10] SUCCESS | Force: 0.30N | Stress: 4.9MPa | Depth: 0.58mm
+  [8/10] Failed to Penetrate | Max Stress: 4.4MPa
+  [9/10] SUCCESS | Force: 0.33N | Stress: 5.0MPa | Depth: 0.65mm
+  [10/10] Failed to Penetrate | Max Stress: 4.7MPa
+  >> Gen 123 Summary:
+     Best R: 12.6748 | LR: 0.0151 | Valid Success Ratio: 100.0%
+     Best Array: L=0.583, D=0.180, A=18.4, P=0.678
+
+[Generation 124/150] Sampling...
+  mu    : L=0.6207, D=0.1812, A=18.8859, P=0.6765
+  sigma : L=0.0500, D=0.0200, A=2.0000, P=0.0200
+  [1/10] SUCCESS | Force: 0.55N | Stress: 5.0MPa | Depth: 0.60mm
+  [2/10] SUCCESS | Force: 0.31N | Stress: 5.0MPa | Depth: 0.60mm
+  [3/10] SUCCESS | Force: 0.31N | Stress: 4.9MPa | Depth: 0.60mm
+  [4/10] SUCCESS | Force: 0.36N | Stress: 5.0MPa | Depth: 0.60mm
+  [5/10] Failed to Penetrate | Max Stress: 4.1MPa
+  [6/10] Failed to Penetrate | Max Stress: 4.1MPa
+  [7/10] SUCCESS | Force: 0.33N | Stress: 5.1MPa | Depth: 0.65mm
+  [8/10] SUCCESS | Force: 0.30N | Stress: 5.0MPa | Depth: 0.60mm
+  [9/10] Failed to Penetrate | Max Stress: 4.6MPa
+  [10/10] SUCCESS | Force: 0.31N | Stress: 4.9MPa | Depth: 0.60mm
+  >> Gen 124 Summary:
+     Best R: 12.6173 | LR: 0.0149 | Valid Success Ratio: 100.0%
+     Best Array: L=0.597, D=0.180, A=20.2, P=0.687
+
+[Generation 125/150] Sampling...
+  mu    : L=0.6208, D=0.1812, A=18.8954, P=0.6765
+  sigma : L=0.0500, D=0.0200, A=2.0000, P=0.0200
+  [1/10] Failed to Penetrate | Max Stress: 4.6MPa
+  [2/10] SUCCESS | Force: 0.44N | Stress: 5.0MPa | Depth: 0.60mm
+  [3/10] SUCCESS | Force: 0.39N | Stress: 4.9MPa | Depth: 0.60mm
+  [4/10] SUCCESS | Force: 0.43N | Stress: 4.9MPa | Depth: 0.60mm
+  [5/10] SUCCESS | Force: 0.31N | Stress: 4.9MPa | Depth: 0.60mm
+  [6/10] Failed to Penetrate | Max Stress: 4.6MPa
+  [7/10] Failed to Penetrate | Max Stress: 4.7MPa
+  [8/10] SUCCESS | Force: 0.33N | Stress: 5.1MPa | Depth: 0.65mm
+  [9/10] Failed to Penetrate | Max Stress: 4.7MPa
+  [10/10] SUCCESS | Force: 0.31N | Stress: 5.0MPa | Depth: 0.60mm
+  >> Gen 125 Summary:
+     Best R: 12.3496 | LR: 0.0147 | Valid Success Ratio: 100.0%
+     Best Array: L=0.630, D=0.180, A=14.7, P=0.697
+
+[Generation 126/150] Sampling...
+  mu    : L=0.6216, D=0.1812, A=18.8758, P=0.6767
+  sigma : L=0.0500, D=0.0200, A=2.0000, P=0.0200
+  [1/10] SUCCESS | Force: 0.34N | Stress: 5.0MPa | Depth: 0.60mm
+  [2/10] SUCCESS | Force: 0.31N | Stress: 5.0MPa | Depth: 0.60mm
+  [3/10] SUCCESS | Force: 0.39N | Stress: 5.0MPa | Depth: 0.60mm
+  [4/10] SUCCESS | Force: 0.33N | Stress: 4.9MPa | Depth: 0.60mm
+  [5/10] SUCCESS | Force: 0.30N | Stress: 4.8MPa | Depth: 0.59mm
+  [6/10] SUCCESS | Force: 0.33N | Stress: 5.1MPa | Depth: 0.65mm
+  [7/10] SUCCESS | Force: 0.38N | Stress: 5.0MPa | Depth: 0.60mm
+  [8/10] Failed to Penetrate | Max Stress: 4.7MPa
+  [9/10] Failed to Penetrate | Max Stress: 4.6MPa
+  [10/10] SUCCESS | Force: 0.31N | Stress: 4.8MPa | Depth: 0.57mm
+  >> Gen 126 Summary:
+     Best R: 12.6450 | LR: 0.0145 | Valid Success Ratio: 100.0%
+     Best Array: L=0.590, D=0.180, A=15.6, P=0.671
+
+[Generation 127/150] Sampling...
+  mu    : L=0.6215, D=0.1812, A=18.8617, P=0.6768
+  sigma : L=0.0500, D=0.0200, A=2.0000, P=0.0200
+  [1/10] SUCCESS | Force: 0.30N | Stress: 5.0MPa | Depth: 0.60mm
+  [2/10] SUCCESS | Force: 0.31N | Stress: 5.0MPa | Depth: 0.60mm
+  [3/10] SUCCESS | Force: 0.30N | Stress: 5.0MPa | Depth: 0.60mm
+  [4/10] Failed to Penetrate | Max Stress: 4.2MPa
+  [5/10] Failed to Penetrate | Max Stress: 4.8MPa
+  [6/10] Failed to Penetrate | Max Stress: 4.6MPa
+  [7/10] SUCCESS | Force: 0.34N | Stress: 4.9MPa | Depth: 0.60mm
+  [8/10] SUCCESS | Force: 0.37N | Stress: 5.0MPa | Depth: 0.60mm
+  [9/10] SUCCESS | Force: 0.31N | Stress: 5.0MPa | Depth: 0.60mm
+  [10/10] Failed to Penetrate | Max Stress: 4.3MPa
+  >> Gen 127 Summary:
+     Best R: 12.6232 | LR: 0.0142 | Valid Success Ratio: 100.0%
+     Best Array: L=0.596, D=0.180, A=21.8, P=0.678
+
+[Generation 128/150] Sampling...
+  mu    : L=0.6213, D=0.1812, A=18.8648, P=0.6769
+  sigma : L=0.0500, D=0.0200, A=2.0000, P=0.0200
+  [1/10] SUCCESS | Force: 0.30N | Stress: 4.9MPa | Depth: 0.58mm
+  [2/10] SUCCESS | Force: 0.41N | Stress: 5.0MPa | Depth: 0.60mm
+  [3/10] SUCCESS | Force: 0.32N | Stress: 4.9MPa | Depth: 0.59mm
+  [4/10] SUCCESS | Force: 0.34N | Stress: 5.0MPa | Depth: 0.60mm
+  [5/10] Failed to Penetrate | Max Stress: 4.6MPa
+  [6/10] SUCCESS | Force: 0.31N | Stress: 4.9MPa | Depth: 0.60mm
+  [7/10] SUCCESS | Force: 0.56N | Stress: 4.9MPa | Depth: 0.60mm
+  [8/10] SUCCESS | Force: 0.32N | Stress: 4.9MPa | Depth: 0.63mm
+  [9/10] SUCCESS | Force: 0.31N | Stress: 4.9MPa | Depth: 0.60mm
+  [10/10] SUCCESS | Force: 0.36N | Stress: 4.9MPa | Depth: 0.60mm
+  >> Gen 128 Summary:
+     Best R: 12.6725 | LR: 0.0140 | Valid Success Ratio: 100.0%
+     Best Array: L=0.583, D=0.180, A=20.1, P=0.696
+
+[Generation 129/150] Sampling...
+  mu    : L=0.6210, D=0.1812, A=18.8507, P=0.6772
+  sigma : L=0.0500, D=0.0200, A=2.0000, P=0.0200
+  [1/10] SUCCESS | Force: 0.40N | Stress: 4.9MPa | Depth: 0.60mm
+  [2/10] Failed to Penetrate | Max Stress: 4.4MPa
+  [3/10] SUCCESS | Force: 0.31N | Stress: 4.9MPa | Depth: 0.60mm
+  [4/10] SUCCESS | Force: 0.31N | Stress: 4.8MPa | Depth: 0.62mm
+  [5/10] SUCCESS | Force: 0.31N | Stress: 4.9MPa | Depth: 0.60mm
+  [6/10] Failed to Penetrate | Max Stress: 4.3MPa
+  [7/10] SUCCESS | Force: 0.44N | Stress: 4.9MPa | Depth: 0.58mm
+  [8/10] Failed to Penetrate | Max Stress: 4.5MPa
+  [9/10] SUCCESS | Force: 0.31N | Stress: 5.0MPa | Depth: 0.60mm
+  [10/10] SUCCESS | Force: 0.52N | Stress: 5.0MPa | Depth: 0.60mm
+  >> Gen 129 Summary:
+     Best R: 12.5407 | LR: 0.0138 | Valid Success Ratio: 100.0%
+     Best Array: L=0.616, D=0.180, A=20.3, P=0.713
+
+[Generation 130/150] Sampling...
+  mu    : L=0.6209, D=0.1812, A=18.8719, P=0.6773
+  sigma : L=0.0500, D=0.0200, A=2.0000, P=0.0200
+  [1/10] Failed to Penetrate | Max Stress: 4.6MPa
+  [2/10] SUCCESS | Force: 0.31N | Stress: 5.0MPa | Depth: 0.60mm
+  [3/10] SUCCESS | Force: 0.31N | Stress: 5.0MPa | Depth: 0.60mm
+  [4/10] Failed to Penetrate | Max Stress: 4.3MPa
+  [5/10] SUCCESS | Force: 0.30N | Stress: 4.9MPa | Depth: 0.59mm
+  [6/10] SUCCESS | Force: 0.30N | Stress: 4.9MPa | Depth: 0.58mm
+  [7/10] SUCCESS | Force: 0.31N | Stress: 4.9MPa | Depth: 0.60mm
+  [8/10] SUCCESS | Force: 0.33N | Stress: 5.1MPa | Depth: 0.65mm
+  [9/10] SUCCESS | Force: 0.31N | Stress: 5.0MPa | Depth: 0.60mm
+  [10/10] SUCCESS | Force: 0.38N | Stress: 4.9MPa | Depth: 0.60mm
+  >> Gen 130 Summary:
+     Best R: 12.6757 | LR: 0.0136 | Valid Success Ratio: 100.0%
+     Best Array: L=0.582, D=0.180, A=15.9, P=0.683
+
+[Generation 131/150] Sampling...
+  mu    : L=0.6206, D=0.1812, A=18.8694, P=0.6774
+  sigma : L=0.0500, D=0.0200, A=2.0000, P=0.0200
+  [1/10] Failed to Penetrate | Max Stress: 4.6MPa
+  [2/10] SUCCESS | Force: 0.31N | Stress: 5.0MPa | Depth: 0.60mm
+  [3/10] SUCCESS | Force: 0.31N | Stress: 5.0MPa | Depth: 0.60mm
+  [4/10] SUCCESS | Force: 0.35N | Stress: 4.9MPa | Depth: 0.60mm
+  [5/10] SUCCESS | Force: 0.38N | Stress: 4.8MPa | Depth: 0.59mm
+  [6/10] SUCCESS | Force: 0.35N | Stress: 5.0MPa | Depth: 0.60mm
+  [7/10] SUCCESS | Force: 0.48N | Stress: 4.9MPa | Depth: 0.62mm
+  [8/10] SUCCESS | Force: 0.31N | Stress: 5.0MPa | Depth: 0.60mm
+  [9/10] SUCCESS | Force: 0.36N | Stress: 4.9MPa | Depth: 0.58mm
+  [10/10] SUCCESS | Force: 0.31N | Stress: 5.0MPa | Depth: 0.60mm
+  >> Gen 131 Summary:
+     Best R: 12.3882 | LR: 0.0134 | Valid Success Ratio: 100.0%
+     Best Array: L=0.626, D=0.180, A=21.4, P=0.682
+
+[Generation 132/150] Sampling...
+  mu    : L=0.6209, D=0.1812, A=18.8730, P=0.6774
+  sigma : L=0.0500, D=0.0200, A=2.0000, P=0.0200
+  [1/10] SUCCESS | Force: 0.31N | Stress: 5.0MPa | Depth: 0.60mm
+  [2/10] SUCCESS | Force: 0.33N | Stress: 4.9MPa | Depth: 0.59mm
+  [3/10] SUCCESS | Force: 0.31N | Stress: 5.0MPa | Depth: 0.60mm
+  [4/10] SUCCESS | Force: 0.31N | Stress: 5.0MPa | Depth: 0.60mm
+  [5/10] SUCCESS | Force: 0.31N | Stress: 4.9MPa | Depth: 0.60mm
+  [6/10] SUCCESS | Force: 0.44N | Stress: 5.0MPa | Depth: 0.60mm
+  [7/10] SUCCESS | Force: 0.33N | Stress: 5.1MPa | Depth: 0.65mm
+  [8/10] Failed to Penetrate | Max Stress: 4.6MPa
+  [9/10] SUCCESS | Force: 0.31N | Stress: 4.9MPa | Depth: 0.60mm
+  [10/10] SUCCESS | Force: 0.33N | Stress: 4.9MPa | Depth: 0.60mm
+  >> Gen 132 Summary:
+     Best R: 12.5770 | LR: 0.0132 | Valid Success Ratio: 100.0%
+     Best Array: L=0.603, D=0.180, A=19.5, P=0.677
+
+[Generation 133/150] Sampling...
+  mu    : L=0.6208, D=0.1812, A=18.8699, P=0.6774
+  sigma : L=0.0500, D=0.0200, A=2.0000, P=0.0200
+  [1/10] SUCCESS | Force: 0.30N | Stress: 4.9MPa | Depth: 0.58mm
+  [2/10] Failed to Penetrate | Max Stress: 4.7MPa
+  [3/10] Failed to Penetrate | Max Stress: 4.5MPa
+  [4/10] SUCCESS | Force: 0.30N | Stress: 4.8MPa | Depth: 0.59mm
+  [5/10] SUCCESS | Force: 0.30N | Stress: 5.0MPa | Depth: 0.60mm
+  [6/10] SUCCESS | Force: 0.31N | Stress: 4.9MPa | Depth: 0.60mm
+  [7/10] SUCCESS | Force: 0.34N | Stress: 4.9MPa | Depth: 0.59mm
+  [8/10] SUCCESS | Force: 0.32N | Stress: 5.0MPa | Depth: 0.60mm
+  [9/10] SUCCESS | Force: 0.30N | Stress: 5.0MPa | Depth: 0.60mm
+  [10/10] SUCCESS | Force: 0.40N | Stress: 4.9MPa | Depth: 0.60mm
+  >> Gen 133 Summary:
+     Best R: 12.6685 | LR: 0.0130 | Valid Success Ratio: 100.0%
+     Best Array: L=0.584, D=0.180, A=18.7, P=0.688
+
+[Generation 134/150] Sampling...
+  mu    : L=0.6204, D=0.1812, A=18.8568, P=0.6774
+  sigma : L=0.0500, D=0.0200, A=2.0000, P=0.0200
+  [1/10] SUCCESS | Force: 0.33N | Stress: 5.0MPa | Depth: 0.60mm
+  [2/10] Failed to Penetrate | Max Stress: 4.8MPa
+  [3/10] SUCCESS | Force: 0.42N | Stress: 5.1MPa | Depth: 0.65mm
+  [4/10] SUCCESS | Force: 0.53N | Stress: 4.9MPa | Depth: 0.60mm
+  [5/10] SUCCESS | Force: 0.35N | Stress: 5.0MPa | Depth: 0.60mm
+  [6/10] SUCCESS | Force: 0.31N | Stress: 5.0MPa | Depth: 0.60mm
+  [7/10] SUCCESS | Force: 0.37N | Stress: 5.0MPa | Depth: 0.60mm
+  [8/10] SUCCESS | Force: 0.31N | Stress: 4.9MPa | Depth: 0.60mm
+  [9/10] SUCCESS | Force: 0.31N | Stress: 5.0MPa | Depth: 0.60mm
+  [10/10] SUCCESS | Force: 0.48N | Stress: 5.1MPa | Depth: 0.65mm
+  >> Gen 134 Summary:
+     Best R: 12.5493 | LR: 0.0128 | Valid Success Ratio: 100.0%
+     Best Array: L=0.607, D=0.180, A=18.4, P=0.694
+
+[Generation 135/150] Sampling...
+  mu    : L=0.6204, D=0.1812, A=18.8606, P=0.6774
+  sigma : L=0.0500, D=0.0200, A=2.0000, P=0.0200
+  [1/10] Failed to Penetrate | Max Stress: 3.9MPa
+  [2/10] SUCCESS | Force: 0.39N | Stress: 5.0MPa | Depth: 0.60mm
+  [3/10] SUCCESS | Force: 0.31N | Stress: 5.0MPa | Depth: 0.60mm
+  [4/10] Failed to Penetrate | Max Stress: 4.7MPa
+  [5/10] SUCCESS | Force: 0.35N | Stress: 4.9MPa | Depth: 0.60mm
+  [6/10] Failed to Penetrate | Max Stress: 4.7MPa
+  [7/10] Failed to Penetrate | Max Stress: 4.7MPa
+  [8/10] SUCCESS | Force: 0.45N | Stress: 4.8MPa | Depth: 0.69mm
+  [9/10] SUCCESS | Force: 0.31N | Stress: 4.9MPa | Depth: 0.60mm
+  [10/10] SUCCESS | Force: 0.46N | Stress: 5.0MPa | Depth: 0.60mm
+  >> Gen 135 Summary:
+     Best R: 12.4276 | LR: 0.0126 | Valid Success Ratio: 100.0%
+     Best Array: L=0.621, D=0.180, A=22.0, P=0.644
+
+[Generation 136/150] Sampling...
+  mu    : L=0.6209, D=0.1812, A=18.8741, P=0.6773
+  sigma : L=0.0500, D=0.0200, A=2.0000, P=0.0200
+  [1/10] SUCCESS | Force: 0.31N | Stress: 5.0MPa | Depth: 0.60mm
+  [2/10] SUCCESS | Force: 0.33N | Stress: 4.9MPa | Depth: 0.58mm
+  [3/10] Failed to Penetrate | Max Stress: 4.7MPa
+  [4/10] SUCCESS | Force: 0.31N | Stress: 5.0MPa | Depth: 0.60mm
+  [5/10] Failed to Penetrate | Max Stress: 4.7MPa
+  [6/10] Failed to Penetrate | Max Stress: 4.4MPa
+  [7/10] SUCCESS | Force: 0.31N | Stress: 5.0MPa | Depth: 0.60mm
+  [8/10] SUCCESS | Force: 0.41N | Stress: 5.0MPa | Depth: 0.60mm
+  [9/10] SUCCESS | Force: 0.31N | Stress: 4.9MPa | Depth: 0.60mm
+  [10/10] Failed to Penetrate | Max Stress: 4.7MPa
+  >> Gen 136 Summary:
+     Best R: 12.5747 | LR: 0.0124 | Valid Success Ratio: 100.0%
+     Best Array: L=0.604, D=0.180, A=20.6, P=0.647
+
+[Generation 137/150] Sampling...
+  mu    : L=0.6209, D=0.1812, A=18.8894, P=0.6771
+  sigma : L=0.0500, D=0.0200, A=2.0000, P=0.0200
+  [1/10] Failed to Penetrate | Max Stress: 3.3MPa
+  [2/10] Failed to Penetrate | Max Stress: 4.6MPa
+  [3/10] SUCCESS | Force: 0.31N | Stress: 5.0MPa | Depth: 0.60mm
+  [4/10] SUCCESS | Force: 0.38N | Stress: 4.9MPa | Depth: 0.60mm
+  [5/10] SUCCESS | Force: 0.31N | Stress: 4.9MPa | Depth: 0.60mm
+  [6/10] SUCCESS | Force: 0.30N | Stress: 4.9MPa | Depth: 0.58mm
+  [7/10] SUCCESS | Force: 0.38N | Stress: 5.0MPa | Depth: 0.60mm
+  [8/10] SUCCESS | Force: 0.31N | Stress: 5.0MPa | Depth: 0.60mm
+  [9/10] Failed to Penetrate | Max Stress: 4.6MPa
+  [10/10] SUCCESS | Force: 0.43N | Stress: 4.9MPa | Depth: 0.60mm
+  >> Gen 137 Summary:
+     Best R: 12.6706 | LR: 0.0122 | Valid Success Ratio: 100.0%
+     Best Array: L=0.584, D=0.180, A=14.0, P=0.678
+
+[Generation 138/150] Sampling...
+  mu    : L=0.6206, D=0.1812, A=18.8796, P=0.6772
+  sigma : L=0.0500, D=0.0200, A=2.0000, P=0.0200
+  [1/10] SUCCESS | Force: 0.31N | Stress: 4.9MPa | Depth: 0.60mm
+  [2/10] SUCCESS | Force: 0.33N | Stress: 5.1MPa | Depth: 0.65mm
+  [3/10] SUCCESS | Force: 0.37N | Stress: 4.9MPa | Depth: 0.60mm
+  [4/10] Failed to Penetrate | Max Stress: 4.5MPa
+  [5/10] Failed to Penetrate | Max Stress: 4.6MPa
+  [6/10] Failed to Penetrate | Max Stress: 4.7MPa
+  [7/10] SUCCESS | Force: 0.40N | Stress: 5.0MPa | Depth: 0.60mm
+  [8/10] Failed to Penetrate | Max Stress: 4.6MPa
+  [9/10] SUCCESS | Force: 0.48N | Stress: 5.0MPa | Depth: 0.60mm
+  [10/10] Failed to Penetrate | Max Stress: 4.6MPa
+  >> Gen 138 Summary:
+     Best R: 12.3173 | LR: 0.0120 | Valid Success Ratio: 100.0%
+     Best Array: L=0.634, D=0.180, A=21.3, P=0.662
+
+[Generation 139/150] Sampling...
+  mu    : L=0.6211, D=0.1812, A=18.9032, P=0.6770
+  sigma : L=0.0500, D=0.0200, A=2.0000, P=0.0200
+  [1/10] SUCCESS | Force: 0.38N | Stress: 5.0MPa | Depth: 0.60mm
+  [2/10] SUCCESS | Force: 0.33N | Stress: 5.1MPa | Depth: 0.65mm
+  [3/10] SUCCESS | Force: 0.33N | Stress: 4.9MPa | Depth: 0.60mm
+  [4/10] Failed to Penetrate | Max Stress: 4.6MPa
+  [5/10] SUCCESS | Force: 0.35N | Stress: 4.9MPa | Depth: 0.60mm
+  [6/10] SUCCESS | Force: 0.41N | Stress: 4.9MPa | Depth: 0.60mm
+  [7/10] SUCCESS | Force: 0.32N | Stress: 5.0MPa | Depth: 0.60mm
+  [8/10] SUCCESS | Force: 0.31N | Stress: 5.0MPa | Depth: 0.60mm
+  [9/10] Failed to Penetrate | Max Stress: 4.8MPa
+  [10/10] Failed to Penetrate | Max Stress: 4.7MPa
+  >> Gen 139 Summary:
+     Best R: 12.3473 | LR: 0.0118 | Valid Success Ratio: 100.0%
+     Best Array: L=0.657, D=0.180, A=21.0, P=0.713
+
+[Generation 140/150] Sampling...
+  mu    : L=0.6216, D=0.1812, A=18.9019, P=0.6773
+  sigma : L=0.0500, D=0.0200, A=2.0000, P=0.0200
+  [1/10] SUCCESS | Force: 0.31N | Stress: 5.0MPa | Depth: 0.60mm
+  [2/10] SUCCESS | Force: 0.32N | Stress: 4.8MPa | Depth: 0.62mm
+  [3/10] Failed to Penetrate | Max Stress: 4.6MPa
+  [4/10] SUCCESS | Force: 0.29N | Stress: 4.8MPa | Depth: 0.58mm
+  [5/10] Failed to Penetrate | Max Stress: 4.6MPa
+  [6/10] Failed to Penetrate | Max Stress: 4.5MPa
+  [7/10] SUCCESS | Force: 0.31N | Stress: 4.9MPa | Depth: 0.60mm
+  [8/10] Failed to Penetrate | Max Stress: 4.8MPa
+  [9/10] SUCCESS | Force: 0.41N | Stress: 4.9MPa | Depth: 0.59mm
+  [10/10] Failed to Penetrate | Max Stress: 4.8MPa
+  >> Gen 140 Summary:
+     Best R: 12.6985 | LR: 0.0117 | Valid Success Ratio: 100.0%
+     Best Array: L=0.577, D=0.180, A=24.0, P=0.696
+
+[Generation 141/150] Sampling...
+  mu    : L=0.6214, D=0.1812, A=18.9248, P=0.6775
+  sigma : L=0.0500, D=0.0200, A=2.0000, P=0.0200
+  [1/10] SUCCESS | Force: 0.30N | Stress: 4.8MPa | Depth: 0.59mm
+  [2/10] SUCCESS | Force: 0.31N | Stress: 5.0MPa | Depth: 0.60mm
+  [3/10] SUCCESS | Force: 0.30N | Stress: 4.9MPa | Depth: 0.60mm
+  [4/10] SUCCESS | Force: 0.34N | Stress: 5.0MPa | Depth: 0.60mm
+  [5/10] SUCCESS | Force: 0.43N | Stress: 5.0MPa | Depth: 0.60mm
+  [6/10] Failed to Penetrate | Max Stress: 4.4MPa
+  [7/10] SUCCESS | Force: 0.34N | Stress: 4.9MPa | Depth: 0.60mm
+  [8/10] SUCCESS | Force: 0.31N | Stress: 5.0MPa | Depth: 0.60mm
+  [9/10] SUCCESS | Force: 0.37N | Stress: 4.9MPa | Depth: 0.59mm
+  [10/10] Failed to Penetrate | Max Stress: 4.7MPa
+  >> Gen 141 Summary:
+     Best R: 12.6363 | LR: 0.0115 | Valid Success Ratio: 100.0%
+     Best Array: L=0.592, D=0.180, A=24.0, P=0.653
+
+[Generation 142/150] Sampling...
+  mu    : L=0.6212, D=0.1812, A=18.9340, P=0.6773
+  sigma : L=0.0500, D=0.0200, A=2.0000, P=0.0200
+  [1/10] SUCCESS | Force: 0.31N | Stress: 5.0MPa | Depth: 0.60mm
+  [2/10] SUCCESS | Force: 0.33N | Stress: 4.9MPa | Depth: 0.60mm
+  [3/10] SUCCESS | Force: 0.31N | Stress: 5.0MPa | Depth: 0.60mm
+  [4/10] Failed to Penetrate | Max Stress: 4.0MPa
+  [5/10] SUCCESS | Force: 0.40N | Stress: 4.9MPa | Depth: 0.59mm
+  [6/10] SUCCESS | Force: 0.33N | Stress: 5.0MPa | Depth: 0.60mm
+  [7/10] SUCCESS | Force: 0.31N | Stress: 5.0MPa | Depth: 0.60mm
+  [8/10] Failed to Penetrate | Max Stress: 4.7MPa
+  [9/10] SUCCESS | Force: 0.30N | Stress: 4.9MPa | Depth: 0.58mm
+  [10/10] Failed to Penetrate | Max Stress: 4.6MPa
+  >> Gen 142 Summary:
+     Best R: 12.6751 | LR: 0.0113 | Valid Success Ratio: 100.0%
+     Best Array: L=0.583, D=0.180, A=18.9, P=0.674
+
+[Generation 143/150] Sampling...
+  mu    : L=0.6210, D=0.1812, A=18.9326, P=0.6773
+  sigma : L=0.0500, D=0.0200, A=2.0000, P=0.0200
+  [1/10] SUCCESS | Force: 0.31N | Stress: 4.9MPa | Depth: 0.60mm
+  [2/10] SUCCESS | Force: 0.31N | Stress: 4.9MPa | Depth: 0.60mm
+  [3/10] Failed to Penetrate | Max Stress: 4.5MPa
+  [4/10] SUCCESS | Force: 0.31N | Stress: 4.9MPa | Depth: 0.60mm
+  [5/10] Failed to Penetrate | Max Stress: 4.7MPa
+  [6/10] Failed to Penetrate | Max Stress: 4.6MPa
+  [7/10] SUCCESS | Force: 0.35N | Stress: 5.0MPa | Depth: 0.60mm
+  [8/10] SUCCESS | Force: 0.33N | Stress: 4.9MPa | Depth: 0.60mm
+  [9/10] SUCCESS | Force: 0.31N | Stress: 4.9MPa | Depth: 0.60mm
+  [10/10] Failed to Penetrate | Max Stress: 4.6MPa
+  >> Gen 143 Summary:
+     Best R: 12.3123 | LR: 0.0111 | Valid Success Ratio: 100.0%
+     Best Array: L=0.635, D=0.180, A=17.2, P=0.660
+
+[Generation 144/150] Sampling...
+  mu    : L=0.6214, D=0.1812, A=18.9065, P=0.6771
+  sigma : L=0.0500, D=0.0200, A=2.0000, P=0.0200
+  [1/10] SUCCESS | Force: 0.42N | Stress: 5.0MPa | Depth: 0.60mm
+  [2/10] Failed to Penetrate | Max Stress: 4.5MPa
+  [3/10] SUCCESS | Force: 0.31N | Stress: 4.9MPa | Depth: 0.60mm
+  [4/10] SUCCESS | Force: 0.31N | Stress: 5.0MPa | Depth: 0.60mm
+  [5/10] SUCCESS | Force: 0.31N | Stress: 5.0MPa | Depth: 0.60mm
+  [6/10] SUCCESS | Force: 0.42N | Stress: 4.9MPa | Depth: 0.60mm
+  [7/10] SUCCESS | Force: 0.31N | Stress: 5.0MPa | Depth: 0.60mm
+  [8/10] SUCCESS | Force: 0.41N | Stress: 5.0MPa | Depth: 0.64mm
+  [9/10] SUCCESS | Force: 0.34N | Stress: 5.0MPa | Depth: 0.60mm
+  [10/10] Failed to Penetrate | Max Stress: 4.1MPa
+  >> Gen 144 Summary:
+     Best R: 12.4382 | LR: 0.0110 | Valid Success Ratio: 100.0%
+     Best Array: L=0.620, D=0.180, A=20.1, P=0.676
+
+[Generation 145/150] Sampling...
+  mu    : L=0.6216, D=0.1812, A=18.9165, P=0.6770
+  sigma : L=0.0500, D=0.0200, A=2.0000, P=0.0200
+  [1/10] SUCCESS | Force: 0.42N | Stress: 5.0MPa | Depth: 0.60mm
+  [2/10] Failed to Penetrate | Max Stress: 4.7MPa
+  [3/10] Failed to Penetrate | Max Stress: 4.4MPa
+  [4/10] SUCCESS | Force: 0.31N | Stress: 4.9MPa | Depth: 0.60mm
+  [5/10] SUCCESS | Force: 0.34N | Stress: 4.9MPa | Depth: 0.60mm
+  [6/10] SUCCESS | Force: 0.39N | Stress: 5.1MPa | Depth: 0.65mm
+  [7/10] SUCCESS | Force: 0.33N | Stress: 4.9MPa | Depth: 0.60mm
+  [8/10] SUCCESS | Force: 0.30N | Stress: 4.9MPa | Depth: 0.59mm
+  [9/10] SUCCESS | Force: 0.35N | Stress: 4.9MPa | Depth: 0.60mm
+  [10/10] SUCCESS | Force: 0.38N | Stress: 5.0MPa | Depth: 0.60mm
+  >> Gen 145 Summary:
+     Best R: 12.6591 | LR: 0.0108 | Valid Success Ratio: 100.0%
+     Best Array: L=0.587, D=0.180, A=20.8, P=0.683
+
+[Generation 146/150] Sampling...
+  mu    : L=0.6214, D=0.1812, A=18.9208, P=0.6769
+  sigma : L=0.0500, D=0.0200, A=2.0000, P=0.0200
+  [1/10] Failed to Penetrate | Max Stress: 4.8MPa
+  [2/10] SUCCESS | Force: 0.29N | Stress: 4.8MPa | Depth: 0.57mm
+  [3/10] Failed to Penetrate | Max Stress: 4.2MPa
+  [4/10] SUCCESS | Force: 0.34N | Stress: 4.9MPa | Depth: 0.60mm
+  [5/10] SUCCESS | Force: 0.36N | Stress: 5.0MPa | Depth: 0.60mm
+  [6/10] SUCCESS | Force: 0.32N | Stress: 5.0MPa | Depth: 0.60mm
+  [7/10] Failed to Penetrate | Max Stress: 4.6MPa
+  [8/10] SUCCESS | Force: 0.31N | Stress: 5.0MPa | Depth: 0.60mm
+  [9/10] SUCCESS | Force: 0.36N | Stress: 4.9MPa | Depth: 0.60mm
+  [10/10] Failed to Penetrate | Max Stress: 4.1MPa
+  >> Gen 146 Summary:
+     Best R: 12.7113 | LR: 0.0106 | Valid Success Ratio: 100.0%
+     Best Array: L=0.573, D=0.180, A=21.0, P=0.678
+
+[Generation 147/150] Sampling...
+  mu    : L=0.6212, D=0.1812, A=18.9246, P=0.6770
+  sigma : L=0.0500, D=0.0200, A=2.0000, P=0.0200
+  [1/10] Failed to Penetrate | Max Stress: 4.7MPa
+  [2/10] SUCCESS | Force: 0.39N | Stress: 4.9MPa | Depth: 0.60mm
+  [3/10] SUCCESS | Force: 0.35N | Stress: 4.9MPa | Depth: 0.60mm
+  [4/10] SUCCESS | Force: 0.30N | Stress: 5.0MPa | Depth: 0.60mm
+  [5/10] Failed to Penetrate | Max Stress: 4.3MPa
+  [6/10] SUCCESS | Force: 0.31N | Stress: 5.0MPa | Depth: 0.60mm
+  [7/10] SUCCESS | Force: 0.31N | Stress: 5.0MPa | Depth: 0.60mm
+  [8/10] SUCCESS | Force: 0.31N | Stress: 5.0MPa | Depth: 0.60mm
+  [9/10] Failed to Penetrate | Max Stress: 4.7MPa
+  [10/10] SUCCESS | Force: 0.34N | Stress: 5.0MPa | Depth: 0.60mm
+  >> Gen 147 Summary:
+     Best R: 12.6127 | LR: 0.0105 | Valid Success Ratio: 100.0%
+     Best Array: L=0.598, D=0.180, A=16.5, P=0.676
+
+[Generation 148/150] Sampling...
+  mu    : L=0.6212, D=0.1812, A=18.9100, P=0.6770
+  sigma : L=0.0500, D=0.0200, A=2.0000, P=0.0200
+  [1/10] SUCCESS | Force: 0.36N | Stress: 5.0MPa | Depth: 0.60mm
+  [2/10] SUCCESS | Force: 0.44N | Stress: 5.0MPa | Depth: 0.60mm
+  [3/10] SUCCESS | Force: 0.34N | Stress: 4.9MPa | Depth: 0.60mm
+  [4/10] SUCCESS | Force: 0.32N | Stress: 5.0MPa | Depth: 0.60mm
+  [5/10] SUCCESS | Force: 0.43N | Stress: 5.0MPa | Depth: 0.60mm
+  [6/10] SUCCESS | Force: 0.31N | Stress: 5.0MPa | Depth: 0.60mm
+  [7/10] SUCCESS | Force: 0.41N | Stress: 4.8MPa | Depth: 0.59mm
+  [8/10] Failed to Penetrate | Max Stress: 4.5MPa
+  [9/10] SUCCESS | Force: 0.40N | Stress: 4.9MPa | Depth: 0.60mm
+  [10/10] SUCCESS | Force: 0.33N | Stress: 5.0MPa | Depth: 0.64mm
+  >> Gen 148 Summary:
+     Best R: 12.4269 | LR: 0.0103 | Valid Success Ratio: 100.0%
+     Best Array: L=0.645, D=0.180, A=19.3, P=0.703
+
+[Generation 149/150] Sampling...
+  mu    : L=0.6215, D=0.1812, A=18.9137, P=0.6771
+  sigma : L=0.0500, D=0.0200, A=2.0000, P=0.0200
+  [1/10] SUCCESS | Force: 0.31N | Stress: 4.9MPa | Depth: 0.60mm
+  [2/10] Failed to Penetrate | Max Stress: 4.6MPa
+  [3/10] SUCCESS | Force: 0.41N | Stress: 5.0MPa | Depth: 0.60mm
+  [4/10] SUCCESS | Force: 0.34N | Stress: 4.9MPa | Depth: 0.60mm
+  [5/10] SUCCESS | Force: 0.33N | Stress: 5.1MPa | Depth: 0.65mm
+  [6/10] Failed to Penetrate | Max Stress: 4.6MPa
+  [7/10] SUCCESS | Force: 0.31N | Stress: 4.9MPa | Depth: 0.60mm
+  [8/10] SUCCESS | Force: 0.35N | Stress: 4.8MPa | Depth: 0.58mm
+  [9/10] SUCCESS | Force: 0.38N | Stress: 5.0MPa | Depth: 0.60mm
+  [10/10] Failed to Penetrate | Max Stress: 4.7MPa
+  >> Gen 149 Summary:
+     Best R: 12.5197 | LR: 0.0102 | Valid Success Ratio: 100.0%
+     Best Array: L=0.610, D=0.180, A=17.5, P=0.666
+
+[Generation 150/150] Sampling...
+  mu    : L=0.6217, D=0.1812, A=18.9111, P=0.6771
+  sigma : L=0.0500, D=0.0200, A=2.0000, P=0.0200
+  [1/10] SUCCESS | Force: 0.31N | Stress: 5.0MPa | Depth: 0.60mm
+  [2/10] Failed to Penetrate | Max Stress: 4.7MPa
+  [3/10] Failed to Penetrate | Max Stress: 4.6MPa
+  [4/10] SUCCESS | Force: 0.43N | Stress: 5.0MPa | Depth: 0.60mm
+  [5/10] Failed to Penetrate | Max Stress: 4.4MPa
+  [6/10] SUCCESS | Force: 0.31N | Stress: 4.9MPa | Depth: 0.60mm
+  [7/10] SUCCESS | Force: 0.39N | Stress: 4.9MPa | Depth: 0.58mm
+  [8/10] SUCCESS | Force: 0.33N | Stress: 4.9MPa | Depth: 0.60mm
+  [9/10] SUCCESS | Force: 0.31N | Stress: 4.9MPa | Depth: 0.60mm
+  [10/10] SUCCESS | Force: 0.29N | Stress: 4.8MPa | Depth: 0.57mm
+  >> Gen 150 Summary:
+     Best R: 12.7073 | LR: 0.0100 | Valid Success Ratio: 100.0%
+     Best Array: L=0.574, D=0.180, A=17.0, P=0.671
+
+================================================================================
+  RL Training Complete.
+================================================================================
+
+  >>> PHYSICS-DEFINED OPTIMUM DISTRIBUTION <<<
+  Final mu    : Length=0.62172 mm, Diameter=0.18119 mm, Angle=18.90785°, Pitch=0.67697 mm
+  Final sigma : Length=0.05000 mm, Diameter=0.02000 mm, Angle=2.00000°, Pitch=0.02000 mm
+
+  >>> RL OPTIMAL ARRAY DISCOVERED <<<
+  Final Reward : 12.7113
+  Policy State : Length = 0.5734 mm, Diameter = 0.1800 mm, Angle = 21.0092°, Pitch = 0.6776 mm
+  Environment  : Force = 0.2918 N, Cumul Stress = 2.1547e-09, Peak Stress = 4.80 MPa
+
+  Running High-Fidelity Validation Pass...
+Info    : Meshing 1D...
+Info    : [  0%] Meshing curve 1 (Line)
+Info    : [ 10%] Meshing curve 2 (Line)
+Info    : [ 20%] Meshing curve 3 (Line)
+Info    : [ 20%] Meshing curve 4 (Line)
+Info    : [ 30%] Meshing curve 5 (Line)
+Info    : [ 30%] Meshing curve 6 (Line)
+Info    : [ 40%] Meshing curve 7 (Line)
+Info    : [ 40%] Meshing curve 8 (Line)
+Info    : [ 50%] Meshing curve 9 (Line)
+Info    : [ 50%] Meshing curve 10 (Line)
+Info    : [ 60%] Meshing curve 11 (Line)
+Info    : [ 60%] Meshing curve 12 (Line)
+Info    : [ 70%] Meshing curve 13 (Line)
+Info    : [ 70%] Meshing curve 14 (Line)
+Info    : [ 80%] Meshing curve 15 (Line)
+Info    : [ 80%] Meshing curve 16 (Line)
+Info    : [ 90%] Meshing curve 17 (Line)
+Info    : [ 90%] Meshing curve 18 (Line)
+Info    : [100%] Meshing curve 19 (Line)
+Info    : [100%] Meshing curve 20 (Line)
+Info    : Done meshing 1D (Wall 0.00918148s, CPU 0.008952s)
+Info    : Meshing 2D...
+Info    : [  0%] Meshing surface 1 (Plane, Frontal-Delaunay)
+Info    : [ 10%] Meshing surface 2 (Plane, Frontal-Delaunay)
+Info    : [ 20%] Meshing surface 3 (Plane, Frontal-Delaunay)
+Info    : [ 30%] Meshing surface 4 (Plane, Frontal-Delaunay)
+Info    : [ 40%] Meshing surface 5 (Plane, Frontal-Delaunay)
+Info    : [ 50%] Meshing surface 6 (Plane, Frontal-Delaunay)
+Info    : [ 60%] Meshing surface 7 (Plane, Frontal-Delaunay)
+Info    : [ 70%] Meshing surface 8 (Plane, Frontal-Delaunay)
+Info    : [ 80%] Meshing surface 9 (Plane, Frontal-Delaunay)
+Info    : [ 90%] Meshing surface 10 (Plane, Frontal-Delaunay)
+Info    : [100%] Meshing surface 11 (Plane, Frontal-Delaunay)
+Info    : Done meshing 2D (Wall 0.0541165s, CPU 0.048821s)
+Info    : Meshing 3D...
+Info    : 3D Meshing 2 volumes with 1 connected component
+Info    : Tetrahedrizing 1489 nodes...
+Info    : Done tetrahedrizing 1497 nodes (Wall 0.0155213s, CPU 0.011778s)
+Info    : Reconstructing mesh...
+Info    :  - Creating surface mesh
+Info    :  - Identifying boundary edges
+Info    :  - Recovering boundary
+Info    : Done reconstructing mesh (Wall 0.0334575s, CPU 0.029188s)
+Info    : Found volume 2
+Info    : Found volume 1
+Info    : It. 0 - 0 nodes created - worst tet radius 6.51796 (nodes removed 0 0)
+Info    : It. 500 - 396 nodes created - worst tet radius 1.19176 (nodes removed 0 104)
+Info    : 3D refinement terminated (2191 nodes total):
+Info    :  - 0 Delaunay cavities modified for star shapeness
+Info    :  - 165 nodes could not be inserted
+Info    :  - 10743 tetrahedra created in 0.036732 sec. (292469 tets/s)
+Info    : 0 node relocations
+Info    : Done meshing 3D (Wall 0.129458s, CPU 0.11742s)
+Info    : Optimizing mesh...
+Info    : Optimizing volume 1
+Info    : Optimization starts (volume = 3.2e-10) with worst = 9.90267e-05 / average = 0.448955:
+Info    : 0.00 < quality < 0.10 :       317 elements
+Info    : 0.10 < quality < 0.20 :       618 elements
+Info    : 0.20 < quality < 0.30 :       487 elements
+Info    : 0.30 < quality < 0.40 :       399 elements
+Info    : 0.40 < quality < 0.50 :       329 elements
+Info    : 0.50 < quality < 0.60 :       327 elements
+Info    : 0.60 < quality < 0.70 :       401 elements
+Info    : 0.70 < quality < 0.80 :       572 elements
+Info    : 0.80 < quality < 0.90 :       374 elements
+Info    : 0.90 < quality < 1.00 :        35 elements
+Info    : 257 edge swaps, 0 node relocations (volume = 3.2e-10): worst = 0.00636444 / average = 0.459018 (Wall 0.00929193s, CPU 0.009229s)
+Info    : 274 edge swaps, 0 node relocations (volume = 3.2e-10): worst = 0.00636444 / average = 0.4595 (Wall 0.0206401s, CPU 0.020639s)
+Info    : No ill-shaped tets in the mesh :-)
+Info    : 0.00 < quality < 0.10 :       246 elements
+Info    : 0.10 < quality < 0.20 :       588 elements
+Info    : 0.20 < quality < 0.30 :       426 elements
+Info    : 0.30 < quality < 0.40 :       395 elements
+Info    : 0.40 < quality < 0.50 :       318 elements
+Info    : 0.50 < quality < 0.60 :       321 elements
+Info    : 0.60 < quality < 0.70 :       400 elements
+Info    : 0.70 < quality < 0.80 :       572 elements
+Info    : 0.80 < quality < 0.90 :       374 elements
+Info    : 0.90 < quality < 1.00 :        35 elements
+Info    : Optimizing volume 2
+Info    : Optimization starts (volume = 3.2e-08) with worst = 0.00592379 / average = 0.722682:
+Info    : 0.00 < quality < 0.10 :        20 elements
+Info    : 0.10 < quality < 0.20 :        69 elements
+Info    : 0.20 < quality < 0.30 :       115 elements
+Info    : 0.30 < quality < 0.40 :       163 elements
+Info    : 0.40 < quality < 0.50 :       326 elements
+Info    : 0.50 < quality < 0.60 :       718 elements
+Info    : 0.60 < quality < 0.70 :      1174 elements
+Info    : 0.70 < quality < 0.80 :      1703 elements
+Info    : 0.80 < quality < 0.90 :      1744 elements
+Info    : 0.90 < quality < 1.00 :       848 elements
+Info    : 197 edge swaps, 7 node relocations (volume = 3.2e-08): worst = 0.190147 / average = 0.738148 (Wall 0.00818953s, CPU 0.008188s)
+Info    : 207 edge swaps, 9 node relocations (volume = 3.2e-08): worst = 0.216662 / average = 0.738982 (Wall 0.00874544s, CPU 0.008746s)
+Info    : 209 edge swaps, 9 node relocations (volume = 3.2e-08): worst = 0.269428 / average = 0.739127 (Wall 0.0091048s, CPU 0.009106s)
+Info    : 210 edge swaps, 9 node relocations (volume = 3.2e-08): worst = 0.269428 / average = 0.739111 (Wall 0.00942581s, CPU 0.009427s)
+Info    : No ill-shaped tets in the mesh :-)
+Info    : 0.00 < quality < 0.10 :         0 elements
+Info    : 0.10 < quality < 0.20 :         0 elements
+Info    : 0.20 < quality < 0.30 :         1 elements
+Info    : 0.30 < quality < 0.40 :       147 elements
+Info    : 0.40 < quality < 0.50 :       332 elements
+Info    : 0.50 < quality < 0.60 :       736 elements
+Info    : 0.60 < quality < 0.70 :      1152 elements
+Info    : 0.70 < quality < 0.80 :      1725 elements
+Info    : 0.80 < quality < 0.90 :      1771 elements
+Info    : 0.90 < quality < 1.00 :       838 elements
+Info    : Done optimizing mesh (Wall 0.0383574s, CPU 0.038356s)
+Info    : 2200 nodes 13565 elements
+Info    : Writing 'tissue_high_fidelity.msh'...
+Info    : Done writing 'tissue_high_fidelity.msh'
+Successfully generated 4x4x2.02mm layered refined mesh: tissue_high_fidelity.msh
+  Simulating best configuration with high-fidelity physics...
+  Generating 3x3 needle mesh for final export: len=0.57mm, dia=0.18mm, ang=21.0°, pitch=0.68mm ...
+Info    : Clearing all models and views...
+Info    : Done clearing all models and views
+Info    : Meshing 1D...
+Info    : [  0%] Meshing curve 1 (Line)
+Info    : [ 10%] Meshing curve 2 (Line)
+Info    : [ 10%] Meshing curve 3 (Line)
+Info    : [ 10%] Meshing curve 4 (Line)
+Info    : [ 10%] Meshing curve 5 (Line)
+Info    : [ 10%] Meshing curve 6 (Line)
+Info    : [ 20%] Meshing curve 7 (Line)
+Info    : [ 20%] Meshing curve 8 (Line)
+Info    : [ 20%] Meshing curve 9 (Line)
+Info    : [ 20%] Meshing curve 10 (Circle)
+Info    : [ 20%] Meshing curve 11 (Circle)
+Info    : [ 20%] Meshing curve 12 (Circle)
+Info    : [ 30%] Meshing curve 13 (Circle)
+Info    : [ 30%] Meshing curve 14 (Circle)
+Info    : [ 30%] Meshing curve 15 (Circle)
+Info    : [ 30%] Meshing curve 16 (Circle)
+Info    : [ 30%] Meshing curve 17 (Circle)
+Info    : [ 30%] Meshing curve 18 (Circle)
+Info    : [ 40%] Meshing curve 19 (Line)
+Info    : [ 40%] Meshing curve 20 (Line)
+Info    : [ 40%] Meshing curve 21 (Line)
+Info    : [ 40%] Meshing curve 22 (Circle)
+Info    : [ 40%] Meshing curve 23 (Line)
+Info    : [ 50%] Meshing curve 24 (Circle)
+Info    : [ 50%] Meshing curve 25 (Line)
+Info    : [ 50%] Meshing curve 26 (Circle)
+Info    : [ 50%] Meshing curve 27 (Line)
+Info    : [ 50%] Meshing curve 28 (Circle)
+Info    : [ 50%] Meshing curve 29 (Line)
+Info    : [ 60%] Meshing curve 30 (Circle)
+Info    : [ 60%] Meshing curve 31 (Line)
+Info    : [ 60%] Meshing curve 32 (Circle)
+Info    : [ 60%] Meshing curve 33 (Line)
+Info    : [ 60%] Meshing curve 34 (Circle)
+Info    : [ 60%] Meshing curve 35 (Line)
+Info    : [ 70%] Meshing curve 36 (Circle)
+Info    : [ 70%] Meshing curve 37 (Line)
+Info    : [ 70%] Meshing curve 38 (Circle)
+Info    : [ 70%] Meshing curve 39 (Line)
+Info    : [ 80%] Meshing curve 41 (Line)
+Info    : [ 80%] Meshing curve 43 (Line)
+Info    : [ 80%] Meshing curve 45 (Line)
+Info    : [ 90%] Meshing curve 47 (Line)
+Info    : [ 90%] Meshing curve 49 (Line)
+Info    : [ 90%] Meshing curve 51 (Line)
+Info    : [100%] Meshing curve 53 (Line)
+Info    : [100%] Meshing curve 55 (Line)
+Info    : [100%] Meshing curve 57 (Line)
+Info    : Done meshing 1D (Wall 0.00584684s, CPU 0.005845s)
+Info    : Meshing 2D...
+Info    : [  0%] Meshing surface 1 (Plane, Frontal-Delaunay)
+Info    : [ 10%] Meshing surface 2 (Plane, Frontal-Delaunay)
+Info    : [ 10%] Meshing surface 3 (Plane, Frontal-Delaunay)
+Info    : [ 20%] Meshing surface 4 (Plane, Frontal-Delaunay)
+Info    : [ 20%] Meshing surface 5 (Plane, Frontal-Delaunay)
+Info    : [ 30%] Meshing surface 6 (Plane, Frontal-Delaunay)
+Info    : [ 30%] Meshing surface 7 (Cylinder, Frontal-Delaunay)
+Info    : [ 30%] Meshing surface 8 (Cylinder, Frontal-Delaunay)
+Info    : [ 40%] Meshing surface 9 (Cylinder, Frontal-Delaunay)
+Info    : [ 40%] Meshing surface 10 (Cylinder, Frontal-Delaunay)
+Info    : [ 50%] Meshing surface 11 (Cylinder, Frontal-Delaunay)
+Info    : [ 50%] Meshing surface 12 (Cylinder, Frontal-Delaunay)
+Info    : [ 60%] Meshing surface 13 (Cylinder, Frontal-Delaunay)
+Info    : [ 60%] Meshing surface 14 (Cylinder, Frontal-Delaunay)
+Info    : [ 60%] Meshing surface 15 (Cylinder, Frontal-Delaunay)
+Info    : [ 70%] Meshing surface 16 (Cone, Frontal-Delaunay)
+Info    : [ 70%] Meshing surface 17 (Cone, Frontal-Delaunay)
+Info    : [ 80%] Meshing surface 18 (Cone, Frontal-Delaunay)
+Info    : [ 80%] Meshing surface 19 (Cone, Frontal-Delaunay)
+Info    : [ 80%] Meshing surface 20 (Cone, Frontal-Delaunay)
+Info    : [ 90%] Meshing surface 21 (Cone, Frontal-Delaunay)
+Info    : [ 90%] Meshing surface 22 (Cone, Frontal-Delaunay)
+Info    : [100%] Meshing surface 23 (Cone, Frontal-Delaunay)
+Info    : [100%] Meshing surface 24 (Cone, Frontal-Delaunay)
+Info    : Done meshing 2D (Wall 0.0431482s, CPU 0.043146s)
+Info    : Meshing 3D...
+Info    : 3D Meshing 1 volume with 1 connected component
+Info    : Tetrahedrizing 729 nodes...
+Info    : Done tetrahedrizing 737 nodes (Wall 0.00851547s, CPU 0.008513s)
+Info    : Reconstructing mesh...
+Info    :  - Creating surface mesh
+Info    :  - Identifying boundary edges
+Info    :  - Recovering boundary
+Info    : Done reconstructing mesh (Wall 0.0169839s, CPU 0.016981s)
+Info    : Found volume 1
+Info    : It. 0 - 0 nodes created - worst tet radius 4.52946 (nodes removed 0 0)
+Info    : It. 500 - 0 nodes created - worst tet radius 1.60212 (nodes removed 0 500)
+Info    : 3D refinement terminated (754 nodes total):
+Info    :  - 0 Delaunay cavities modified for star shapeness
+Info    :  - 851 nodes could not be inserted
+Info    :  - 1805 tetrahedra created in 0.0432369 sec. (41746 tets/s)
+Info    : 17 node relocations
+Info    : Done meshing 3D (Wall 0.0778638s, CPU 0.077859s)
+Info    : Optimizing mesh...
+Info    : Optimizing volume 1
+Info    : Optimization starts (volume = 9.07921e-10) with worst = 0.00243309 / average = 0.375778:
+Info    : 0.00 < quality < 0.10 :       700 elements
+Info    : 0.10 < quality < 0.20 :       179 elements
+Info    : 0.20 < quality < 0.30 :        92 elements
+Info    : 0.30 < quality < 0.40 :        65 elements
+Info    : 0.40 < quality < 0.50 :        58 elements
+Info    : 0.50 < quality < 0.60 :        90 elements
+Info    : 0.60 < quality < 0.70 :       157 elements
+Info    : 0.70 < quality < 0.80 :       133 elements
+Info    : 0.80 < quality < 0.90 :       122 elements
+Info    : 0.90 < quality < 1.00 :       209 elements
+Info    : 80 edge swaps, 8 node relocations (volume = 9.07921e-10): worst = 0.00654835 / average = 0.380907 (Wall 0.0161279s, CPU 0.016125s)
+Info    : 108 edge swaps, 12 node relocations (volume = 9.07921e-10): worst = 0.00654835 / average = 0.380111 (Wall 0.0326412s, CPU 0.032638s)
+Info    : No ill-shaped tets in the mesh :-)
+Info    : 0.00 < quality < 0.10 :       660 elements
+Info    : 0.10 < quality < 0.20 :       153 elements
+Info    : 0.20 < quality < 0.30 :        76 elements
+Info    : 0.30 < quality < 0.40 :        71 elements
+Info    : 0.40 < quality < 0.50 :        55 elements
+Info    : 0.50 < quality < 0.60 :        95 elements
+Info    : 0.60 < quality < 0.70 :       147 elements
+Info    : 0.70 < quality < 0.80 :       141 elements
+Info    : 0.80 < quality < 0.90 :       107 elements
+Info    : 0.90 < quality < 1.00 :       208 elements
+Info    : Done optimizing mesh (Wall 0.0339225s, CPU 0.033882s)
+Info    : 754 nodes 3406 elements
+Info    : Writing 'needle_array.msh'...
+Info    : Done writing 'needle_array.msh'
+  [DEBUG] Found 61 DOFs for displacement.
+  [DEBUG] Step 1: target_disp=0.0500 mm, actual_avg_uz=-0.0500 mm
+  [DEBUG] Step 1: max_stress=0.4186 MPa, force=0.0000 N, max_u=5.9601e-06, min_u=-5.0765e-05
+  [DEBUG] Step 2: target_disp=0.1000 mm, actual_avg_uz=-0.1000 mm
+  [DEBUG] Step 2: max_stress=0.8372 MPa, force=0.0001 N, max_u=1.1920e-05, min_u=-1.0153e-04
+  [DEBUG] Step 3: target_disp=0.1500 mm, actual_avg_uz=-0.1500 mm
+  [DEBUG] Step 3: max_stress=1.2558 MPa, force=0.0001 N, max_u=1.7880e-05, min_u=-1.5230e-04
+  [DEBUG] Step 4: target_disp=0.2000 mm, actual_avg_uz=-0.2000 mm
+  [DEBUG] Step 4: max_stress=1.6744 MPa, force=0.0001 N, max_u=2.3840e-05, min_u=-2.0306e-04
+  [DEBUG] Step 5: target_disp=0.2500 mm, actual_avg_uz=-0.2500 mm
+  [DEBUG] Step 5: max_stress=2.0930 MPa, force=0.0001 N, max_u=2.9801e-05, min_u=-2.5383e-04
+  [DEBUG] Step 6: target_disp=0.3000 mm, actual_avg_uz=-0.3000 mm
+  [DEBUG] Step 6: max_stress=2.5116 MPa, force=0.0002 N, max_u=3.5761e-05, min_u=-3.0459e-04
+  [DEBUG] Step 7: target_disp=0.3500 mm, actual_avg_uz=-0.3500 mm
+  [DEBUG] Step 7: max_stress=2.9301 MPa, force=0.0002 N, max_u=4.1721e-05, min_u=-3.5536e-04
+  [DEBUG] Step 8: target_disp=0.4000 mm, actual_avg_uz=-0.4000 mm
+  [DEBUG] Step 8: max_stress=3.3487 MPa, force=0.0002 N, max_u=4.7681e-05, min_u=-4.0612e-04
+  [DEBUG] Step 9: target_disp=0.4500 mm, actual_avg_uz=-0.4500 mm
+  [DEBUG] Step 9: max_stress=3.7673 MPa, force=0.0002 N, max_u=5.3641e-05, min_u=-4.5689e-04
+  [DEBUG] Step 10: target_disp=0.5000 mm, actual_avg_uz=-0.5000 mm
+  [DEBUG] Step 10: max_stress=4.1859 MPa, force=0.0003 N, max_u=5.9601e-05, min_u=-5.0765e-04
+  [DEBUG] Step 11: target_disp=0.5500 mm, actual_avg_uz=-0.5500 mm
+  [DEBUG] Step 11: max_stress=4.6045 MPa, force=0.0003 N, max_u=6.5561e-05, min_u=-5.5842e-04
+  [DEBUG] Step 12: target_disp=0.5734 mm, actual_avg_uz=-0.5734 mm
+  [DEBUG] Step 12: max_stress=4.8007 MPa, force=0.0003 N, max_u=6.8354e-05, min_u=-5.8221e-04
+
+  High-fidelity pass successful. See 'optimal_needle_stress.xdmf' for details.
+root@50a266fa88e6:/workspace#
+
